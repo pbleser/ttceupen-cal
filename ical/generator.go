@@ -1,6 +1,7 @@
 package ical
 
 import (
+	_ "embed"
 	"fmt"
 	"os"
 	"path/filepath"
@@ -11,6 +12,9 @@ import (
 
 	"ttcal/tabt"
 )
+
+//go:embed logo.png
+var logoPNG []byte
 
 var (
 	reDivNum = regexp.MustCompile(`(?i)(?:Division|Div\.?)\s*([0-9]+[A-Za-z]*)`)
@@ -161,6 +165,20 @@ func FoldLine(line string) string {
 	return b.String()
 }
 
+// CleanTeamName standardizes the club team display name (e.g. "Eupen A" -> "TTC Eupen A").
+func (g *Generator) CleanTeamName(name, club string) string {
+	name = strings.TrimSpace(name)
+	if strings.EqualFold(club, g.ClubCode) {
+		if strings.HasPrefix(strings.ToLower(name), "eupen ") {
+			return g.ClubName + name[5:]
+		}
+		if strings.EqualFold(name, "eupen") {
+			return g.ClubName
+		}
+	}
+	return name
+}
+
 // GenerateEvents converts a slice of matches into VEVENT strings.
 func (g *Generator) GenerateEvents(matches []tabt.MatchEntry) []string {
 	var events []string
@@ -190,8 +208,11 @@ func (g *Generator) GenerateEvents(matches []tabt.MatchEntry) []string {
 		}
 		shortDiv := ExtractShortDivision(divName)
 
+		homeTeam := g.CleanTeamName(m.HomeTeam, m.HomeClub)
+		awayTeam := g.CleanTeamName(m.AwayTeam, m.AwayClub)
+
 		// Title / Summary: "[2C] HomeTeam vs AwayTeam"
-		summary := fmt.Sprintf("[%s] %s vs %s", shortDiv, m.HomeTeam, m.AwayTeam)
+		summary := fmt.Sprintf("[%s] %s vs %s", shortDiv, homeTeam, awayTeam)
 
 		isHome := strings.EqualFold(m.HomeClub, g.ClubCode)
 		role := "Auswärtsspiel ✈️"
@@ -357,6 +378,11 @@ func (g *Generator) WriteCalendars(matches []tabt.MatchEntry, outDir string) (ma
 	}
 	results[combinedFilename] = len(allEvents)
 
+	// Write logo into outDir
+	if len(logoPNG) > 0 {
+		_ = os.WriteFile(filepath.Join(outDir, "logo.png"), logoPNG, 0644)
+	}
+
 	// Generate index.html landing page for GitHub Pages
 	_ = g.WriteIndexHTML(outDir, results)
 
@@ -405,6 +431,7 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>%s (%s) — Spielpläne & Kalender</title>
+  <link rel="icon" type="image/png" href="logo.png">
   <style>
     :root {
       --primary: #1e40af;
@@ -440,6 +467,7 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
     }
     .container { max-width: 900px; margin: 0 auto; }
     header { text-align: center; margin-bottom: 2.5rem; }
+    .logo { width: 100px; height: 100px; margin-bottom: 1rem; object-fit: contain; }
     h1 { font-size: 2rem; margin-bottom: 0.5rem; }
     .subtitle { color: var(--text-muted); font-size: 1.1rem; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
@@ -498,7 +526,8 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
 <body>
   <div class="container">
     <header>
-      <h1>🏓 %s (%s)</h1>
+      <img src="logo.png" alt="TTC Eupen Logo" class="logo" width="100" height="100">
+      <h1>%s (%s)</h1>
       <p class="subtitle">Abonniere die offiziellen Spielpläne direkt in deinem Smartphone-Kalender</p>
     </header>
 

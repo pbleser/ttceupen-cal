@@ -69,8 +69,8 @@ func main() {
 	}
 
 	clubName := teamsResp.ClubName
-	if clubName == "" {
-		clubName = *clubFlag
+	if clubName == "TT Eupen" || clubName == "" {
+		clubName = "TTC Eupen"
 	}
 	fmt.Printf("Found club: %s (%s) with %d teams:\n", clubName, *clubFlag, len(teamsResp.TeamEntries))
 	for _, t := range teamsResp.TeamEntries {
