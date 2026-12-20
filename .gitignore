@@ -1,0 +1,18 @@
+# Binaries
+/ttcal
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Local test directories
+calendars-vdir/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

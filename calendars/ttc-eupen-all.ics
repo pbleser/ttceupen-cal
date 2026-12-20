@@ -1,0 +1,1488 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TTC Eupen//TabT Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TT Eupen - All Teams
+X-WR-TIMEZONE:Europe/Brussels
+BEGIN:VTIMEZONE
+TZID:Europe/Brussels
+X-LIC-LOCATION:Europe/Brussels
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:match-879480@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260919T190000
+DTEND;TZID=Europe/Brussels:20260919T230000
+SUMMARY:[2C] Pingouin A vs Eupen A
+LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
+DESCRIPTION:[2C] Pingouin A vs Eupen A (Away Match ✈️)\nDivision: Divis
+ ion 2C - Prov. Liège - Hommes\nWeek / Round: 01\nMatch ID: LgH01/141\nVen
+ ue: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON\nVenue Info: Douc
+ hes\nResult: 4-12
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-883068@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260926T190000
+DTEND;TZID=Europe/Brussels:20260926T230000
+SUMMARY:[2C] Eupen A vs Oupeye A
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs Oupeye A (Home Match 🏠)\nDivision: Division 
+ 2C - Prov. Liège - Hommes\nWeek / Round: 02\nMatch ID: LgH02/141\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-886214@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261003T190000
+DTEND;TZID=Europe/Brussels:20261003T230000
+SUMMARY:[2C] Aubel A vs Eupen A
+LOCATION:HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL
+DESCRIPTION:[2C] Aubel A vs Eupen A (Away Match ✈️)\nDivision: Division
+  2C - Prov. Liège - Hommes\nWeek / Round: 03\nMatch ID: LgH03/141\nVenue:
+  HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL\nPhone: 087/68.79.00\nVen
+ ue Info: Plus de paiement liquide au bar. Présence d'une machine à jeton
+ s dans le hall d'entrée. Attention\, la machine ne rend pas la monnaie\, 
+ paiement par carte possible.\nResult: 8-8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-889718@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261010T190000
+DTEND;TZID=Europe/Brussels:20261010T230000
+SUMMARY:[2C] Eupen A vs St Hubert A
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs St Hubert A (Home Match 🏠)\nDivision: Divisi
+ on 2C - Prov. Liège - Hommes\nWeek / Round: 04\nMatch ID: LgH04/141\nVenu
+ e: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemi
+ n)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 13-3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-893156@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261017T190000
+DTEND;TZID=Europe/Brussels:20261017T230000
+SUMMARY:[2C] Ans F vs Eupen A
+LOCATION:Complexe\, Route militaire\, 401\, 4432 ALLEUR
+DESCRIPTION:[2C] Ans F vs Eupen A (Away Match ✈️)\nDivision: Division 2
+ C - Prov. Liège - Hommes\nWeek / Round: 05\nMatch ID: LgH05/141\nVenue: C
+ omplexe\, Route militaire\, 401\, 4432 ALLEUR\nVenue Info: semelles blanch
+ es ou non-marquantes obligatoires\nResult: 3-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-896742@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261031T190000
+DTEND;TZID=Europe/Brussels:20261031T230000
+SUMMARY:[2C] Eupen A vs Astrid E
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs Astrid E (Home Match 🏠)\nDivision: Division 
+ 2C - Prov. Liège - Hommes\nWeek / Round: 06\nMatch ID: LgH06/141\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 8-8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-898622@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261107T190000
+DTEND;TZID=Europe/Brussels:20261107T230000
+SUMMARY:[2C] Minerois C vs Eupen A
+LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
+DESCRIPTION:[2C] Minerois C vs Eupen A (Away Match ✈️)\nDivision: Divis
+ ion 2C - Prov. Liège - Hommes\nWeek / Round: 07\nMatch ID: LgH07/141\nVen
+ ue: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER\nPhone: 0474
+ 659739\nVenue Info: Douches\nResult: 0-0 fg
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-903230@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261114T190000
+DTEND;TZID=Europe/Brussels:20261114T230000
+SUMMARY:[2C] Eupen A vs R. Montegnee B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs R. Montegnee B (Home Match 🏠)\nDivision: Div
+ ision 2C - Prov. Liège - Hommes\nWeek / Round: 08\nMatch ID: LgH08/141\nV
+ enue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre ch
+ emin)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 11-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-907104@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261128T190000
+DTEND;TZID=Europe/Brussels:20261128T230000
+SUMMARY:[2C] Ts Retinne A vs Eupen A
+LOCATION:Salle les amis du Vieux Retinne\, Place du Marché 9\, 4621 RETINN
+ E
+DESCRIPTION:[2C] Ts Retinne A vs Eupen A (Away Match ✈️)\nDivision: Div
+ ision 2C - Prov. Liège - Hommes\nWeek / Round: 09\nMatch ID: LgH09/141\nV
+ enue: Salle les amis du Vieux Retinne\, Place du Marché 9\, 4621 RETINNE\
+ nPhone: 0495.15.18.38\nVenue Info: . Douches\nResult: 3-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-909878@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261205T190000
+DTEND;TZID=Europe/Brussels:20261205T230000
+SUMMARY:[2C] Malmedy A vs Eupen A
+LOCATION:ECOLE COMMUNALE\, Ruelle des Capucins\, 2\, 4960 MALMEDY
+DESCRIPTION:[2C] Malmedy A vs Eupen A (Away Match ✈️)\nDivision: Divisi
+ on 2C - Prov. Liège - Hommes\nWeek / Round: 10\nMatch ID: LgH10/141\nVenu
+ e: ECOLE COMMUNALE\, Ruelle des Capucins\, 2\, 4960 MALMEDY\nPhone: 047633
+ 5174\nVenue Info: Vestiaires et douches disponibles - accès en voiture pa
+ r l'avenue de la Centenaire\nResult: 4-12
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-912766@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261212T190000
+DTEND;TZID=Europe/Brussels:20261212T230000
+SUMMARY:[2C] Eupen A vs Prayon A
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs Prayon A (Home Match 🏠)\nDivision: Division 
+ 2C - Prov. Liège - Hommes\nWeek / Round: 11\nMatch ID: LgH11/143\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 16-0 ff
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH12/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270116T190000
+DTEND;TZID=Europe/Brussels:20270116T230000
+SUMMARY:[2C] Eupen A vs Pingouin A
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs Pingouin A (Home Match 🏠)\nDivision: Divisio
+ n 2C - Prov. Liège - Hommes\nWeek / Round: 12\nMatch ID: LgH12/141\nVenue
+ : ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin
+ )\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH13/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270123T190000
+DTEND;TZID=Europe/Brussels:20270123T230000
+SUMMARY:[2C] Oupeye A vs Eupen A
+LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
+ ARGENTEAU
+DESCRIPTION:[2C] Oupeye A vs Eupen A (Away Match ✈️)\nDivision: Divisio
+ n 2C - Prov. Liège - Hommes\nWeek / Round: 13\nMatch ID: LgH13/141\nVenue
+ : FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-ARGENT
+ EAU\nPhone: 04/379.58.50
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH14/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270130T190000
+DTEND;TZID=Europe/Brussels:20270130T230000
+SUMMARY:[2C] Eupen A vs Aubel A
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs Aubel A (Home Match 🏠)\nDivision: Division 2
+ C - Prov. Liège - Hommes\nWeek / Round: 14\nMatch ID: LgH14/141\nVenue: E
+ COLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\,
+  4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH15/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270213T190000
+DTEND;TZID=Europe/Brussels:20270213T230000
+SUMMARY:[2C] St Hubert A vs Eupen A
+LOCATION:Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4\, 4020 LIEGE
+DESCRIPTION:[2C] St Hubert A vs Eupen A (Away Match ✈️)\nDivision: Divi
+ sion 2C - Prov. Liège - Hommes\nWeek / Round: 15\nMatch ID: LgH15/141\nVe
+ nue: Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4\, 4020 LIEGE\nPhone: 
+ 32476538045
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH16/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270220T190000
+DTEND;TZID=Europe/Brussels:20270220T230000
+SUMMARY:[2C] Eupen A vs Ans F
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs Ans F (Home Match 🏠)\nDivision: Division 2C 
+ - Prov. Liège - Hommes\nWeek / Round: 16\nMatch ID: LgH16/141\nVenue: ECO
+ LE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\, 4
+ 700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH17/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270306T190000
+DTEND;TZID=Europe/Brussels:20270306T230000
+SUMMARY:[2C] Astrid E vs Eupen A
+LOCATION:RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\, 114\, 4040 HER
+ STAL
+DESCRIPTION:[2C] Astrid E vs Eupen A (Away Match ✈️)\nDivision: Divisio
+ n 2C - Prov. Liège - Hommes\nWeek / Round: 17\nMatch ID: LgH17/141\nVenue
+ : RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\, 114\, 4040 HERSTAL\n
+ Phone: 04/240.17.32\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH18/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270313T190000
+DTEND;TZID=Europe/Brussels:20270313T230000
+SUMMARY:[2C] Eupen A vs Minerois C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs Minerois C (Home Match 🏠)\nDivision: Divisio
+ n 2C - Prov. Liège - Hommes\nWeek / Round: 18\nMatch ID: LgH18/141\nVenue
+ : ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin
+ )\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 0-0 (fg)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH19/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270327T190000
+DTEND;TZID=Europe/Brussels:20270327T230000
+SUMMARY:[2C] R. Montegnee B vs Eupen A
+LOCATION:GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botresses 2\, 4420 MONTEGNE
+ E
+DESCRIPTION:[2C] R. Montegnee B vs Eupen A (Away Match ✈️)\nDivision: D
+ ivision 2C - Prov. Liège - Hommes\nWeek / Round: 19\nMatch ID: LgH19/141\
+ nVenue: GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botresses 2\, 4420 MONTEGNE
+ E\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH20/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270410T190000
+DTEND;TZID=Europe/Brussels:20270410T230000
+SUMMARY:[2C] Eupen A vs Ts Retinne A
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs Ts Retinne A (Home Match 🏠)\nDivision: Divis
+ ion 2C - Prov. Liège - Hommes\nWeek / Round: 20\nMatch ID: LgH20/141\nVen
+ ue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chem
+ in)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH21/141@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270417T190000
+DTEND;TZID=Europe/Brussels:20270417T230000
+SUMMARY:[2C] Eupen A vs Malmedy A
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2C] Eupen A vs Malmedy A (Home Match 🏠)\nDivision: Division
+  2C - Prov. Liège - Hommes\nWeek / Round: 21\nMatch ID: LgH21/141\nVenue:
+  ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)
+ \, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH22/143@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270424T190000
+DTEND;TZID=Europe/Brussels:20270424T230000
+SUMMARY:[2C] Prayon A vs Eupen A
+LOCATION:ECOLE DU CENTRE\, Grand'Rue\, 186\, 4870 TROOZ
+DESCRIPTION:[2C] Prayon A vs Eupen A (Away Match ✈️)\nDivision: Divisio
+ n 2C - Prov. Liège - Hommes\nWeek / Round: 22\nMatch ID: LgH22/143\nVenue
+ : ECOLE DU CENTRE\, Grand'Rue\, 186\, 4870 TROOZ\nVenue Info: douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-879448@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260919T190000
+DTEND;TZID=Europe/Brussels:20260919T230000
+SUMMARY:[3E] Pingouin B vs Eupen B
+LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
+DESCRIPTION:[3E] Pingouin B vs Eupen B (Away Match ✈️)\nDivision: Divis
+ ion 3E - Prov. Liège - Hommes\nWeek / Round: 01\nMatch ID: LgH01/201\nVen
+ ue: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON\nVenue Info: Douc
+ hes\nResult: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-883026@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260926T190000
+DTEND;TZID=Europe/Brussels:20260926T230000
+SUMMARY:[3E] Eupen B vs Oupeye D
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Oupeye D (Home Match 🏠)\nDivision: Division 
+ 3E - Prov. Liège - Hommes\nWeek / Round: 02\nMatch ID: LgH02/201\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-886322@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261003T190000
+DTEND;TZID=Europe/Brussels:20261003T230000
+SUMMARY:[3E] Aubel B vs Eupen B
+LOCATION:HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL
+DESCRIPTION:[3E] Aubel B vs Eupen B (Away Match ✈️)\nDivision: Division
+  3E - Prov. Liège - Hommes\nWeek / Round: 03\nMatch ID: LgH03/201\nVenue:
+  HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL\nPhone: 087/68.79.00\nVen
+ ue Info: Plus de paiement liquide au bar. Présence d'une machine à jeton
+ s dans le hall d'entrée. Attention\, la machine ne rend pas la monnaie\, 
+ paiement par carte possible.\nResult: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-889310@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261010T190000
+DTEND;TZID=Europe/Brussels:20261010T230000
+SUMMARY:[3E] Eupen B vs Herve A
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Herve A (Home Match 🏠)\nDivision: Division 3
+ E - Prov. Liège - Hommes\nWeek / Round: 04\nMatch ID: LgH04/201\nVenue: E
+ COLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\,
+  4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 1-15
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-891356@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261016T200000
+DTEND;TZID=Europe/Brussels:20261017T000000
+SUMMARY:[3E] Ans G vs Eupen B
+LOCATION:Complexe\, Route militaire\, 401\, 4432 ALLEUR
+DESCRIPTION:[3E] Ans G vs Eupen B (Away Match ✈️)\nDivision: Division 3
+ E - Prov. Liège - Hommes\nWeek / Round: 05\nMatch ID: LgH05/201\nVenue: C
+ omplexe\, Route militaire\, 401\, 4432 ALLEUR\nVenue Info: semelles blanch
+ es ou non-marquantes obligatoires\nResult: 11-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-896728@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261031T190000
+DTEND;TZID=Europe/Brussels:20261031T230000
+SUMMARY:[3E] Eupen B vs Astoria B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Astoria B (Home Match 🏠)\nDivision: Division
+  3E - Prov. Liège - Hommes\nWeek / Round: 06\nMatch ID: LgH06/201\nVenue:
+  ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)
+ \, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 7-9
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-898040@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261106T200000
+DTEND;TZID=Europe/Brussels:20261107T000000
+SUMMARY:[3E] Borlez A vs Eupen B
+LOCATION:ECOLE COMMUNALE\, RUE A. BRAAS 11\, 4317 FAIMES
+DESCRIPTION:[3E] Borlez A vs Eupen B (Away Match ✈️)\nDivision: Divisio
+ n 3E - Prov. Liège - Hommes\nWeek / Round: 07\nMatch ID: LgH07/201\nVenue
+ : ECOLE COMMUNALE\, RUE A. BRAAS 11\, 4317 FAIMES\nPhone: 0496520498\nVenu
+ e Info: Douches\nResult: 16-0 ff
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-903118@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261114T190000
+DTEND;TZID=Europe/Brussels:20261114T230000
+SUMMARY:[3E] Eupen B vs R. Montegnee C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs R. Montegnee C (Home Match 🏠)\nDivision: Div
+ ision 3E - Prov. Liège - Hommes\nWeek / Round: 08\nMatch ID: LgH08/201\nV
+ enue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre ch
+ emin)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 9-7
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-905310@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261127T200000
+DTEND;TZID=Europe/Brussels:20261128T000000
+SUMMARY:[3E] Beyne B vs Eupen B
+LOCATION:ECOLE COMMUNALE DE BEYNE CENTRE (préau couvert)\, Rue du Heusay\,
+  n°19\, 4610 BEYNE-HEUSAY
+DESCRIPTION:[3E] Beyne B vs Eupen B (Away Match ✈️)\nDivision: Division
+  3E - Prov. Liège - Hommes\nWeek / Round: 09\nMatch ID: LgH09/201\nVenue:
+  ECOLE COMMUNALE DE BEYNE CENTRE (préau couvert)\, Rue du Heusay\, n°19\
+ , 4610 BEYNE-HEUSAY\nPhone: 0486/18.62.51\nVenue Info: L'accès à la cour
+  de l'école se fait par la Grand'Route à hauteur du n°246 (en face de l
+ a station à essence DAT'S)\nResult: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-908484@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261204T200000
+DTEND;TZID=Europe/Brussels:20261205T000000
+SUMMARY:[3E] Robertville C vs Eupen B
+LOCATION:CTT SMASH ROBERTVILLE\, Chemin des Campanules\, 7\, 4950 ROBERTVIL
+ LE
+DESCRIPTION:[3E] Robertville C vs Eupen B (Away Match ✈️)\nDivision: Di
+ vision 3E - Prov. Liège - Hommes\nWeek / Round: 10\nMatch ID: LgH10/201\n
+ Venue: CTT SMASH ROBERTVILLE\, Chemin des Campanules\, 7\, 4950 ROBERTVILL
+ E\nPhone: 080/44.59.33\nVenue Info: Douches\nResult: 3-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-912938@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261212T190000
+DTEND;TZID=Europe/Brussels:20261212T230000
+SUMMARY:[3E] Eupen B vs Minerois E
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Minerois E (Home Match 🏠)\nDivision: Divisio
+ n 3E - Prov. Liège - Hommes\nWeek / Round: 11\nMatch ID: LgH11/203\nVenue
+ : ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin
+ )\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 12-4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH12/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270116T190000
+DTEND;TZID=Europe/Brussels:20270116T230000
+SUMMARY:[3E] Eupen B vs Pingouin B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Pingouin B (Home Match 🏠)\nDivision: Divisio
+ n 3E - Prov. Liège - Hommes\nWeek / Round: 12\nMatch ID: LgH12/201\nVenue
+ : ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin
+ )\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH13/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270123T190000
+DTEND;TZID=Europe/Brussels:20270123T230000
+SUMMARY:[3E] Oupeye D vs Eupen B
+LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
+ ARGENTEAU
+DESCRIPTION:[3E] Oupeye D vs Eupen B (Away Match ✈️)\nDivision: Divisio
+ n 3E - Prov. Liège - Hommes\nWeek / Round: 13\nMatch ID: LgH13/201\nVenue
+ : FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-ARGENT
+ EAU\nPhone: 04/379.58.50
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH14/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270130T190000
+DTEND;TZID=Europe/Brussels:20270130T230000
+SUMMARY:[3E] Eupen B vs Aubel B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Aubel B (Home Match 🏠)\nDivision: Division 3
+ E - Prov. Liège - Hommes\nWeek / Round: 14\nMatch ID: LgH14/201\nVenue: E
+ COLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\,
+  4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH15/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270213T190000
+DTEND;TZID=Europe/Brussels:20270213T230000
+SUMMARY:[3E] Herve A vs Eupen B
+LOCATION:Hall Omnisports de Herve\, Complexe André Smets - Rue du Stade\, 
+ 6B\, 4650 HERVE
+DESCRIPTION:[3E] Herve A vs Eupen B (Away Match ✈️)\nDivision: Division
+  3E - Prov. Liège - Hommes\nWeek / Round: 15\nMatch ID: LgH15/201\nVenue:
+  Hall Omnisports de Herve\, Complexe André Smets - Rue du Stade\, 6B\, 46
+ 50 HERVE\nPhone: 0497/90.94.82\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH16/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270220T190000
+DTEND;TZID=Europe/Brussels:20270220T230000
+SUMMARY:[3E] Eupen B vs Ans G
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Ans G (Home Match 🏠)\nDivision: Division 3E 
+ - Prov. Liège - Hommes\nWeek / Round: 16\nMatch ID: LgH16/201\nVenue: ECO
+ LE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\, 4
+ 700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH17/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270306T190000
+DTEND;TZID=Europe/Brussels:20270306T230000
+SUMMARY:[3E] Astoria B vs Eupen B
+LOCATION:ECOLE COMMUNALE\, Rue Altenberg 15\, 4728 HERGENRATH
+DESCRIPTION:[3E] Astoria B vs Eupen B (Away Match ✈️)\nDivision: Divisi
+ on 3E - Prov. Liège - Hommes\nWeek / Round: 17\nMatch ID: LgH17/201\nVenu
+ e: ECOLE COMMUNALE\, Rue Altenberg 15\, 4728 HERGENRATH\nVenue Info: Douch
+ es disponibles
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH18/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270313T190000
+DTEND;TZID=Europe/Brussels:20270313T230000
+SUMMARY:[3E] Eupen B vs Borlez A
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Borlez A (Home Match 🏠)\nDivision: Division 
+ 3E - Prov. Liège - Hommes\nWeek / Round: 18\nMatch ID: LgH18/201\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH19/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270327T190000
+DTEND;TZID=Europe/Brussels:20270327T230000
+SUMMARY:[3E] R. Montegnee C vs Eupen B
+LOCATION:GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botresses 2\, 4420 MONTEGNE
+ E
+DESCRIPTION:[3E] R. Montegnee C vs Eupen B (Away Match ✈️)\nDivision: D
+ ivision 3E - Prov. Liège - Hommes\nWeek / Round: 19\nMatch ID: LgH19/201\
+ nVenue: GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botresses 2\, 4420 MONTEGNE
+ E\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH20/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270410T190000
+DTEND;TZID=Europe/Brussels:20270410T230000
+SUMMARY:[3E] Eupen B vs Beyne B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Beyne B (Home Match 🏠)\nDivision: Division 3
+ E - Prov. Liège - Hommes\nWeek / Round: 20\nMatch ID: LgH20/201\nVenue: E
+ COLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\,
+  4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH21/201@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270417T190000
+DTEND;TZID=Europe/Brussels:20270417T230000
+SUMMARY:[3E] Eupen B vs Robertville C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[3E] Eupen B vs Robertville C (Home Match 🏠)\nDivision: Divi
+ sion 3E - Prov. Liège - Hommes\nWeek / Round: 21\nMatch ID: LgH21/201\nVe
+ nue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre che
+ min)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH22/203@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270423T200000
+DTEND;TZID=Europe/Brussels:20270424T000000
+SUMMARY:[3E] Minerois E vs Eupen B
+LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
+DESCRIPTION:[3E] Minerois E vs Eupen B (Away Match ✈️)\nDivision: Divis
+ ion 3E - Prov. Liège - Hommes\nWeek / Round: 22\nMatch ID: LgH22/203\nVen
+ ue: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER\nPhone: 0474
+ 659739\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-879614@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260919T190000
+DTEND;TZID=Europe/Brussels:20260919T230000
+SUMMARY:[5G] Stavelot D vs Eupen C
+LOCATION:HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Moulins\, 4970 STAVE
+ LOT
+DESCRIPTION:[5G] Stavelot D vs Eupen C (Away Match ✈️)\nDivision: Divis
+ ion 5G - Prov. Liège - Hommes\nWeek / Round: 01\nMatch ID: LgH01/331\nVen
+ ue: HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Moulins\, 4970 STAVELOT\
+ nPhone: 080/39.91.79\nResult: 7-9
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-882794@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260926T190000
+DTEND;TZID=Europe/Brussels:20260926T230000
+SUMMARY:[5G] Eupen C vs Oupeye E
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Oupeye E (Home Match 🏠)\nDivision: Division 
+ 5G - Prov. Liège - Hommes\nWeek / Round: 02\nMatch ID: LgH02/331\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 13-3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-885892@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261003T190000
+DTEND;TZID=Europe/Brussels:20261003T230000
+SUMMARY:[5G] Wolves Xhendelesse B vs Eupen C
+LOCATION:ECOLE COMMUNALE DE XHENDELESSE\, RUE ALBERT LECLERCQS 35\, 4652 HE
+ RVE
+DESCRIPTION:[5G] Wolves Xhendelesse B vs Eupen C (Away Match ✈️)\nDivis
+ ion: Division 5G - Prov. Liège - Hommes\nWeek / Round: 03\nMatch ID: LgH0
+ 3/331\nVenue: ECOLE COMMUNALE DE XHENDELESSE\, RUE ALBERT LECLERCQS 35\, 4
+ 652 HERVE\nPhone: 0491762167\nVenue Info: Entrée de la salle par la route
+  perpendiculaire \, du coté parking (arrière de l'école à droite)\nRes
+ ult: 11-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-889488@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261010T190000
+DTEND;TZID=Europe/Brussels:20261010T230000
+SUMMARY:[5G] Eupen C vs Francorchamps D
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Francorchamps D (Home Match 🏠)\nDivision: Di
+ vision 5G - Prov. Liège - Hommes\nWeek / Round: 04\nMatch ID: LgH04/331\n
+ Venue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre c
+ hemin)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 11-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-891318@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261016T200000
+DTEND;TZID=Europe/Brussels:20261017T000000
+SUMMARY:[5G] Theux C vs Eupen C
+LOCATION:CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910 THEUX
+DESCRIPTION:[5G] Theux C vs Eupen C (Away Match ✈️)\nDivision: Division
+  5G - Prov. Liège - Hommes\nWeek / Round: 05\nMatch ID: LgH05/331\nVenue:
+  CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910 THEUX\nVenue Info: Sa
+ lle au 1er étage\nResult: 3-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-896384@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261031T190000
+DTEND;TZID=Europe/Brussels:20261031T230000
+SUMMARY:[5G] Eupen C vs D. Membach C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs D. Membach C (Home Match 🏠)\nDivision: Divis
+ ion 5G - Prov. Liège - Hommes\nWeek / Round: 06\nMatch ID: LgH06/331\nVen
+ ue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chem
+ in)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 15-1
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-899676@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261107T190000
+DTEND;TZID=Europe/Brussels:20261107T230000
+SUMMARY:[5G] Dolembreux D vs Eupen C
+LOCATION:Salle DEVAHIVE\, Rue d'Esneux\, 26\, 4140 DOLEMBREUX
+DESCRIPTION:[5G] Dolembreux D vs Eupen C (Away Match ✈️)\nDivision: Div
+ ision 5G - Prov. Liège - Hommes\nWeek / Round: 07\nMatch ID: LgH07/331\nV
+ enue: Salle DEVAHIVE\, Rue d'Esneux\, 26\, 4140 DOLEMBREUX\nResult: 3-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-902770@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261114T190000
+DTEND;TZID=Europe/Brussels:20261114T230000
+SUMMARY:[5G] Eupen C vs Tiege L
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Tiege L (Home Match 🏠)\nDivision: Division 5
+ G - Prov. Liège - Hommes\nWeek / Round: 08\nMatch ID: LgH08/331\nVenue: E
+ COLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\,
+  4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 16-0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-907204@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261128T190000
+DTEND;TZID=Europe/Brussels:20261128T230000
+SUMMARY:[5G] Ts Retinne D vs Eupen C
+LOCATION:Salle les amis du Vieux Retinne\, Place du Marché 9\, 4621 RETINN
+ E
+DESCRIPTION:[5G] Ts Retinne D vs Eupen C (Away Match ✈️)\nDivision: Div
+ ision 5G - Prov. Liège - Hommes\nWeek / Round: 09\nMatch ID: LgH09/331\nV
+ enue: Salle les amis du Vieux Retinne\, Place du Marché 9\, 4621 RETINNE\
+ nPhone: 0495.15.18.38\nVenue Info: . Douches\nResult: 3-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-910808@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261204T200000
+DTEND;TZID=Europe/Brussels:20261205T000000
+SUMMARY:[5G] Blegny F vs Eupen C
+LOCATION:INSTITUT SAINT-JOSEPH\, Rue de l'Institut 30\, 4670 BLEGNY
+DESCRIPTION:[5G] Blegny F vs Eupen C (Away Match ✈️)\nDivision: Divisio
+ n 5G - Prov. Liège - Hommes\nWeek / Round: 10\nMatch ID: LgH10/331\nVenue
+ : INSTITUT SAINT-JOSEPH\, Rue de l'Institut 30\, 4670 BLEGNY\nResult: 2-14
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-913180@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261212T190000
+DTEND;TZID=Europe/Brussels:20261212T230000
+SUMMARY:[5G] Eupen C vs Raeren B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Raeren B (Home Match 🏠)\nDivision: Division 
+ 5G - Prov. Liège - Hommes\nWeek / Round: 11\nMatch ID: LgH11/333\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 7-9
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH12/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270116T190000
+DTEND;TZID=Europe/Brussels:20270116T230000
+SUMMARY:[5G] Eupen C vs Stavelot D
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Stavelot D (Home Match 🏠)\nDivision: Divisio
+ n 5G - Prov. Liège - Hommes\nWeek / Round: 12\nMatch ID: LgH12/331\nVenue
+ : ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin
+ )\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH13/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270123T190000
+DTEND;TZID=Europe/Brussels:20270123T230000
+SUMMARY:[5G] Oupeye E vs Eupen C
+LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
+ ARGENTEAU
+DESCRIPTION:[5G] Oupeye E vs Eupen C (Away Match ✈️)\nDivision: Divisio
+ n 5G - Prov. Liège - Hommes\nWeek / Round: 13\nMatch ID: LgH13/331\nVenue
+ : FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-ARGENT
+ EAU\nPhone: 04/379.58.50
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH14/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270130T190000
+DTEND;TZID=Europe/Brussels:20270130T230000
+SUMMARY:[5G] Eupen C vs Wolves Xhendelesse B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Wolves Xhendelesse B (Home Match 🏠)\nDivisio
+ n: Division 5G - Prov. Liège - Hommes\nWeek / Round: 14\nMatch ID: LgH14/
+ 331\nVenue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et sui
+ vre chemin)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH15/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270213T190000
+DTEND;TZID=Europe/Brussels:20270213T230000
+SUMMARY:[5G] Francorchamps D vs Eupen C
+LOCATION:Ecole Communale de Francorchamps (salle:derrière)\, Rue Emile Goe
+ dert\, 2\, 4970 Francorchamps
+DESCRIPTION:[5G] Francorchamps D vs Eupen C (Away Match ✈️)\nDivision: 
+ Division 5G - Prov. Liège - Hommes\nWeek / Round: 15\nMatch ID: LgH15/331
+ \nVenue: Ecole Communale de Francorchamps (salle:derrière)\, Rue Emile Go
+ edert\, 2\, 4970 Francorchamps
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH16/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270220T190000
+DTEND;TZID=Europe/Brussels:20270220T230000
+SUMMARY:[5G] Eupen C vs Theux C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Theux C (Home Match 🏠)\nDivision: Division 5
+ G - Prov. Liège - Hommes\nWeek / Round: 16\nMatch ID: LgH16/331\nVenue: E
+ COLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\,
+  4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH17/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270306T190000
+DTEND;TZID=Europe/Brussels:20270306T230000
+SUMMARY:[5G] D. Membach C vs Eupen C
+LOCATION:SALLE SAINT-JEAN\, Rue Léonard Moray\, 15\, 4837 MEMBACH
+DESCRIPTION:[5G] D. Membach C vs Eupen C (Away Match ✈️)\nDivision: Div
+ ision 5G - Prov. Liège - Hommes\nWeek / Round: 17\nMatch ID: LgH17/331\nV
+ enue: SALLE SAINT-JEAN\, Rue Léonard Moray\, 15\, 4837 MEMBACH\nPhone: 08
+ 7/74.20.02
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH18/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270313T190000
+DTEND;TZID=Europe/Brussels:20270313T230000
+SUMMARY:[5G] Eupen C vs Dolembreux D
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Dolembreux D (Home Match 🏠)\nDivision: Divis
+ ion 5G - Prov. Liège - Hommes\nWeek / Round: 18\nMatch ID: LgH18/331\nVen
+ ue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chem
+ in)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH19/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270326T193000
+DTEND;TZID=Europe/Brussels:20270326T233000
+SUMMARY:[5G] Tiege L vs Eupen C
+LOCATION:CTT TIEGE\, RUE DE L'ECOLE\, 12\, 4845 SART-JALHAY
+DESCRIPTION:[5G] Tiege L vs Eupen C (Away Match ✈️)\nDivision: Division
+  5G - Prov. Liège - Hommes\nWeek / Round: 19\nMatch ID: LgH19/331\nVenue:
+  CTT TIEGE\, RUE DE L'ECOLE\, 12\, 4845 SART-JALHAY\nPhone: 32493151567\nV
+ enue Info: Local unique :ATTENTION pour GPS si rue de l'école ne donne pa
+ s de résultats taper Arzelier\, 1D
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH20/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270410T190000
+DTEND;TZID=Europe/Brussels:20270410T230000
+SUMMARY:[5G] Eupen C vs Ts Retinne D
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Ts Retinne D (Home Match 🏠)\nDivision: Divis
+ ion 5G - Prov. Liège - Hommes\nWeek / Round: 20\nMatch ID: LgH20/331\nVen
+ ue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chem
+ in)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH21/331@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270417T190000
+DTEND;TZID=Europe/Brussels:20270417T230000
+SUMMARY:[5G] Eupen C vs Blegny F
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] Eupen C vs Blegny F (Home Match 🏠)\nDivision: Division 
+ 5G - Prov. Liège - Hommes\nWeek / Round: 21\nMatch ID: LgH21/331\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH22/333@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270424T190000
+DTEND;TZID=Europe/Brussels:20270424T230000
+SUMMARY:[5G] Raeren B vs Eupen C
+LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
+DESCRIPTION:[5G] Raeren B vs Eupen C (Away Match ✈️)\nDivision: Divisio
+ n 5G - Prov. Liège - Hommes\nWeek / Round: 22\nMatch ID: LgH22/333\nVenue
+ : HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren\nVenue Info: Douch
+ es
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-877890@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260918T200000
+DTEND;TZID=Europe/Brussels:20260919T000000
+SUMMARY:[5E] Montzen E vs Eupen D
+LOCATION:LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MONTZEN
+DESCRIPTION:[5E] Montzen E vs Eupen D (Away Match ✈️)\nDivision: Divisi
+ on 5E - Prov. Liège - Hommes\nWeek / Round: 01\nMatch ID: LgH01/311\nVenu
+ e: LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MONTZEN\nPhone: 0485/51.5
+ 5.75\nVenue Info: Douches\nResult: 2-14
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-882664@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260926T190000
+DTEND;TZID=Europe/Brussels:20260926T230000
+SUMMARY:[5E] Eupen D vs Angleur C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Angleur C (Home Match 🏠)\nDivision: Division
+  5E - Prov. Liège - Hommes\nWeek / Round: 02\nMatch ID: LgH02/311\nVenue:
+  ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)
+ \, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 5-11
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-884592@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261002T193000
+DTEND;TZID=Europe/Brussels:20261002T233000
+SUMMARY:[5E] St Hubert D vs Eupen D
+LOCATION:Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4\, 4020 LIEGE
+DESCRIPTION:[5E] St Hubert D vs Eupen D (Away Match ✈️)\nDivision: Divi
+ sion 5E - Prov. Liège - Hommes\nWeek / Round: 03\nMatch ID: LgH03/311\nVe
+ nue: Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4\, 4020 LIEGE\nPhone: 
+ 32476538045\nResult: 8-8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-889246@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261010T190000
+DTEND;TZID=Europe/Brussels:20261010T230000
+SUMMARY:[5E] Eupen D vs Kttc Recht-St.vith B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Kttc Recht-St.vith B (Home Match 🏠)\nDivisio
+ n: Division 5E - Prov. Liège - Hommes\nWeek / Round: 04\nMatch ID: LgH04/
+ 311\nVenue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et sui
+ vre chemin)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 
+ 4-12
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-891518@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261016T193000
+DTEND;TZID=Europe/Brussels:20261016T233000
+SUMMARY:[5E] Renaissance C vs Eupen D
+LOCATION:SALLE PAROISSIALE\, Rue de Huy\, 192\, 4317 FAIMES (VIEMME)
+DESCRIPTION:[5E] Renaissance C vs Eupen D (Away Match ✈️)\nDivision: Di
+ vision 5E - Prov. Liège - Hommes\nWeek / Round: 05\nMatch ID: LgH05/311\n
+ Venue: SALLE PAROISSIALE\, Rue de Huy\, 192\, 4317 FAIMES (VIEMME)\nVenue 
+ Info: 2 douches\nResult: 6-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-896534@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261031T190000
+DTEND;TZID=Europe/Brussels:20261031T230000
+SUMMARY:[5E] Eupen D vs Vervia D
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Vervia D (Home Match 🏠)\nDivision: Division 
+ 5E - Prov. Liège - Hommes\nWeek / Round: 06\nMatch ID: LgH06/311\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 9-7
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-898074@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261106T193000
+DTEND;TZID=Europe/Brussels:20261106T233000
+SUMMARY:[5E] Minerois H vs Eupen D
+LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
+DESCRIPTION:[5E] Minerois H vs Eupen D (Away Match ✈️)\nDivision: Divis
+ ion 5E - Prov. Liège - Hommes\nWeek / Round: 07\nMatch ID: LgH07/311\nVen
+ ue: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER\nPhone: 0474
+ 659739\nVenue Info: Douches\nResult: 11-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-903078@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261114T190000
+DTEND;TZID=Europe/Brussels:20261114T230000
+SUMMARY:[5E] Eupen D vs Angleur B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Angleur B (Home Match 🏠)\nDivision: Division
+  5E - Prov. Liège - Hommes\nWeek / Round: 08\nMatch ID: LgH08/311\nVenue:
+  ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)
+ \, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 6-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-905288@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261127T200000
+DTEND;TZID=Europe/Brussels:20261128T000000
+SUMMARY:[5E] Ts Retinne C vs Eupen D
+LOCATION:Salle les amis du Vieux Retinne\, Place du Marché 9\, 4621 RETINN
+ E
+DESCRIPTION:[5E] Ts Retinne C vs Eupen D (Away Match ✈️)\nDivision: Div
+ ision 5E - Prov. Liège - Hommes\nWeek / Round: 09\nMatch ID: LgH09/311\nV
+ enue: Salle les amis du Vieux Retinne\, Place du Marché 9\, 4621 RETINNE\
+ nPhone: 0495.15.18.38\nVenue Info: . Douches\nResult: 12-4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-908318@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261204T193000
+DTEND;TZID=Europe/Brussels:20261204T233000
+SUMMARY:[5E] Jalhay B vs Eupen D
+LOCATION:ECOLE COMMUNALE\, Rue de la Fagne\, 12\, 4845 JALHAY
+DESCRIPTION:[5E] Jalhay B vs Eupen D (Away Match ✈️)\nDivision: Divisio
+ n 5E - Prov. Liège - Hommes\nWeek / Round: 10\nMatch ID: LgH10/311\nVenue
+ : ECOLE COMMUNALE\, Rue de la Fagne\, 12\, 4845 JALHAY\nPhone: 0497/53.45.
+ 13\nResult: 5-11
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-913158@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261212T190000
+DTEND;TZID=Europe/Brussels:20261212T230000
+SUMMARY:[5E] Eupen D vs Raeren C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Raeren C (Home Match 🏠)\nDivision: Division 
+ 5E - Prov. Liège - Hommes\nWeek / Round: 11\nMatch ID: LgH11/313\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 6-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH12/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270116T190000
+DTEND;TZID=Europe/Brussels:20270116T230000
+SUMMARY:[5E] Eupen D vs Montzen E
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Montzen E (Home Match 🏠)\nDivision: Division
+  5E - Prov. Liège - Hommes\nWeek / Round: 12\nMatch ID: LgH12/311\nVenue:
+  ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)
+ \, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH13/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270122T193000
+DTEND;TZID=Europe/Brussels:20270122T233000
+SUMMARY:[5E] Angleur C vs Eupen D
+LOCATION:Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 SCLESSIN
+DESCRIPTION:[5E] Angleur C vs Eupen D (Away Match ✈️)\nDivision: Divisi
+ on 5E - Prov. Liège - Hommes\nWeek / Round: 13\nMatch ID: LgH13/311\nVenu
+ e: Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 SCLESSIN\nPhone: 04892
+ 52342
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH14/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270130T190000
+DTEND;TZID=Europe/Brussels:20270130T230000
+SUMMARY:[5E] Eupen D vs St Hubert D
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs St Hubert D (Home Match 🏠)\nDivision: Divisi
+ on 5E - Prov. Liège - Hommes\nWeek / Round: 14\nMatch ID: LgH14/311\nVenu
+ e: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemi
+ n)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH15/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270213T190000
+DTEND;TZID=Europe/Brussels:20270213T230000
+SUMMARY:[5E] Kttc Recht-St.vith B vs Eupen D
+LOCATION:SPORTHALLE RECHT\, Zum Kuhnenbrunnen 17\, 4780 RECHT
+DESCRIPTION:[5E] Kttc Recht-St.vith B vs Eupen D (Away Match ✈️)\nDivis
+ ion: Division 5E - Prov. Liège - Hommes\nWeek / Round: 15\nMatch ID: LgH1
+ 5/311\nVenue: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 17\, 4780 RECHT\nPhone:
+  0472/577061\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH16/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270220T190000
+DTEND;TZID=Europe/Brussels:20270220T230000
+SUMMARY:[5E] Eupen D vs Renaissance C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Renaissance C (Home Match 🏠)\nDivision: Divi
+ sion 5E - Prov. Liège - Hommes\nWeek / Round: 16\nMatch ID: LgH16/311\nVe
+ nue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre che
+ min)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH17/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270305T193000
+DTEND;TZID=Europe/Brussels:20270305T233000
+SUMMARY:[5E] Vervia D vs Eupen D
+LOCATION:CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS
+DESCRIPTION:[5E] Vervia D vs Eupen D (Away Match ✈️)\nDivision: Divisio
+ n 5E - Prov. Liège - Hommes\nWeek / Round: 17\nMatch ID: LgH17/311\nVenue
+ : CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS\nPhone: 087/33.68.14\nVe
+ nue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH18/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270313T190000
+DTEND;TZID=Europe/Brussels:20270313T230000
+SUMMARY:[5E] Eupen D vs Minerois H
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Minerois H (Home Match 🏠)\nDivision: Divisio
+ n 5E - Prov. Liège - Hommes\nWeek / Round: 18\nMatch ID: LgH18/311\nVenue
+ : ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin
+ )\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH19/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270326T200000
+DTEND;TZID=Europe/Brussels:20270327T000000
+SUMMARY:[5E] Angleur B vs Eupen D
+LOCATION:Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 SCLESSIN
+DESCRIPTION:[5E] Angleur B vs Eupen D (Away Match ✈️)\nDivision: Divisi
+ on 5E - Prov. Liège - Hommes\nWeek / Round: 19\nMatch ID: LgH19/311\nVenu
+ e: Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 SCLESSIN\nPhone: 04892
+ 52342
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH20/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270410T190000
+DTEND;TZID=Europe/Brussels:20270410T230000
+SUMMARY:[5E] Eupen D vs Ts Retinne C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Ts Retinne C (Home Match 🏠)\nDivision: Divis
+ ion 5E - Prov. Liège - Hommes\nWeek / Round: 20\nMatch ID: LgH20/311\nVen
+ ue: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chem
+ in)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH21/311@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270417T190000
+DTEND;TZID=Europe/Brussels:20270417T230000
+SUMMARY:[5E] Eupen D vs Jalhay B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5E] Eupen D vs Jalhay B (Home Match 🏠)\nDivision: Division 
+ 5E - Prov. Liège - Hommes\nWeek / Round: 21\nMatch ID: LgH21/311\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH22/313@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270424T190000
+DTEND;TZID=Europe/Brussels:20270424T230000
+SUMMARY:[5E] Raeren C vs Eupen D
+LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
+DESCRIPTION:[5E] Raeren C vs Eupen D (Away Match ✈️)\nDivision: Divisio
+ n 5E - Prov. Liège - Hommes\nWeek / Round: 22\nMatch ID: LgH22/313\nVenue
+ : HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren\nVenue Info: Douch
+ es
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-878136@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260919T100000
+DTEND;TZID=Europe/Brussels:20260919T140000
+SUMMARY:[7B] Stavelot I vs Eupen E
+LOCATION:HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Moulins\, 4970 STAVE
+ LOT
+DESCRIPTION:[7B] Stavelot I vs Eupen E (Away Match ✈️)\nDivision: Divis
+ ion 7B - Prov. Liège - Hommes\nWeek / Round: 01\nMatch ID: LgH01/461\nVen
+ ue: HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Moulins\, 4970 STAVELOT\
+ nPhone: 080/39.91.79\nResult: 7-3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-881794@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20260926T140000
+DTEND;TZID=Europe/Brussels:20260926T180000
+SUMMARY:[7B] Eupen E vs Ozanam E
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[7B] Eupen E vs Ozanam E (Home Match 🏠)\nDivision: Division 
+ 7B - Prov. Liège - Hommes\nWeek / Round: 02\nMatch ID: LgH02/461\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 5-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-884780@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261003T100000
+DTEND;TZID=Europe/Brussels:20261003T140000
+SUMMARY:[7B] Vise F vs Eupen E
+LOCATION:HALL OMNISPORTS\, Route de Berneau\, 4600 VISE
+DESCRIPTION:[7B] Vise F vs Eupen E (Away Match ✈️)\nDivision: Division 
+ 7B - Prov. Liège - Hommes\nWeek / Round: 03\nMatch ID: LgH03/461\nVenue: 
+ HALL OMNISPORTS\, Route de Berneau\, 4600 VISE\nPhone: 04/379.44.26\nVenue
+  Info: Douches\nResult: 10-0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-888482@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261010T140000
+DTEND;TZID=Europe/Brussels:20261010T180000
+SUMMARY:[7B] Eupen E vs Oupeye I
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[7B] Eupen E vs Oupeye I (Home Match 🏠)\nDivision: Division 
+ 7B - Prov. Liège - Hommes\nWeek / Round: 04\nMatch ID: LgH04/461\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 1-9
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-893560@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261017T140000
+DTEND;TZID=Europe/Brussels:20261017T180000
+SUMMARY:[7B] Oupeye J vs Eupen E
+LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
+ ARGENTEAU
+DESCRIPTION:[7B] Oupeye J vs Eupen E (Away Match ✈️)\nDivision: Divisio
+ n 7B - Prov. Liège - Hommes\nWeek / Round: 05\nMatch ID: LgH05/461\nVenue
+ : FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-ARGENT
+ EAU\nPhone: 04/379.58.50\nResult: 8-2
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-895466@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261031T140000
+DTEND;TZID=Europe/Brussels:20261031T180000
+SUMMARY:[7B] Eupen E vs Astrid R
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[7B] Eupen E vs Astrid R (Home Match 🏠)\nDivision: Division 
+ 7B - Prov. Liège - Hommes\nWeek / Round: 06\nMatch ID: LgH06/461\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 6-4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-898584@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261107T140000
+DTEND;TZID=Europe/Brussels:20261107T180000
+SUMMARY:[7B] Theux G vs Eupen E
+LOCATION:CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910 THEUX
+DESCRIPTION:[7B] Theux G vs Eupen E (Away Match ✈️)\nDivision: Division
+  7B - Prov. Liège - Hommes\nWeek / Round: 07\nMatch ID: LgH07/461\nVenue:
+  CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910 THEUX\nVenue Info: Sa
+ lle au 1er étage\nResult: 9-1
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-904858@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261128T100000
+DTEND;TZID=Europe/Brussels:20261128T140000
+SUMMARY:[7B] Beyne H vs Eupen E
+LOCATION:ECOLE COMMUNALE DE BEYNE CENTRE (préau couvert)\, Rue du Heusay\,
+  n°19\, 4610 BEYNE-HEUSAY
+DESCRIPTION:[7B] Beyne H vs Eupen E (Away Match ✈️)\nDivision: Division
+  7B - Prov. Liège - Hommes\nWeek / Round: 09\nMatch ID: LgH09/461\nVenue:
+  ECOLE COMMUNALE DE BEYNE CENTRE (préau couvert)\, Rue du Heusay\, n°19\
+ , 4610 BEYNE-HEUSAY\nPhone: 0486/18.62.51\nVenue Info: L'accès à la cour
+  de l'école se fait par la Grand'Route à hauteur du n°246 (en face de l
+ a station à essence DAT'S)\nResult: 10-0 ff
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-912120@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20261212T140000
+DTEND;TZID=Europe/Brussels:20261212T180000
+SUMMARY:[7B] Eupen E vs Templiers F
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[7B] Eupen E vs Templiers F (Home Match 🏠)\nDivision: Divisi
+ on 7B - Prov. Liège - Hommes\nWeek / Round: 11\nMatch ID: LgH11/463\nVenu
+ e: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemi
+ n)\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches\nResult: 6-4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH12/461@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270116T140000
+DTEND;TZID=Europe/Brussels:20270116T180000
+SUMMARY:[7B] Eupen E vs Stavelot I
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[7B] Eupen E vs Stavelot I (Home Match 🏠)\nDivision: Divisio
+ n 7B - Prov. Liège - Hommes\nWeek / Round: 12\nMatch ID: LgH12/461\nVenue
+ : ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin
+ )\, 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH13/461@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270123T100000
+DTEND;TZID=Europe/Brussels:20270123T140000
+SUMMARY:[7B] Ozanam E vs Eupen E
+LOCATION:Pôle multisports de Wegnez\, Rue de la Paix\, 30\, 4860 WEGNEZ
+DESCRIPTION:[7B] Ozanam E vs Eupen E (Away Match ✈️)\nDivision: Divisio
+ n 7B - Prov. Liège - Hommes\nWeek / Round: 13\nMatch ID: LgH13/461\nVenue
+ : Pôle multisports de Wegnez\, Rue de la Paix\, 30\, 4860 WEGNEZ\nPhone: 
+ 0494147068\nVenue Info: Douches et vestiaires
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH14/461@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270130T140000
+DTEND;TZID=Europe/Brussels:20270130T180000
+SUMMARY:[7B] Eupen E vs Vise F
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[7B] Eupen E vs Vise F (Home Match 🏠)\nDivision: Division 7B
+  - Prov. Liège - Hommes\nWeek / Round: 14\nMatch ID: LgH14/461\nVenue: EC
+ OLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\, 
+ 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH15/461@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270213T140000
+DTEND;TZID=Europe/Brussels:20270213T180000
+SUMMARY:[7B] Oupeye I vs Eupen E
+LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
+ ARGENTEAU
+DESCRIPTION:[7B] Oupeye I vs Eupen E (Away Match ✈️)\nDivision: Divisio
+ n 7B - Prov. Liège - Hommes\nWeek / Round: 15\nMatch ID: LgH15/461\nVenue
+ : FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-ARGENT
+ EAU\nPhone: 04/379.58.50
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH16/461@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270220T140000
+DTEND;TZID=Europe/Brussels:20270220T180000
+SUMMARY:[7B] Eupen E vs Oupeye J
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[7B] Eupen E vs Oupeye J (Home Match 🏠)\nDivision: Division 
+ 7B - Prov. Liège - Hommes\nWeek / Round: 16\nMatch ID: LgH16/461\nVenue: 
+ ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\
+ , 4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH17/461@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270306T100000
+DTEND;TZID=Europe/Brussels:20270306T140000
+SUMMARY:[7B] Astrid R vs Eupen E
+LOCATION:RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\, 114\, 4040 HER
+ STAL
+DESCRIPTION:[7B] Astrid R vs Eupen E (Away Match ✈️)\nDivision: Divisio
+ n 7B - Prov. Liège - Hommes\nWeek / Round: 17\nMatch ID: LgH17/461\nVenue
+ : RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\, 114\, 4040 HERSTAL\n
+ Phone: 04/240.17.32\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH18/461@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270313T140000
+DTEND;TZID=Europe/Brussels:20270313T180000
+SUMMARY:[7B] Eupen E vs Theux G
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[7B] Eupen E vs Theux G (Home Match 🏠)\nDivision: Division 7
+ B - Prov. Liège - Hommes\nWeek / Round: 18\nMatch ID: LgH18/461\nVenue: E
+ COLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\,
+  4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH20/461@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270410T140000
+DTEND;TZID=Europe/Brussels:20270410T180000
+SUMMARY:[7B] Eupen E vs Beyne H
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[7B] Eupen E vs Beyne H (Home Match 🏠)\nDivision: Division 7
+ B - Prov. Liège - Hommes\nWeek / Round: 20\nMatch ID: LgH20/461\nVenue: E
+ COLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre chemin)\,
+  4700 EUPEN\nPhone: 0477283344\nVenue Info: Douches
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-LgH22/463@tabt.frenoy.net
+DTSTAMP:20261220T124020Z
+DTSTART;TZID=Europe/Brussels:20270424T140000
+DTEND;TZID=Europe/Brussels:20270424T180000
+SUMMARY:[7B] Templiers F vs Eupen E
+LOCATION:ESPACE DES TEMPLIERS\, RUE J. PIERCO 4\, 4550 VILLERS-LE-TEMPLE (N
+ ANDRIN)
+DESCRIPTION:[7B] Templiers F vs Eupen E (Away Match ✈️)\nDivision: Divi
+ sion 7B - Prov. Liège - Hommes\nWeek / Round: 22\nMatch ID: LgH22/463\nVe
+ nue: ESPACE DES TEMPLIERS\, RUE J. PIERCO 4\, 4550 VILLERS-LE-TEMPLE (NAND
+ RIN)\nPhone: 0479795457
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

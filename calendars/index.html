@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TT Eupen (L272) — Calendriers</title>
+  <style>
+    :root {
+      --primary: #1e40af;
+      --primary-hover: #1d4ed8;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --badge-bg: #dbeafe;
+      --badge-text: #1e40af;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #3b82f6;
+        --primary-hover: #60a5fa;
+        --bg: #0f172a;
+        --card-bg: #1e293b;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --border: #334155;
+        --badge-bg: #1e3a8a;
+        --badge-text: #bfdbfe;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--text-muted); font-size: 1.1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .card.all-teams { border-color: var(--primary); background: linear-gradient(180deg, var(--card-bg), var(--badge-bg)); }
+    .card-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; }
+    .card-header h3 { font-size: 1.25rem; }
+    .badge {
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+    .div-name { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 0.5rem; }
+    .match-count { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.25rem; }
+    .actions { margin-top: auto; display: flex; flex-direction: column; gap: 0.5rem; }
+    .btn {
+      display: block;
+      text-align: center;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .btn.primary { background: var(--primary); color: #fff; }
+    .btn.primary:hover { background: var(--primary-hover); }
+    .btn.secondary { background: var(--border); color: var(--text); }
+    .btn.secondary:hover { opacity: 0.85; }
+    .btn.text { color: var(--text-muted); font-size: 0.85rem; }
+    .btn.text:hover { color: var(--text); }
+    .help-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    .help-box h2 { font-size: 1.2rem; margin-bottom: 1rem; }
+    .help-box ul { padding-left: 1.2rem; }
+    .help-box li { margin-bottom: 0.5rem; }
+    footer { text-align: center; margin-top: 3rem; color: var(--text-muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🏓 TT Eupen (L272)</h1>
+      <p class="subtitle">Abonnez-vous aux calendriers officiels pour avoir les matchs sur votre smartphone</p>
+    </header>
+
+    <div class="card all-teams" style="margin-bottom: 1.5rem;">
+      <div class="card-header">
+        <span class="badge">TOUT LE CLUB</span>
+        <h3>Toutes les équipes (A à E)</h3>
+      </div>
+      <p class="div-name">Tous les matchs de la saison pour le club</p>
+      <p class="match-count">106 matchs programmés</p>
+      <div class="actions" style="flex-direction: row; flex-wrap: wrap;">
+        <a class="btn primary" style="flex: 1;" href="webcal://pbleser.github.io/ttcal/ttc-eupen-all.ics">S'abonner (iPhone / Mac / Outlook)</a>
+        <a class="btn secondary" style="flex: 1;" href="https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpbleser.github.io%2Fttcal%2Fttc-eupen-all.ics" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="btn text" href="ttc-eupen-all.ics" download>Télécharger .ics</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      
+      <div class="card">
+        <div class="card-header">
+          <span class="badge">2C</span>
+          <h3>Équipe A</h3>
+        </div>
+        <p class="div-name">Division 2C - Prov. Liège - Hommes</p>
+        <p class="match-count">22 matchs programmés</p>
+        <div class="actions">
+          <a class="btn primary" href="webcal://pbleser.github.io/ttcal/ttc-eupen-a.ics">S'abonner (iPhone / Mac / Outlook)</a>
+          <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpbleser.github.io%2Fttcal%2Fttc-eupen-a.ics" target="_blank" rel="noopener">Google Calendar</a>
+          <a class="btn text" href="ttc-eupen-a.ics" download>Télécharger .ics</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <span class="badge">3E</span>
+          <h3>Équipe B</h3>
+        </div>
+        <p class="div-name">Division 3E - Prov. Liège - Hommes</p>
+        <p class="match-count">22 matchs programmés</p>
+        <div class="actions">
+          <a class="btn primary" href="webcal://pbleser.github.io/ttcal/ttc-eupen-b.ics">S'abonner (iPhone / Mac / Outlook)</a>
+          <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpbleser.github.io%2Fttcal%2Fttc-eupen-b.ics" target="_blank" rel="noopener">Google Calendar</a>
+          <a class="btn text" href="ttc-eupen-b.ics" download>Télécharger .ics</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <span class="badge">5G</span>
+          <h3>Équipe C</h3>
+        </div>
+        <p class="div-name">Division 5G - Prov. Liège - Hommes</p>
+        <p class="match-count">22 matchs programmés</p>
+        <div class="actions">
+          <a class="btn primary" href="webcal://pbleser.github.io/ttcal/ttc-eupen-c.ics">S'abonner (iPhone / Mac / Outlook)</a>
+          <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpbleser.github.io%2Fttcal%2Fttc-eupen-c.ics" target="_blank" rel="noopener">Google Calendar</a>
+          <a class="btn text" href="ttc-eupen-c.ics" download>Télécharger .ics</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <span class="badge">5E</span>
+          <h3>Équipe D</h3>
+        </div>
+        <p class="div-name">Division 5E - Prov. Liège - Hommes</p>
+        <p class="match-count">22 matchs programmés</p>
+        <div class="actions">
+          <a class="btn primary" href="webcal://pbleser.github.io/ttcal/ttc-eupen-d.ics">S'abonner (iPhone / Mac / Outlook)</a>
+          <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpbleser.github.io%2Fttcal%2Fttc-eupen-d.ics" target="_blank" rel="noopener">Google Calendar</a>
+          <a class="btn text" href="ttc-eupen-d.ics" download>Télécharger .ics</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <span class="badge">7B</span>
+          <h3>Équipe E</h3>
+        </div>
+        <p class="div-name">Division 7B - Prov. Liège - Hommes</p>
+        <p class="match-count">18 matchs programmés</p>
+        <div class="actions">
+          <a class="btn primary" href="webcal://pbleser.github.io/ttcal/ttc-eupen-e.ics">S'abonner (iPhone / Mac / Outlook)</a>
+          <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpbleser.github.io%2Fttcal%2Fttc-eupen-e.ics" target="_blank" rel="noopener">Google Calendar</a>
+          <a class="btn text" href="ttc-eupen-e.ics" download>Télécharger .ics</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="help-box">
+      <h2>📱 Comment s'abonner sur smartphone ?</h2>
+      <ul>
+        <li><strong>iPhone / iPad (iOS) :</strong> Touchez simplement le bouton bleu <em>S'abonner</em> ci-dessus. iOS vous demandera si vous souhaitez vous abonner au calendrier, puis synchronisera automatiquement les mises à jour et les scores.</li>
+        <li><strong>Google Calendar / Android :</strong> Touchez le bouton <em>Google Calendar</em>, ou copiez le lien du bouton bleu puis dans Google Agenda sur le web, allez dans <em>Autres agendas (+)</em> &gt; <em>À partir de l'URL</em>.</li>
+        <li><strong>Mises à jour automatiques :</strong> Ce calendrier est mis à jour chaque semaine après les matchs (scores, éventuels changements d'horaires ou de salles).</li>
+      </ul>
+    </div>
+
+    <footer>
+      Données issues de l'API publique TabT de la FRBTT / AFTT. Mis à jour automatiquement.
+    </footer>
+  </div>
+</body>
+</html>
