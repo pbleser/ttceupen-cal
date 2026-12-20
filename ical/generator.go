@@ -480,7 +480,7 @@ func (g *Generator) renderMatchItem(m tabt.MatchEntry) string {
 	}
 	formattedDate := dateTimeStr
 	if !t.IsZero() {
-		formattedDate = fmt.Sprintf("%s %02d. %s %d · %02d:%02d Uhr", germanWeekdays[t.Weekday()], t.Day(), germanMonths[t.Month()], t.Year(), t.Hour(), t.Minute())
+		formattedDate = fmt.Sprintf("%s %02d. %s · %02d:%02d Uhr", germanWeekdays[t.Weekday()], t.Day(), germanMonths[t.Month()], t.Hour(), t.Minute())
 	}
 
 	divName := ""
@@ -556,36 +556,29 @@ func (g *Generator) renderMatchItem(m tabt.MatchEntry) string {
 		}
 	}
 
-	roundStr := ""
-	if m.WeekName != "" {
-		roundStr = fmt.Sprintf("Woche %s", m.WeekName)
-	}
-
 	return fmt.Sprintf(`
-        <div class="match-item" data-team="%s" data-status="%s">
-          <div class="match-meta">
-            <span class="meta-tag team-tag">Mannschaft %s (%s)</span>
-            %s
-            <span class="meta-tag date-tag">%s</span>
-            <span class="meta-tag %s">%s</span>
-            %s
-          </div>
-          <div class="match-teams">
-            <span class="team-name %s">%s</span>
-            <span class="vs-divider">vs</span>
-            <span class="team-name %s">%s</span>
-          </div>
-          <div class="match-details">
-            <div class="match-venue">
-              <strong>Spiellokal:</strong> %s %s
+          <div class="match-item" data-team="%s" data-status="%s">
+            <div class="match-meta">
+              <span class="meta-tag team-tag">Mannschaft %s (%s)</span>
+              <span class="meta-tag date-tag">%s</span>
+              <span class="meta-tag %s">%s</span>
               %s
             </div>
-            <div class="match-id">Spiel-ID: %s</div>
-          </div>
-        </div>`,
+            <div class="match-teams">
+              <span class="team-name %s">%s</span>
+              <span class="vs-divider">vs</span>
+              <span class="team-name %s">%s</span>
+            </div>
+            <div class="match-details">
+              <div class="match-venue">
+                <strong>Spiellokal:</strong> %s %s
+                %s
+              </div>
+              <div class="match-id">Spiel-ID: %s</div>
+            </div>
+          </div>`,
 		letter, status,
 		letter, shortDiv,
-		ternary(roundStr != "", fmt.Sprintf(`<span class="meta-tag">%s</span>`, roundStr), ""),
 		html.EscapeString(formattedDate),
 		roleClass, roleText,
 		scoreHTML,
@@ -594,6 +587,116 @@ func (g *Generator) renderMatchItem(m tabt.MatchEntry) string {
 		html.EscapeString(locStr), mapsBtn,
 		ternary(extraVenue != "", fmt.Sprintf(`<div class="venue-extra">%s</div>`, html.EscapeString(extraVenue)), ""),
 		html.EscapeString(m.MatchId))
+}
+
+func formatSpieltagDates(minT, maxT time.Time) string {
+	if minT.IsZero() && maxT.IsZero() {
+		return ""
+	}
+	if minT.IsZero() {
+		minT = maxT
+	}
+	if maxT.IsZero() {
+		maxT = minT
+	}
+
+	wMin := germanWeekdays[minT.Weekday()]
+	wMax := germanWeekdays[maxT.Weekday()]
+	mMin := germanMonths[minT.Month()]
+	mMax := germanMonths[maxT.Month()]
+
+	// Exactly same day
+	if minT.Year() == maxT.Year() && minT.Month() == maxT.Month() && minT.Day() == maxT.Day() {
+		return fmt.Sprintf("%s %02d. %s %d", wMin, minT.Day(), mMin, minT.Year())
+	}
+	// Same month & year, different days: e.g. "Fr. 18. – Sa. 19. Sept. 2026"
+	if minT.Year() == maxT.Year() && minT.Month() == maxT.Month() {
+		return fmt.Sprintf("%s %02d. – %s %02d. %s %d", wMin, minT.Day(), wMax, maxT.Day(), mMin, minT.Year())
+	}
+	// Different months, same year: e.g. "Sa. 31. Okt. – So. 01. Nov. 2026"
+	if minT.Year() == maxT.Year() {
+		return fmt.Sprintf("%s %02d. %s – %s %02d. %s %d", wMin, minT.Day(), mMin, wMax, maxT.Day(), mMax, minT.Year())
+	}
+	// Different years
+	return fmt.Sprintf("%s %02d. %s %d – %s %02d. %s %d", wMin, minT.Day(), mMin, minT.Year(), wMax, maxT.Day(), mMax, maxT.Year())
+}
+
+func (g *Generator) renderSpieltagGroups(matches []tabt.MatchEntry) string {
+	type Group struct {
+		WeekName string
+		MinTime  time.Time
+		MaxTime  time.Time
+		Matches  []tabt.MatchEntry
+	}
+
+	var groups []*Group
+	groupMap := make(map[string]*Group)
+
+	for _, m := range matches {
+		if IsByeMatch(m) {
+			continue
+		}
+		w := strings.TrimSpace(m.WeekName)
+		if w == "" {
+			w = "Extra"
+		}
+
+		dateTimeStr := fmt.Sprintf("%s %s", strings.TrimSpace(m.Date), strings.TrimSpace(m.Time))
+		t, err := time.ParseInLocation("2006-01-02 15:04:05", dateTimeStr, g.Timezone)
+		if err != nil {
+			t, _ = time.ParseInLocation("2006-01-02 15:04", dateTimeStr, g.Timezone)
+		}
+
+		grp, exists := groupMap[w]
+		if !exists {
+			grp = &Group{
+				WeekName: w,
+				MinTime:  t,
+				MaxTime:  t,
+			}
+			groupMap[w] = grp
+			groups = append(groups, grp)
+		} else {
+			if !t.IsZero() {
+				if grp.MinTime.IsZero() || t.Before(grp.MinTime) {
+					grp.MinTime = t
+				}
+				if grp.MaxTime.IsZero() || t.After(grp.MaxTime) {
+					grp.MaxTime = t
+				}
+			}
+		}
+		grp.Matches = append(grp.Matches, m)
+	}
+
+	var b strings.Builder
+	for _, grp := range groups {
+		dateRange := formatSpieltagDates(grp.MinTime, grp.MaxTime)
+		title := fmt.Sprintf("Spieltag %s", grp.WeekName)
+		if grp.WeekName == "Extra" {
+			title = "Zusätzliche Termine"
+		}
+
+		b.WriteString(fmt.Sprintf(`
+      <div class="spieltag-group" data-week="%s">
+        <div class="spieltag-header">
+          <div class="spieltag-header-left">
+            <span class="spieltag-pill">%s</span>
+            <span class="spieltag-dates">%s</span>
+          </div>
+          <span class="spieltag-count">%d Spiele</span>
+        </div>
+        <div class="spieltag-matches">`, grp.WeekName, title, dateRange, len(grp.Matches)))
+
+		for _, m := range grp.Matches {
+			b.WriteString(g.renderMatchItem(m))
+		}
+
+		b.WriteString(`
+        </div>
+      </div>`)
+	}
+	return b.String()
 }
 
 // WriteIndexHTML creates a modern, mobile-friendly landing page in outDir.
@@ -614,7 +717,7 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int, curMat
       <div class="card">
         <div class="card-header">
           <span class="badge">%s</span>
-          <h3>Mannschaft %s</h3>
+          <h3>%s %s</h3>
         </div>
         <p class="div-name">%s</p>
         <p class="match-count">%d Saisonspiele (%s)</p>
@@ -625,35 +728,29 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int, curMat
           <a class="btn text" href="%s" download>Kalenderdatei (.ics)</a>
         </div>
       </div>`,
-			shortDiv, letter, tEntry.DivisionName, count, g.CurSeasonName, filename, filename, letter, filename))
+			shortDiv, g.ClubName, letter, tEntry.DivisionName, count, g.CurSeasonName, filename, filename, letter, filename))
 	}
 
 	allCount := results["ttc-eupen-all.ics"]
 
-	// Team filter pills
+	// Team filter pills: compact format "Alle", "A (2C)", "B (3E)" ...
 	var teamPills strings.Builder
-	teamPills.WriteString(`<button class="pill team-filter-btn active" data-team="ALL" onclick="setTeamFilter('ALL', this)">Alle Mannschaften</button>`)
+	teamPills.WriteString(`<button class="pill team-filter-btn active" data-team="ALL" onclick="setTeamFilter('ALL', this)">Alle</button>`)
 	for _, letter := range g.CurrentTeams {
 		tEntry := g.TeamLetterMap[letter]
 		shortDiv := ExtractShortDivision(tEntry.DivisionName)
 		teamPills.WriteString(fmt.Sprintf(`
-        <button class="pill team-filter-btn" data-team="%s" onclick="setTeamFilter('%s', this)">Mannschaft %s (%s)</button>`,
+        <button class="pill team-filter-btn" data-team="%s" onclick="setTeamFilter('%s', this)">%s (%s)</button>`,
 			letter, letter, letter, shortDiv))
 	}
 
-	// Build current season match items
-	var curMatchItems strings.Builder
-	for _, m := range curMatches {
-		curMatchItems.WriteString(g.renderMatchItem(m))
-	}
+	// Build current season Spieltag groups
+	curMatchGroups := g.renderSpieltagGroups(curMatches)
 
-	// Build previous season archive items
+	// Build previous season archive Spieltag groups
 	var archiveBlock strings.Builder
 	if len(prevMatches) > 0 {
-		var prevItems strings.Builder
-		for _, m := range prevMatches {
-			prevItems.WriteString(g.renderMatchItem(m))
-		}
+		prevGroups := g.renderSpieltagGroups(prevMatches)
 		archiveBlock.WriteString(fmt.Sprintf(`
     <!-- Archive Section for Previous Season -->
     <section class="archive-section">
@@ -673,7 +770,7 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int, curMat
           </div>
         </div>
       </details>
-    </section>`, g.PrevSeasonName, len(prevMatches), g.PrevSeasonName, prevItems.String()))
+    </section>`, g.PrevSeasonName, len(prevMatches), g.PrevSeasonName, prevGroups))
 	}
 
 	htmlContent := fmt.Sprintf(`<!DOCTYPE html>
@@ -818,17 +915,66 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int, curMat
     .pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .filter-stats { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem; }
 
-    /* Match Items */
-    .matches-list { display: flex; flex-direction: column; gap: 1rem; }
-    .match-item {
+    /* Spieltag Groups */
+    .matches-list { display: flex; flex-direction: column; gap: 1.5rem; }
+    .spieltag-group {
       background: var(--bg);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.25rem;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+      transition: all 0.15s ease;
+    }
+    .spieltag-header {
+      background: var(--card-bg);
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .spieltag-header-left {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .spieltag-pill {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      letter-spacing: 0.02em;
+    }
+    .spieltag-dates {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .spieltag-count {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .spieltag-matches {
+      padding: 1rem;
       display: flex;
       flex-direction: column;
       gap: 0.75rem;
-      transition: transform 0.1s ease;
+    }
+    .match-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      transition: border-color 0.15s ease;
     }
     .match-item:hover { border-color: var(--primary); }
     .match-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-size: 0.85rem; }
@@ -943,7 +1089,7 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int, curMat
     <header>
       <img src="logo.png" alt="TTC Eupen Logo" class="logo" width="100" height="100">
       <h1>%s (%s)</h1>
-      <p class="subtitle">Abonniere die offiziellen Spielpläne direkt in deinem Smartphone-Kalender oder durchstöbere sie im Browser</p>
+      <p class="subtitle">Abonniere die offiziellen Spielpläne direkt in deinem Smartphone-Kalender oder schaue sie dir im Browser an</p>
     </header>
 
     <div class="card all-teams" style="margin-bottom: 1.5rem;">
@@ -1015,30 +1161,45 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int, curMat
     let currentStatus = 'UPCOMING';
 
     function updateFilters() {
-      const matches = document.querySelectorAll('#spiele .match-item');
-      let visible = 0;
-      matches.forEach(el => {
-        const team = el.getAttribute('data-team');
-        const status = el.getAttribute('data-status');
-        const matchTeam = (currentTeam === 'ALL' || team === currentTeam);
-        const matchStatus = (currentStatus === 'ALL' || status === currentStatus);
-        if (matchTeam && matchStatus) {
-          el.style.display = '';
-          visible++;
+      const groups = document.querySelectorAll('#spiele .spieltag-group');
+      let visibleMatches = 0;
+      let visibleGroups = 0;
+
+      groups.forEach(group => {
+        const matches = group.querySelectorAll('.match-item');
+        let groupVisible = 0;
+        matches.forEach(el => {
+          const team = el.getAttribute('data-team');
+          const status = el.getAttribute('data-status');
+          const matchTeam = (currentTeam === 'ALL' || team === currentTeam);
+          const matchStatus = (currentStatus === 'ALL' || status === currentStatus);
+          if (matchTeam && matchStatus) {
+            el.style.display = '';
+            groupVisible++;
+            visibleMatches++;
+          } else {
+            el.style.display = 'none';
+          }
+        });
+
+        if (groupVisible > 0) {
+          group.style.display = '';
+          visibleGroups++;
         } else {
-          el.style.display = 'none';
+          group.style.display = 'none';
         }
       });
+
       const cnt = document.getElementById('visible-count');
-      if (cnt) cnt.textContent = visible;
+      if (cnt) cnt.textContent = visibleMatches;
 
       // If no upcoming matches are found in this filter, auto-fallback to all
-      if (visible === 0 && currentStatus === 'UPCOMING') {
-        const playedBtn = document.querySelector('.status-filter-btn[data-status="ALL"]');
-        if (playedBtn) {
+      if (visibleMatches === 0 && currentStatus === 'UPCOMING') {
+        const allBtn = document.querySelector('.status-filter-btn[data-status="ALL"]');
+        if (allBtn) {
           currentStatus = 'ALL';
           document.querySelectorAll('.status-filter-btn').forEach(b => b.classList.remove('active'));
-          playedBtn.classList.add('active');
+          allBtn.classList.add('active');
           updateFilters();
         }
       }
@@ -1076,7 +1237,7 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int, curMat
     });
   </script>
 </body>
-</html>`, g.ClubName, g.ClubCode, g.ClubName, g.ClubCode, allCount, g.CurSeasonName, teamCards.String(), g.CurSeasonName, teamPills.String(), curMatchItems.String(), archiveBlock.String())
+</html>`, g.ClubName, g.ClubCode, g.ClubName, g.ClubCode, allCount, g.CurSeasonName, teamCards.String(), g.CurSeasonName, teamPills.String(), curMatchGroups, archiveBlock.String())
 
 	indexPath := filepath.Join(outDir, "index.html")
 	return os.WriteFile(indexPath, []byte(htmlContent), 0644)
