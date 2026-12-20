@@ -1,3 +1,0 @@
-#!/bin/bash
-set -euo pipefail
-exec uvx --from khal ikhal --config ./ikhal.ini
