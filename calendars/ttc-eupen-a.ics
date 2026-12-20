@@ -25,489 +25,484 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:match-796089@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20250913T190000
-DTEND;TZID=Europe/Brussels:20250913T230000
-SUMMARY:[2B] TTC Eupen A vs Minerois D (8-8)
+DTEND;TZID=Europe/Brussels:20250914T000000
+SUMMARY:[2B] A vs Minerois D (8-8)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Minerois D (8-8) (Heimspiel 🏠)\nSpielkla
- sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-ID
- : LgH01/133\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après 
- nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: D
- ouches\nErgebnis: 8-8
+DESCRIPTION:[2B] TTC Eupen A vs Minerois D (Heimspiel 🏠)\nSpielklasse: D
+ ivision 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-ID: LgH0
+ 1/133\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22
+  et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches
+ \nErgebnis: 8-8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-799441@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20250920T190000
-DTEND;TZID=Europe/Brussels:20250920T230000
-SUMMARY:[2B] Herve A vs TTC Eupen A (6-10)
+DTEND;TZID=Europe/Brussels:20250921T000000
+SUMMARY:[2B] Herve A vs A (6-10)
 LOCATION:Hall Omnisports de Herve\, Complexe André Smets - Rue du Stade\, 
  6B\, 4650 HERVE
-DESCRIPTION:[2B] Herve A vs TTC Eupen A (6-10) (Auswärtsspiel ✈️)\nSpi
- elklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSpi
- el-ID: LgH02/133\nSpiellokal: Hall Omnisports de Herve\, Complexe André S
- mets - Rue du Stade\, 6B\, 4650 HERVE\nTelefon: 0497/90.94.82\nHallen-Info
- : Douches\nErgebnis: 6-10
+DESCRIPTION:[2B] Herve A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklass
+ e: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSpiel-ID: 
+ LgH02/133\nSpiellokal: Hall Omnisports de Herve\, Complexe André Smets - 
+ Rue du Stade\, 6B\, 4650 HERVE\nTelefon: 0497/90.94.82\nHallen-Info: Douch
+ es\nErgebnis: 6-10
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-803381@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20250927T190000
-DTEND;TZID=Europe/Brussels:20250927T230000
-SUMMARY:[2B] TTC Eupen A vs Ans F (11-5)
+DTEND;TZID=Europe/Brussels:20250928T000000
+SUMMARY:[2B] A vs Ans F (11-5)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Ans F (11-5) (Heimspiel 🏠)\nSpielklasse:
-  Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 03\nSpiel-ID: Lg
- H03/131\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 
- 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douch
- es\nErgebnis: 11-5
+DESCRIPTION:[2B] TTC Eupen A vs Ans F (Heimspiel 🏠)\nSpielklasse: Divisi
+ on 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 03\nSpiel-ID: LgH03/131
+ \nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et s
+ uivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\nErg
+ ebnis: 11-5
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-806971@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20251011T190000
-DTEND;TZID=Europe/Brussels:20251011T230000
-SUMMARY:[2B] Francorchamps B vs TTC Eupen A (7-9)
+DTEND;TZID=Europe/Brussels:20251012T000000
+SUMMARY:[2B] Francorchamps B vs A (7-9)
 LOCATION:Ecole Communale de Francorchamps (salle:derrière)\, Rue Emile Goe
  dert\, 2\, 4970 Francorchamps
-DESCRIPTION:[2B] Francorchamps B vs TTC Eupen A (7-9) (Auswärtsspiel ✈
- ️)\nSpielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde
- : 04\nSpiel-ID: LgH04/136\nSpiellokal: Ecole Communale de Francorchamps (s
- alle:derrière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 7-
- 9
+DESCRIPTION:[2B] Francorchamps B vs TTC Eupen A (Auswärtsspiel ✈️)\nSp
+ ielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSp
+ iel-ID: LgH04/136\nSpiellokal: Ecole Communale de Francorchamps (salle:der
+ rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 7-9
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-811193@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20251018T190000
-DTEND;TZID=Europe/Brussels:20251018T230000
-SUMMARY:[2B] TTC Eupen A vs Astrid E (8-8)
+DTEND;TZID=Europe/Brussels:20251019T000000
+SUMMARY:[2B] A vs Astrid E (8-8)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Astrid E (8-8) (Heimspiel 🏠)\nSpielklass
- e: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel-ID: 
- LgH05/134\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr
- . 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Dou
- ches\nErgebnis: 8-8
+DESCRIPTION:[2B] TTC Eupen A vs Astrid E (Heimspiel 🏠)\nSpielklasse: Div
+ ision 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel-ID: LgH05/
+ 134\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 e
+ t suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\n
+ Ergebnis: 8-8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-814695@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20251025T190000
-DTEND;TZID=Europe/Brussels:20251025T230000
-SUMMARY:[2B] Chiroux A vs TTC Eupen A (13-3)
+DTEND;TZID=Europe/Brussels:20251026T000000
+SUMMARY:[2B] Chiroux A vs A (13-3)
 LOCATION:SALLE DE GYM ECOLE COMMUNALE\, Rue du Chiroux\, 18\, 4280 THISNES
-DESCRIPTION:[2B] Chiroux A vs TTC Eupen A (13-3) (Auswärtsspiel ✈️)\nS
- pielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 06\nS
- piel-ID: LgH06/135\nSpiellokal: SALLE DE GYM ECOLE COMMUNALE\, Rue du Chir
- oux\, 18\, 4280 THISNES\nErgebnis: 13-3
+DESCRIPTION:[2B] Chiroux A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
+ sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 06\nSpiel-ID
+ : LgH06/135\nSpiellokal: SALLE DE GYM ECOLE COMMUNALE\, Rue du Chiroux\, 1
+ 8\, 4280 THISNES\nErgebnis: 13-3
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-818521@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20251108T190000
-DTEND;TZID=Europe/Brussels:20251108T230000
-SUMMARY:[2B] TTC Eupen A vs Dolhain A (8-8)
+DTEND;TZID=Europe/Brussels:20251109T000000
+SUMMARY:[2B] A vs Dolhain A (8-8)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Dolhain A (8-8) (Heimspiel 🏠)\nSpielklas
- se: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel-ID:
-  LgH07/136\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après n
- r. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Do
- uches\nErgebnis: 8-8
+DESCRIPTION:[2B] TTC Eupen A vs Dolhain A (Heimspiel 🏠)\nSpielklasse: Di
+ vision 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel-ID: LgH07
+ /136\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 
+ et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\
+ nErgebnis: 8-8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-821907@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20251115T190000
-DTEND;TZID=Europe/Brussels:20251115T230000
-SUMMARY:[2B] TTC Eupen A vs Pingouin A (9-7)
+DTEND;TZID=Europe/Brussels:20251116T000000
+SUMMARY:[2B] A vs Pingouin A (9-7)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Pingouin A (9-7) (Heimspiel 🏠)\nSpielkla
- sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 08\nSpiel-ID
- : LgH08/136\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après 
- nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: D
- ouches\nErgebnis: 9-7
+DESCRIPTION:[2B] TTC Eupen A vs Pingouin A (Heimspiel 🏠)\nSpielklasse: D
+ ivision 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 08\nSpiel-ID: LgH0
+ 8/136\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22
+  et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches
+ \nErgebnis: 9-7
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-825933@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20251122T190000
-DTEND;TZID=Europe/Brussels:20251122T230000
-SUMMARY:[2B] Gervina B vs TTC Eupen A (2-14)
+DTEND;TZID=Europe/Brussels:20251123T000000
+SUMMARY:[2B] Gervina B vs A (2-14)
 LOCATION:CENTRE DE FORMATION TENNIS DE TABLE\, RUE LAMBERT MARLET 13\, 4670
   BLEGNY
-DESCRIPTION:[2B] Gervina B vs TTC Eupen A (2-14) (Auswärtsspiel ✈️)\nS
- pielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nS
- piel-ID: LgH09/136\nSpiellokal: CENTRE DE FORMATION TENNIS DE TABLE\, RUE 
- LAMBERT MARLET 13\, 4670 BLEGNY\nHallen-Info: Suivre CFTT.Local avec douch
- es.\nErgebnis: 2-14
+DESCRIPTION:[2B] Gervina B vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
+ sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel-ID
+ : LgH09/136\nSpiellokal: CENTRE DE FORMATION TENNIS DE TABLE\, RUE LAMBERT
+  MARLET 13\, 4670 BLEGNY\nHallen-Info: Suivre CFTT.Local avec douches.\nEr
+ gebnis: 2-14
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-829305@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20251129T190000
-DTEND;TZID=Europe/Brussels:20251129T230000
-SUMMARY:[2B] TTC Eupen A vs Tihange B (14-2)
+DTEND;TZID=Europe/Brussels:20251130T000000
+SUMMARY:[2B] A vs Tihange B (14-2)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Tihange B (14-2) (Heimspiel 🏠)\nSpielkla
- sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nSpiel-ID
- : LgH10/134\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après 
- nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: D
- ouches\nErgebnis: 14-2
+DESCRIPTION:[2B] TTC Eupen A vs Tihange B (Heimspiel 🏠)\nSpielklasse: Di
+ vision 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nSpiel-ID: LgH10
+ /134\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 
+ et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\
+ nErgebnis: 14-2
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-832607@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20251206T190000
-DTEND;TZID=Europe/Brussels:20251206T230000
-SUMMARY:[2B] Ninane C vs TTC Eupen A (6-10)
+DTEND;TZID=Europe/Brussels:20251207T000000
+SUMMARY:[2B] Ninane C vs A (6-10)
 LOCATION:HALL OMNISPORTS DE NINANE\, Rue de la Loignerie\, 19\, 4050 Ninane
-DESCRIPTION:[2B] Ninane C vs TTC Eupen A (6-10) (Auswärtsspiel ✈️)\nSp
- ielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSp
- iel-ID: LgH11/135\nSpiellokal: HALL OMNISPORTS DE NINANE\, Rue de la Loign
- erie\, 19\, 4050 Ninane\nTelefon: 0497/324203\nErgebnis: 6-10
+DESCRIPTION:[2B] Ninane C vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
+ se: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-ID:
+  LgH11/135\nSpiellokal: HALL OMNISPORTS DE NINANE\, Rue de la Loignerie\, 
+ 19\, 4050 Ninane\nTelefon: 0497/324203\nErgebnis: 6-10
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-839587@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20260117T190000
-DTEND;TZID=Europe/Brussels:20260117T230000
-SUMMARY:[2B] TTC Eupen A vs Herve A (8-8)
+DTEND;TZID=Europe/Brussels:20260118T000000
+SUMMARY:[2B] A vs Herve A (8-8)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Herve A (8-8) (Heimspiel 🏠)\nSpielklasse
- : Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 13\nSpiel-ID: L
- gH13/133\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr.
-  22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douc
- hes\nErgebnis: 8-8
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-845892@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
-DTSTART;TZID=Europe/Brussels:20260124T190000
-DTEND;TZID=Europe/Brussels:20260124T230000
-SUMMARY:[2B] Ans F vs TTC Eupen A (0-16 ff)
-LOCATION:Complexe\, Route militaire\, 401\, 4432 ALLEUR
-DESCRIPTION:[2B] Ans F vs TTC Eupen A (0-16 ff) (Auswärtsspiel ✈️)\nSp
- ielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 14\nSp
- iel-ID: LgH14/131\nSpiellokal: Complexe\, Route militaire\, 401\, 4432 ALL
- EUR\nHallen-Info: semelles blanches ou non-marquantes obligatoires\nErgebn
- is: 0-16 ff
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-836055@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
-DTSTART;TZID=Europe/Brussels:20260131T190000
-DTEND;TZID=Europe/Brussels:20260131T230000
-SUMMARY:[2B] Minerois D vs TTC Eupen A (8-8)
-LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
-DESCRIPTION:[2B] Minerois D vs TTC Eupen A (8-8) (Auswärtsspiel ✈️)\nS
- pielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 12\nS
- piel-ID: LgH12/133\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 
- 4890 FROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 8-8
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-848087@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
-DTSTART;TZID=Europe/Brussels:20260207T190000
-DTEND;TZID=Europe/Brussels:20260207T230000
-SUMMARY:[2B] TTC Eupen A vs Francorchamps B (13-3)
-LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
- chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Francorchamps B (13-3) (Heimspiel 🏠)\nSp
- ielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 15\nSp
- iel-ID: LgH15/136\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée a
- près nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-I
- nfo: Douches\nErgebnis: 13-3
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-852781@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
-DTSTART;TZID=Europe/Brussels:20260214T190000
-DTEND;TZID=Europe/Brussels:20260214T230000
-SUMMARY:[2B] Astrid E vs TTC Eupen A (8-8)
-LOCATION:RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\, 114\, 4040 HER
- STAL
-DESCRIPTION:[2B] Astrid E vs TTC Eupen A (8-8) (Auswärtsspiel ✈️)\nSpi
- elklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 16\nSpi
- el-ID: LgH16/134\nSpiellokal: RCTT ASTRID (Salle André Malpas)\, Rue du D
- oyard\, 114\, 4040 HERSTAL\nTelefon: 04/240.17.32\nHallen-Info: Douches\nE
+DESCRIPTION:[2B] TTC Eupen A vs Herve A (Heimspiel 🏠)\nSpielklasse: Divi
+ sion 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 13\nSpiel-ID: LgH13/1
+ 33\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et
+  suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\nE
  rgebnis: 8-8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:match-856843@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
-DTSTART;TZID=Europe/Brussels:20260307T190000
-DTEND;TZID=Europe/Brussels:20260307T230000
-SUMMARY:[2B] TTC Eupen A vs Chiroux A (5-11)
+UID:match-845892@tabt.frenoy.net
+DTSTAMP:20261220T140503Z
+DTSTART;TZID=Europe/Brussels:20260124T190000
+DTEND;TZID=Europe/Brussels:20260125T000000
+SUMMARY:[2B] Ans F vs A (0-16 ff)
+LOCATION:Complexe\, Route militaire\, 401\, 4432 ALLEUR
+DESCRIPTION:[2B] Ans F vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklasse:
+  Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 14\nSpiel-ID: Lg
+ H14/131\nSpiellokal: Complexe\, Route militaire\, 401\, 4432 ALLEUR\nHalle
+ n-Info: semelles blanches ou non-marquantes obligatoires\nErgebnis: 0-16 f
+ f
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-836055@tabt.frenoy.net
+DTSTAMP:20261220T140503Z
+DTSTART;TZID=Europe/Brussels:20260131T190000
+DTEND;TZID=Europe/Brussels:20260201T000000
+SUMMARY:[2B] Minerois D vs A (8-8)
+LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
+DESCRIPTION:[2B] Minerois D vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkl
+ asse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 12\nSpiel-I
+ D: LgH12/133\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 F
+ ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 8-8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-848087@tabt.frenoy.net
+DTSTAMP:20261220T140503Z
+DTSTART;TZID=Europe/Brussels:20260207T190000
+DTEND;TZID=Europe/Brussels:20260208T000000
+SUMMARY:[2B] A vs Francorchamps B (13-3)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Chiroux A (5-11) (Heimspiel 🏠)\nSpielkla
- sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 17\nSpiel-ID
- : LgH17/135\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après 
- nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: D
- ouches\nErgebnis: 5-11
+DESCRIPTION:[2B] TTC Eupen A vs Francorchamps B (Heimspiel 🏠)\nSpielklas
+ se: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 15\nSpiel-ID:
+  LgH15/136\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après n
+ r. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Do
+ uches\nErgebnis: 13-3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-852781@tabt.frenoy.net
+DTSTAMP:20261220T140503Z
+DTSTART;TZID=Europe/Brussels:20260214T190000
+DTEND;TZID=Europe/Brussels:20260215T000000
+SUMMARY:[2B] Astrid E vs A (8-8)
+LOCATION:RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\, 114\, 4040 HER
+ STAL
+DESCRIPTION:[2B] Astrid E vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
+ se: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 16\nSpiel-ID:
+  LgH16/134\nSpiellokal: RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\
+ , 114\, 4040 HERSTAL\nTelefon: 04/240.17.32\nHallen-Info: Douches\nErgebni
+ s: 8-8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-856843@tabt.frenoy.net
+DTSTAMP:20261220T140503Z
+DTSTART;TZID=Europe/Brussels:20260307T190000
+DTEND;TZID=Europe/Brussels:20260308T000000
+SUMMARY:[2B] A vs Chiroux A (5-11)
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[2B] TTC Eupen A vs Chiroux A (Heimspiel 🏠)\nSpielklasse: Di
+ vision 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 17\nSpiel-ID: LgH17
+ /135\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 
+ et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\
+ nErgebnis: 5-11
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-858571@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20260313T200000
-DTEND;TZID=Europe/Brussels:20260314T000000
-SUMMARY:[2B] Dolhain A vs TTC Eupen A (9-7)
+DTEND;TZID=Europe/Brussels:20260314T010000
+SUMMARY:[2B] Dolhain A vs A (9-7)
 LOCATION:Hall sportif de Dolhain\, Rue Wilson 54\, 4830 DOLHAIN-LIMBOURG
-DESCRIPTION:[2B] Dolhain A vs TTC Eupen A (9-7) (Auswärtsspiel ✈️)\nSp
- ielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSp
- iel-ID: LgH18/136\nSpiellokal: Hall sportif de Dolhain\, Rue Wilson 54\, 4
- 830 DOLHAIN-LIMBOURG\nTelefon: 0497/488019\nHallen-Info: Douche\nErgebnis:
-  9-7
+DESCRIPTION:[2B] Dolhain A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
+ sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSpiel-ID
+ : LgH18/136\nSpiellokal: Hall sportif de Dolhain\, Rue Wilson 54\, 4830 DO
+ LHAIN-LIMBOURG\nTelefon: 0497/488019\nHallen-Info: Douche\nErgebnis: 9-7
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-864715@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20260328T190000
-DTEND;TZID=Europe/Brussels:20260328T230000
-SUMMARY:[2B] Pingouin A vs TTC Eupen A (7-9)
+DTEND;TZID=Europe/Brussels:20260329T000000
+SUMMARY:[2B] Pingouin A vs A (7-9)
 LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
-DESCRIPTION:[2B] Pingouin A vs TTC Eupen A (7-9) (Auswärtsspiel ✈️)\nS
- pielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nS
- piel-ID: LgH19/136\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 
- 4820 DISON\nHallen-Info: Douches\nErgebnis: 7-9
+DESCRIPTION:[2B] Pingouin A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkl
+ asse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-I
+ D: LgH19/136\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 D
+ ISON\nHallen-Info: Douches\nErgebnis: 7-9
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-868491@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20260404T190000
-DTEND;TZID=Europe/Brussels:20260404T230000
-SUMMARY:[2B] TTC Eupen A vs Gervina B (13-3)
+DTEND;TZID=Europe/Brussels:20260405T000000
+SUMMARY:[2B] A vs Gervina B (13-3)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Gervina B (13-3) (Heimspiel 🏠)\nSpielkla
- sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 20\nSpiel-ID
- : LgH20/136\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après 
- nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: D
- ouches\nErgebnis: 13-3
+DESCRIPTION:[2B] TTC Eupen A vs Gervina B (Heimspiel 🏠)\nSpielklasse: Di
+ vision 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 20\nSpiel-ID: LgH20
+ /136\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 
+ et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\
+ nErgebnis: 13-3
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-872669@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20260418T190000
-DTEND;TZID=Europe/Brussels:20260418T230000
-SUMMARY:[2B] Tihange B vs TTC Eupen A (9-7)
+DTEND;TZID=Europe/Brussels:20260419T000000
+SUMMARY:[2B] Tihange B vs A (9-7)
 LOCATION:GYMNASE COMMUNAL\, Rue du Centre\, 21\, 4500 HUY
-DESCRIPTION:[2B] Tihange B vs TTC Eupen A (9-7) (Auswärtsspiel ✈️)\nSp
- ielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 21\nSp
- iel-ID: LgH21/134\nSpiellokal: GYMNASE COMMUNAL\, Rue du Centre\, 21\, 450
- 0 HUY\nHallen-Info: Douches\nErgebnis: 9-7
+DESCRIPTION:[2B] Tihange B vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
+ sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 21\nSpiel-ID
+ : LgH21/134\nSpiellokal: GYMNASE COMMUNAL\, Rue du Centre\, 21\, 4500 HUY\
+ nHallen-Info: Douches\nErgebnis: 9-7
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-874117@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20260425T190000
-DTEND;TZID=Europe/Brussels:20260425T230000
-SUMMARY:[2B] TTC Eupen A vs Ninane C (16-0 ff)
+DTEND;TZID=Europe/Brussels:20260426T000000
+SUMMARY:[2B] A vs Ninane C (16-0 ff)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2B] TTC Eupen A vs Ninane C (16-0 ff) (Heimspiel 🏠)\nSpielk
- lasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-
- ID: LgH22/135\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée aprè
- s nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info:
-  Douches\nErgebnis: 16-0 ff
+DESCRIPTION:[2B] TTC Eupen A vs Ninane C (Heimspiel 🏠)\nSpielklasse: Div
+ ision 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-ID: LgH22/
+ 135\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 e
+ t suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\n
+ Ergebnis: 16-0 ff
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-879480@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20260919T190000
-DTEND;TZID=Europe/Brussels:20260919T230000
-SUMMARY:[2C] Pingouin A vs TTC Eupen A (4-12)
+DTEND;TZID=Europe/Brussels:20260920T000000
+SUMMARY:[2C] Pingouin A vs A (4-12)
 LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
-DESCRIPTION:[2C] Pingouin A vs TTC Eupen A (4-12) (Auswärtsspiel ✈️)\n
- Spielklasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 01\n
- Spiel-ID: LgH01/141\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\,
-  4820 DISON\nHallen-Info: Douches\nErgebnis: 4-12
+DESCRIPTION:[2C] Pingouin A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkl
+ asse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-I
+ D: LgH01/141\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 D
+ ISON\nHallen-Info: Douches\nErgebnis: 4-12
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-883068@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20260926T190000
-DTEND;TZID=Europe/Brussels:20260926T230000
-SUMMARY:[2C] TTC Eupen A vs Oupeye A (10-6)
+DTEND;TZID=Europe/Brussels:20260927T000000
+SUMMARY:[2C] A vs Oupeye A (10-6)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2C] TTC Eupen A vs Oupeye A (10-6) (Heimspiel 🏠)\nSpielklas
- se: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSpiel-ID:
-  LgH02/141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après n
- r. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Do
- uches\nErgebnis: 10-6
+DESCRIPTION:[2C] TTC Eupen A vs Oupeye A (Heimspiel 🏠)\nSpielklasse: Div
+ ision 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSpiel-ID: LgH02/
+ 141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 e
+ t suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\n
+ Ergebnis: 10-6
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-886214@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20261003T190000
-DTEND;TZID=Europe/Brussels:20261003T230000
-SUMMARY:[2C] Aubel A vs TTC Eupen A (8-8)
+DTEND;TZID=Europe/Brussels:20261004T000000
+SUMMARY:[2C] Aubel A vs A (8-8)
 LOCATION:HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL
-DESCRIPTION:[2C] Aubel A vs TTC Eupen A (8-8) (Auswärtsspiel ✈️)\nSpie
- lklasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 03\nSpie
- l-ID: LgH03/141\nSpiellokal: HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUB
- EL\nTelefon: 087/68.79.00\nHallen-Info: Plus de paiement liquide au bar. P
- résence d'une machine à jetons dans le hall d'entrée. Attention\, la ma
- chine ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 8-8
+DESCRIPTION:[2C] Aubel A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklass
+ e: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 03\nSpiel-ID: 
+ LgH03/141\nSpiellokal: HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL\nTe
+ lefon: 087/68.79.00\nHallen-Info: Plus de paiement liquide au bar. Présen
+ ce d'une machine à jetons dans le hall d'entrée. Attention\, la machine 
+ ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 8-8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-889718@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20261010T190000
-DTEND;TZID=Europe/Brussels:20261010T230000
-SUMMARY:[2C] TTC Eupen A vs St Hubert A (13-3)
+DTEND;TZID=Europe/Brussels:20261011T000000
+SUMMARY:[2C] A vs St Hubert A (13-3)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2C] TTC Eupen A vs St Hubert A (13-3) (Heimspiel 🏠)\nSpielk
- lasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSpiel-
- ID: LgH04/141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée aprè
- s nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info:
-  Douches\nErgebnis: 13-3
+DESCRIPTION:[2C] TTC Eupen A vs St Hubert A (Heimspiel 🏠)\nSpielklasse: 
+ Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSpiel-ID: LgH
+ 04/141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 2
+ 2 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douche
+ s\nErgebnis: 13-3
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-893156@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20261017T190000
-DTEND;TZID=Europe/Brussels:20261017T230000
-SUMMARY:[2C] Ans F vs TTC Eupen A (3-13)
+DTEND;TZID=Europe/Brussels:20261018T000000
+SUMMARY:[2C] Ans F vs A (3-13)
 LOCATION:Complexe\, Route militaire\, 401\, 4432 ALLEUR
-DESCRIPTION:[2C] Ans F vs TTC Eupen A (3-13) (Auswärtsspiel ✈️)\nSpiel
- klasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel
- -ID: LgH05/141\nSpiellokal: Complexe\, Route militaire\, 401\, 4432 ALLEUR
- \nHallen-Info: semelles blanches ou non-marquantes obligatoires\nErgebnis:
-  3-13
+DESCRIPTION:[2C] Ans F vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklasse:
+  Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel-ID: Lg
+ H05/141\nSpiellokal: Complexe\, Route militaire\, 401\, 4432 ALLEUR\nHalle
+ n-Info: semelles blanches ou non-marquantes obligatoires\nErgebnis: 3-13
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-896742@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20261031T190000
-DTEND;TZID=Europe/Brussels:20261031T230000
-SUMMARY:[2C] TTC Eupen A vs Astrid E (8-8)
+DTEND;TZID=Europe/Brussels:20261101T000000
+SUMMARY:[2C] A vs Astrid E (8-8)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2C] TTC Eupen A vs Astrid E (8-8) (Heimspiel 🏠)\nSpielklass
- e: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 06\nSpiel-ID: 
- LgH06/141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr
- . 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Dou
- ches\nErgebnis: 8-8
+DESCRIPTION:[2C] TTC Eupen A vs Astrid E (Heimspiel 🏠)\nSpielklasse: Div
+ ision 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 06\nSpiel-ID: LgH06/
+ 141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 e
+ t suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\n
+ Ergebnis: 8-8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-898622@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20261107T190000
-DTEND;TZID=Europe/Brussels:20261107T230000
-SUMMARY:[2C] Minerois C vs TTC Eupen A (0-0 fg)
+DTEND;TZID=Europe/Brussels:20261108T000000
+SUMMARY:[2C] Minerois C vs A (0-0 fg)
 LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
-DESCRIPTION:[2C] Minerois C vs TTC Eupen A (0-0 fg) (Auswärtsspiel ✈️)
- \nSpielklasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 07
- \nSpiel-ID: LgH07/141\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A
- \, 4890 FROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 0
- -0 fg
+DESCRIPTION:[2C] Minerois C vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkl
+ asse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel-I
+ D: LgH07/141\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 F
+ ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 0-0 fg
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-903230@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20261114T190000
-DTEND;TZID=Europe/Brussels:20261114T230000
-SUMMARY:[2C] TTC Eupen A vs R. Montegnee B (11-5)
+DTEND;TZID=Europe/Brussels:20261115T000000
+SUMMARY:[2C] A vs R. Montegnee B (11-5)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2C] TTC Eupen A vs R. Montegnee B (11-5) (Heimspiel 🏠)\nSpi
- elklasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 08\nSpi
- el-ID: LgH08/141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée ap
- rès nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-In
- fo: Douches\nErgebnis: 11-5
+DESCRIPTION:[2C] TTC Eupen A vs R. Montegnee B (Heimspiel 🏠)\nSpielklass
+ e: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 08\nSpiel-ID: 
+ LgH08/141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr
+ . 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Dou
+ ches\nErgebnis: 11-5
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-907104@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20261128T190000
-DTEND;TZID=Europe/Brussels:20261128T230000
-SUMMARY:[2C] Ts Retinne A vs TTC Eupen A (3-13)
+DTEND;TZID=Europe/Brussels:20261129T000000
+SUMMARY:[2C] Ts Retinne A vs A (3-13)
 LOCATION:Salle les amis du Vieux Retinne\, Place du Marché 9\, 4621 RETINN
  E
-DESCRIPTION:[2C] Ts Retinne A vs TTC Eupen A (3-13) (Auswärtsspiel ✈️)
- \nSpielklasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 09
- \nSpiel-ID: LgH09/141\nSpiellokal: Salle les amis du Vieux Retinne\, Place
-  du Marché 9\, 4621 RETINNE\nTelefon: 0495.15.18.38\nHallen-Info: . Douch
- es\nErgebnis: 3-13
+DESCRIPTION:[2C] Ts Retinne A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpiel
+ klasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel
+ -ID: LgH09/141\nSpiellokal: Salle les amis du Vieux Retinne\, Place du Mar
+ ché 9\, 4621 RETINNE\nTelefon: 0495.15.18.38\nHallen-Info: . Douches\nErg
+ ebnis: 3-13
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-909878@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20261205T190000
-DTEND;TZID=Europe/Brussels:20261205T230000
-SUMMARY:[2C] Malmedy A vs TTC Eupen A (4-12)
+DTEND;TZID=Europe/Brussels:20261206T000000
+SUMMARY:[2C] Malmedy A vs A (4-12)
 LOCATION:ECOLE COMMUNALE\, Ruelle des Capucins\, 2\, 4960 MALMEDY
-DESCRIPTION:[2C] Malmedy A vs TTC Eupen A (4-12) (Auswärtsspiel ✈️)\nS
- pielklasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nS
- piel-ID: LgH10/141\nSpiellokal: ECOLE COMMUNALE\, Ruelle des Capucins\, 2\
- , 4960 MALMEDY\nTelefon: 0476335174\nHallen-Info: Vestiaires et douches di
- sponibles - accès en voiture par l'avenue de la Centenaire\nErgebnis: 4-1
- 2
+DESCRIPTION:[2C] Malmedy A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
+ sse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nSpiel-ID
+ : LgH10/141\nSpiellokal: ECOLE COMMUNALE\, Ruelle des Capucins\, 2\, 4960 
+ MALMEDY\nTelefon: 0476335174\nHallen-Info: Vestiaires et douches disponibl
+ es - accès en voiture par l'avenue de la Centenaire\nErgebnis: 4-12
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-912766@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20261212T190000
-DTEND;TZID=Europe/Brussels:20261212T230000
-SUMMARY:[2C] TTC Eupen A vs Prayon A (16-0 ff)
+DTEND;TZID=Europe/Brussels:20261213T000000
+SUMMARY:[2C] A vs Prayon A (16-0 ff)
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2C] TTC Eupen A vs Prayon A (16-0 ff) (Heimspiel 🏠)\nSpielk
- lasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-
- ID: LgH11/143\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée aprè
- s nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info:
-  Douches\nErgebnis: 16-0 ff
+DESCRIPTION:[2C] TTC Eupen A vs Prayon A (Heimspiel 🏠)\nSpielklasse: Div
+ ision 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-ID: LgH11/
+ 143\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 e
+ t suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\n
+ Ergebnis: 16-0 ff
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH12/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270116T190000
-DTEND;TZID=Europe/Brussels:20270116T230000
-SUMMARY:[2C] TTC Eupen A vs Pingouin A
+DTEND;TZID=Europe/Brussels:20270117T000000
+SUMMARY:[2C] A vs Pingouin A
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
 DESCRIPTION:[2C] TTC Eupen A vs Pingouin A (Heimspiel 🏠)\nSpielklasse: D
@@ -518,10 +513,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH13/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270123T190000
-DTEND;TZID=Europe/Brussels:20270123T230000
-SUMMARY:[2C] Oupeye A vs TTC Eupen A
+DTEND;TZID=Europe/Brussels:20270124T000000
+SUMMARY:[2C] Oupeye A vs A
 LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
  ARGENTEAU
 DESCRIPTION:[2C] Oupeye A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
@@ -532,10 +527,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH14/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270130T190000
-DTEND;TZID=Europe/Brussels:20270130T230000
-SUMMARY:[2C] TTC Eupen A vs Aubel A
+DTEND;TZID=Europe/Brussels:20270131T000000
+SUMMARY:[2C] A vs Aubel A
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
 DESCRIPTION:[2C] TTC Eupen A vs Aubel A (Heimspiel 🏠)\nSpielklasse: Divi
@@ -546,10 +541,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH15/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270213T190000
-DTEND;TZID=Europe/Brussels:20270213T230000
-SUMMARY:[2C] St Hubert A vs TTC Eupen A
+DTEND;TZID=Europe/Brussels:20270214T000000
+SUMMARY:[2C] St Hubert A vs A
 LOCATION:Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4\, 4020 LIEGE
 DESCRIPTION:[2C] St Hubert A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielk
  lasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 15\nSpiel-
@@ -559,10 +554,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH16/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270220T190000
-DTEND;TZID=Europe/Brussels:20270220T230000
-SUMMARY:[2C] TTC Eupen A vs Ans F
+DTEND;TZID=Europe/Brussels:20270221T000000
+SUMMARY:[2C] A vs Ans F
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
 DESCRIPTION:[2C] TTC Eupen A vs Ans F (Heimspiel 🏠)\nSpielklasse: Divisi
@@ -573,10 +568,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH17/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270306T190000
-DTEND;TZID=Europe/Brussels:20270306T230000
-SUMMARY:[2C] Astrid E vs TTC Eupen A
+DTEND;TZID=Europe/Brussels:20270307T000000
+SUMMARY:[2C] Astrid E vs A
 LOCATION:RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\, 114\, 4040 HER
  STAL
 DESCRIPTION:[2C] Astrid E vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
@@ -587,25 +582,25 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH18/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270313T190000
-DTEND;TZID=Europe/Brussels:20270313T230000
-SUMMARY:[2C] TTC Eupen A vs Minerois C (0-0 (fg))
+DTEND;TZID=Europe/Brussels:20270314T000000
+SUMMARY:[2C] A vs Minerois C (0-0 (fg))
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
-DESCRIPTION:[2C] TTC Eupen A vs Minerois C (0-0 (fg)) (Heimspiel 🏠)\nSpi
- elklasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSpi
- el-ID: LgH18/141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée ap
- rès nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-In
- fo: Douches\nErgebnis: 0-0 (fg)
+DESCRIPTION:[2C] TTC Eupen A vs Minerois C (Heimspiel 🏠)\nSpielklasse: D
+ ivision 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSpiel-ID: LgH1
+ 8/141\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22
+  et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches
+ \nErgebnis: 0-0 (fg)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH19/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270327T190000
-DTEND;TZID=Europe/Brussels:20270327T230000
-SUMMARY:[2C] R. Montegnee B vs TTC Eupen A
+DTEND;TZID=Europe/Brussels:20270328T000000
+SUMMARY:[2C] R. Montegnee B vs A
 LOCATION:GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botresses 2\, 4420 MONTEGNE
  E
 DESCRIPTION:[2C] R. Montegnee B vs TTC Eupen A (Auswärtsspiel ✈️)\nSpi
@@ -616,10 +611,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH20/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270410T190000
-DTEND;TZID=Europe/Brussels:20270410T230000
-SUMMARY:[2C] TTC Eupen A vs Ts Retinne A
+DTEND;TZID=Europe/Brussels:20270411T000000
+SUMMARY:[2C] A vs Ts Retinne A
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
 DESCRIPTION:[2C] TTC Eupen A vs Ts Retinne A (Heimspiel 🏠)\nSpielklasse:
@@ -631,10 +626,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH21/141@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270417T190000
-DTEND;TZID=Europe/Brussels:20270417T230000
-SUMMARY:[2C] TTC Eupen A vs Malmedy A
+DTEND;TZID=Europe/Brussels:20270418T000000
+SUMMARY:[2C] A vs Malmedy A
 LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
  chemin)\, 4700 EUPEN
 DESCRIPTION:[2C] TTC Eupen A vs Malmedy A (Heimspiel 🏠)\nSpielklasse: Di
@@ -645,10 +640,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH22/143@tabt.frenoy.net
-DTSTAMP:20261220T134854Z
+DTSTAMP:20261220T140503Z
 DTSTART;TZID=Europe/Brussels:20270424T190000
-DTEND;TZID=Europe/Brussels:20270424T230000
-SUMMARY:[2C] Prayon A vs TTC Eupen A
+DTEND;TZID=Europe/Brussels:20270425T000000
+SUMMARY:[2C] Prayon A vs A
 LOCATION:ECOLE DU CENTRE\, Grand'Rue\, 186\, 4870 TROOZ
 DESCRIPTION:[2C] Prayon A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
  se: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-ID:

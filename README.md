@@ -47,7 +47,7 @@ go build -o ttcal .
 | `-season` | `0` | Season ID (`0` automatically detects current season) |
 | `-out` | `./calendars` | Output directory for `.ics` files |
 | `-vdir` | `""` | Optional directory to write 1-event-per-file format for `khal`/`vdirsyncer` |
-| `-duration` | `4h` | Estimated match duration (e.g. `4h`, `3h30m`) |
+| `-duration` | `5h` | Estimated match duration (e.g. `5h`, `4h`) |
 | `-endpoint` | `https://api.aftt.be/0.7/` | TabT API endpoint URL |
 | `-insecure` | `false` | Skip TLS certificate verification |
 
