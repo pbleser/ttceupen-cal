@@ -389,8 +389,8 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
         <p class="div-name">%s</p>
         <p class="match-count">%d matchs programmés</p>
         <div class="actions">
-          <a class="btn primary" href="webcal://pbleser.github.io/ttcal/%s">S'abonner (iPhone / Mac / Outlook)</a>
-          <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttcal%%2F%s" target="_blank" rel="noopener">Google Calendar</a>
+          <a class="btn primary" href="webcal://pbleser.github.io/ttceupen-cal/%s">S'abonner (iPhone / Mac / Outlook)</a>
+          <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttceupen-cal%%2F%s" target="_blank" rel="noopener">Google Calendar</a>
           <a class="btn text" href="%s" download>Télécharger .ics</a>
         </div>
       </div>`,
@@ -510,8 +510,8 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
       <p class="div-name">Tous les matchs de la saison pour le club</p>
       <p class="match-count">%d matchs programmés</p>
       <div class="actions" style="flex-direction: row; flex-wrap: wrap;">
-        <a class="btn primary" style="flex: 1;" href="webcal://pbleser.github.io/ttcal/ttc-eupen-all.ics">S'abonner (iPhone / Mac / Outlook)</a>
-        <a class="btn secondary" style="flex: 1;" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttcal%%2Fttc-eupen-all.ics" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="btn primary" style="flex: 1;" href="webcal://pbleser.github.io/ttceupen-cal/ttc-eupen-all.ics">S'abonner (iPhone / Mac / Outlook)</a>
+        <a class="btn secondary" style="flex: 1;" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttceupen-cal%%2Fttc-eupen-all.ics" target="_blank" rel="noopener">Google Calendar</a>
         <a class="btn text" href="ttc-eupen-all.ics" download>Télécharger .ics</a>
       </div>
     </div>
