@@ -18,6 +18,7 @@ func main() {
 	seasonFlag := flag.Int("season", 0, "Season ID (0 for current season)")
 	outDirFlag := flag.String("out", "./calendars", "Output directory for .ics files")
 	durationFlag := flag.String("duration", "4h", "Estimated match duration (e.g. 4h, 3h30m)")
+	includePrevFlag := flag.Bool("include-previous", true, "Include matches from 1 previous season for rolling history")
 	vdirFlag := flag.String("vdir", "", "Optional directory to output 1-event-per-file format for vdir/khal")
 	endpointFlag := flag.String("endpoint", "https://api.aftt.be/0.7/", "TabT SOAP API endpoint")
 	insecureFlag := flag.Bool("insecure", false, "Skip TLS certificate verification")
@@ -77,17 +78,63 @@ func main() {
 		fmt.Printf("  • Team %s: %s (Div ID: %d)\n", t.Team, t.DivisionName, t.DivisionId)
 	}
 
-	// Retrieve matches for the club
-	fmt.Printf("\nRetrieving matches for club %s...\n", *clubFlag)
+	// Retrieve matches for current season
+	fmt.Printf("\nRetrieving matches for club %s (season %d)...\n", *clubFlag, season)
 	matchesResp, err := client.GetMatches(ctx, *clubFlag, "", season)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Failed to retrieve matches: %v\n", err)
 		os.Exit(1)
 	}
-	fmt.Printf("Retrieved %d total match entries.\n", matchesResp.MatchCount)
+	fmt.Printf("Retrieved %d match entries for season %d.\n", matchesResp.MatchCount, season)
+
+	currentTeams := teamsResp.TeamEntries
+	allTeams := append([]tabt.TeamEntry{}, teamsResp.TeamEntries...)
+	allMatches := append([]tabt.MatchEntry{}, matchesResp.TeamMatchesEntries...)
+
+	// Include exactly 1 previous season if enabled
+	if *includePrevFlag && season > 1 {
+		prevSeason := season - 1
+		fmt.Printf("\nRetrieving previous season %d for rolling history...\n", prevSeason)
+		prevTeamsResp, err := client.GetClubTeams(ctx, *clubFlag, prevSeason)
+		if err != nil {
+			fmt.Printf("Notice: could not retrieve teams for previous season %d: %v\n", prevSeason, err)
+		} else {
+			allTeams = append(allTeams, prevTeamsResp.TeamEntries...)
+		}
+
+		prevMatchesResp, err := client.GetMatches(ctx, *clubFlag, "", prevSeason)
+		if err != nil {
+			fmt.Printf("Notice: could not retrieve matches for previous season %d: %v\n", prevSeason, err)
+		} else {
+			allMatches = append(allMatches, prevMatchesResp.TeamMatchesEntries...)
+			fmt.Printf("Added %d matches from previous season %d.\n", len(prevMatchesResp.TeamMatchesEntries), prevSeason)
+		}
+	}
+
+	// Summer transition guard: if new season has no teams yet, fallback to previous season's teams
+	if len(currentTeams) == 0 && len(allTeams) > 0 {
+		currentTeams = allTeams
+	}
+
+	// Deduplicate matches by unique ID
+	var combinedMatches []tabt.MatchEntry
+	seenMatch := make(map[string]bool)
+	for _, m := range allMatches {
+		uid := m.MatchUniqueId
+		if uid == "" {
+			uid = m.MatchId
+		}
+		if uid != "" {
+			if seenMatch[uid] {
+				continue
+			}
+			seenMatch[uid] = true
+		}
+		combinedMatches = append(combinedMatches, m)
+	}
 
 	// Create generator
-	gen, err := ical.NewGenerator(*clubFlag, clubName, teamsResp.TeamEntries, duration)
+	gen, err := ical.NewGenerator(*clubFlag, clubName, currentTeams, allTeams, duration)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error creating ical generator: %v\n", err)
 		os.Exit(1)
@@ -100,7 +147,7 @@ func main() {
 	}
 	fmt.Printf("\nGenerating iCalendar (.ics) files into %s...\n", absOutDir)
 
-	results, err := gen.WriteCalendars(matchesResp.TeamMatchesEntries, absOutDir)
+	results, err := gen.WriteCalendars(combinedMatches, absOutDir)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Failed to write calendars: %v\n", err)
 		os.Exit(1)
@@ -123,7 +170,7 @@ func main() {
 		if err != nil {
 			absVdir = *vdirFlag
 		}
-		vCount, err := gen.WriteVdir(matchesResp.TeamMatchesEntries, absVdir)
+		vCount, err := gen.WriteVdir(combinedMatches, absVdir)
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "Failed to write vdir: %v\n", err)
 		} else {

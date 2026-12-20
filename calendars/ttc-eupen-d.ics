@@ -24,8 +24,326 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:match-796033@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20250913T190000
+DTEND;TZID=Europe/Brussels:20250913T230000
+SUMMARY:[5G] TTC Eupen D vs Emael B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Emael B (Heimspiel 🏠)\nSpielklasse: Divi
+ sion 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-ID: LgH01/3
+ 33\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et
+  suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\nE
+ rgebnis: 12-4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-799413@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20250920T190000
+DTEND;TZID=Europe/Brussels:20250920T230000
+SUMMARY:[5G] Herve C vs TTC Eupen D
+LOCATION:Hall Omnisports de Herve\, Complexe André Smets - Rue du Stade\, 
+ 6B\, 4650 HERVE
+DESCRIPTION:[5G] Herve C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklass
+ e: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSpiel-ID: 
+ LgH02/333\nSpiellokal: Hall Omnisports de Herve\, Complexe André Smets - 
+ Rue du Stade\, 6B\, 4650 HERVE\nTelefon: 0497/90.94.82\nHallen-Info: Douch
+ es\nErgebnis: 3-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-803377@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20250927T190000
+DTEND;TZID=Europe/Brussels:20250927T230000
+SUMMARY:[5G] TTC Eupen D vs Kttc Recht-St.vith B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Kttc Recht-St.vith B (Heimspiel 🏠)\nSpie
+ lklasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 03\nSpie
+ l-ID: LgH03/331\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée apr
+ ès nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Inf
+ o: Douches\nErgebnis: 12-4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-804214@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20251011T190000
+DTEND;TZID=Europe/Brussels:20251011T230000
+SUMMARY:[5G] Raeren B vs TTC Eupen D
+LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
+DESCRIPTION:[5G] Raeren B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
+ se: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSpiel-ID:
+  LgH04/336\nSpiellokal: HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Rae
+ ren\nHallen-Info: Douches\nErgebnis: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-811191@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20251018T190000
+DTEND;TZID=Europe/Brussels:20251018T230000
+SUMMARY:[5G] TTC Eupen D vs Ts Retinne D
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Ts Retinne D (Heimspiel 🏠)\nSpielklasse:
+  Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel-ID: Lg
+ H05/334\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 
+ 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douch
+ es\nErgebnis: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-814217@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20251025T190000
+DTEND;TZID=Europe/Brussels:20251025T230000
+SUMMARY:[5G] Kttc Recht-St.vith C vs TTC Eupen D
+LOCATION:SPORTHALLE RECHT\, Zum Kuhnenbrunnen 17\, 4780 RECHT
+DESCRIPTION:[5G] Kttc Recht-St.vith C vs TTC Eupen D (Auswärtsspiel ✈️
+ )\nSpielklasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 0
+ 6\nSpiel-ID: LgH06/335\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 1
+ 7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nErgebnis: 3-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-818509@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20251108T190000
+DTEND;TZID=Europe/Brussels:20251108T230000
+SUMMARY:[5G] TTC Eupen D vs Crisnee C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Crisnee C (Heimspiel 🏠)\nSpielklasse: Di
+ vision 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel-ID: LgH07
+ /336\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 
+ et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\
+ nErgebnis: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-821703@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20251115T190000
+DTEND;TZID=Europe/Brussels:20251115T230000
+SUMMARY:[5G] TTC Eupen D vs Pingouin D
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Pingouin D (Heimspiel 🏠)\nSpielklasse: D
+ ivision 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 08\nSpiel-ID: LgH0
+ 8/336\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22
+  et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches
+ \nErgebnis: 6-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-825323@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20251122T190000
+DTEND;TZID=Europe/Brussels:20251122T230000
+SUMMARY:[5G] Tiege L vs TTC Eupen D
+LOCATION:CTT TIEGE\, RUE DE L'ECOLE\, 12\, 4845 SART-JALHAY
+DESCRIPTION:[5G] Tiege L vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklass
+ e: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel-ID: 
+ LgH09/336\nSpiellokal: CTT TIEGE\, RUE DE L'ECOLE\, 12\, 4845 SART-JALHAY\
+ nTelefon: 32493151567\nHallen-Info: Local unique :ATTENTION pour GPS si ru
+ e de l'école ne donne pas de résultats taper Arzelier\, 1D\nErgebnis: 5-
+ 11
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-829421@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20251129T190000
+DTEND;TZID=Europe/Brussels:20251129T230000
+SUMMARY:[5G] TTC Eupen D vs Raeren C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Raeren C (Heimspiel 🏠)\nSpielklasse: Div
+ ision 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nSpiel-ID: LgH10/
+ 334\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 e
+ t suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\n
+ Ergebnis: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-830967@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20251205T200000
+DTEND;TZID=Europe/Brussels:20251206T000000
+SUMMARY:[5G] Montzen E vs TTC Eupen D
+LOCATION:LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MONTZEN
+DESCRIPTION:[5G] Montzen E vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
+ sse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-ID
+ : LgH11/335\nSpiellokal: LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MON
+ TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 2-14
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-839393@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260117T190000
+DTEND;TZID=Europe/Brussels:20260117T230000
+SUMMARY:[5G] TTC Eupen D vs Herve C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Herve C (Heimspiel 🏠)\nSpielklasse: Divi
+ sion 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 13\nSpiel-ID: LgH13/3
+ 33\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et
+  suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\nE
+ rgebnis: 9-7
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-843081@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260124T190000
+DTEND;TZID=Europe/Brussels:20260124T230000
+SUMMARY:[5G] Kttc Recht-St.vith B vs TTC Eupen D
+LOCATION:SPORTHALLE RECHT\, Zum Kuhnenbrunnen 17\, 4780 RECHT
+DESCRIPTION:[5G] Kttc Recht-St.vith B vs TTC Eupen D (Auswärtsspiel ✈️
+ )\nSpielklasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 1
+ 4\nSpiel-ID: LgH14/331\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 1
+ 7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nErgebnis: 10-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-845253@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260131T190000
+DTEND;TZID=Europe/Brussels:20260131T230000
+SUMMARY:[5G] Emael B vs TTC Eupen D
+LOCATION:TTC EMAEL\, RUE  HAUTE 65\, 4690 EBEN-EMAEL
+DESCRIPTION:[5G] Emael B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklass
+ e: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 12\nSpiel-ID: 
+ LgH12/333\nSpiellokal: TTC EMAEL\, RUE  HAUTE 65\, 4690 EBEN-EMAEL\nHallen
+ -Info: Pas de douche. Accès aux moins valides pas partout.\nErgebnis: 6-1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-848363@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260207T190000
+DTEND;TZID=Europe/Brussels:20260207T230000
+SUMMARY:[5G] TTC Eupen D vs Raeren B
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Raeren B (Heimspiel 🏠)\nSpielklasse: Div
+ ision 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 15\nSpiel-ID: LgH15/
+ 336\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 e
+ t suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\n
+ Ergebnis: 2-14
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-852335@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260214T190000
+DTEND;TZID=Europe/Brussels:20260214T230000
+SUMMARY:[5G] Ts Retinne D vs TTC Eupen D
+LOCATION:Salle les amis du Vieux Retinne\, Place du Marché 9\, 4621 RETINN
+ E
+DESCRIPTION:[5G] Ts Retinne D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpiel
+ klasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 16\nSpiel
+ -ID: LgH16/334\nSpiellokal: Salle les amis du Vieux Retinne\, Place du Mar
+ ché 9\, 4621 RETINNE\nTelefon: 0495.15.18.38\nHallen-Info: . Douches\nErg
+ ebnis: 8-8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-856409@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260307T190000
+DTEND;TZID=Europe/Brussels:20260307T230000
+SUMMARY:[5G] TTC Eupen D vs Kttc Recht-St.vith C
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Kttc Recht-St.vith C (Heimspiel 🏠)\nSpie
+ lklasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 17\nSpie
+ l-ID: LgH17/335\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée apr
+ ès nr. 22 et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Inf
+ o: Douches\nErgebnis: 16-0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-860733@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260314T190000
+DTEND;TZID=Europe/Brussels:20260314T230000
+SUMMARY:[5G] Crisnee C vs TTC Eupen D
+LOCATION:Hall omnisport de Hesbaye\, Rue Jean Stassart\, 21 (en face du 14 
+ pour le GPS)\, 4367 Crisnée
+DESCRIPTION:[5G] Crisnee C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
+ sse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSpiel-ID
+ : LgH18/336\nSpiellokal: Hall omnisport de Hesbaye\, Rue Jean Stassart\, 2
+ 1 (en face du 14 pour le GPS)\, 4367 Crisnée\nTelefon: 0478/47.38.67\nHal
+ len-Info: Hall accessible à pieds derrière le parking de la piscine - Do
+ uches\nErgebnis: 8-8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-864803@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260328T190000
+DTEND;TZID=Europe/Brussels:20260328T230000
+SUMMARY:[5G] Pingouin D vs TTC Eupen D
+LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
+DESCRIPTION:[5G] Pingouin D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkl
+ asse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-I
+ D: LgH19/336\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 D
+ ISON\nHallen-Info: Douches\nErgebnis: 11-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-868477@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260404T190000
+DTEND;TZID=Europe/Brussels:20260404T230000
+SUMMARY:[5G] TTC Eupen D vs Tiege L
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Tiege L (Heimspiel 🏠)\nSpielklasse: Divi
+ sion 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 20\nSpiel-ID: LgH20/3
+ 36\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et
+  suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\nE
+ rgebnis: 9-7
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-872425@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260418T190000
+DTEND;TZID=Europe/Brussels:20260418T230000
+SUMMARY:[5G] Raeren C vs TTC Eupen D
+LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
+DESCRIPTION:[5G] Raeren C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
+ se: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 21\nSpiel-ID:
+  LgH21/334\nSpiellokal: HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Rae
+ ren\nHallen-Info: Douches\nErgebnis: 1-15
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-875375@tabt.frenoy.net
+DTSTAMP:20261220T131522Z
+DTSTART;TZID=Europe/Brussels:20260425T190000
+DTEND;TZID=Europe/Brussels:20260425T230000
+SUMMARY:[5G] TTC Eupen D vs Montzen E
+LOCATION:ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 et suivre 
+ chemin)\, 4700 EUPEN
+DESCRIPTION:[5G] TTC Eupen D vs Montzen E (Heimspiel 🏠)\nSpielklasse: Di
+ vision 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-ID: LgH22
+ /335\nSpiellokal: ECOLE PATER DAMIAN\, Kaperberg\, (Entrée après nr. 22 
+ et suivre chemin)\, 4700 EUPEN\nTelefon: 0477283344\nHallen-Info: Douches\
+ nErgebnis: 9-7
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:match-877890@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20260918T200000
 DTEND;TZID=Europe/Brussels:20260919T000000
 SUMMARY:[5E] Montzen E vs TTC Eupen D
@@ -38,7 +356,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-882664@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20260926T190000
 DTEND;TZID=Europe/Brussels:20260926T230000
 SUMMARY:[5E] TTC Eupen D vs Angleur C
@@ -53,7 +371,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-884592@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20261002T193000
 DTEND;TZID=Europe/Brussels:20261002T233000
 SUMMARY:[5E] St Hubert D vs TTC Eupen D
@@ -66,7 +384,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-889246@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20261010T190000
 DTEND;TZID=Europe/Brussels:20261010T230000
 SUMMARY:[5E] TTC Eupen D vs Kttc Recht-St.vith B
@@ -81,7 +399,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-891518@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20261016T193000
 DTEND;TZID=Europe/Brussels:20261016T233000
 SUMMARY:[5E] Renaissance C vs TTC Eupen D
@@ -94,7 +412,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-896534@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20261031T190000
 DTEND;TZID=Europe/Brussels:20261031T230000
 SUMMARY:[5E] TTC Eupen D vs Vervia D
@@ -109,7 +427,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-898074@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20261106T193000
 DTEND;TZID=Europe/Brussels:20261106T233000
 SUMMARY:[5E] Minerois H vs TTC Eupen D
@@ -122,7 +440,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-903078@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20261114T190000
 DTEND;TZID=Europe/Brussels:20261114T230000
 SUMMARY:[5E] TTC Eupen D vs Angleur B
@@ -137,7 +455,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-905288@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20261127T200000
 DTEND;TZID=Europe/Brussels:20261128T000000
 SUMMARY:[5E] Ts Retinne C vs TTC Eupen D
@@ -152,7 +470,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-908318@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20261204T193000
 DTEND;TZID=Europe/Brussels:20261204T233000
 SUMMARY:[5E] Jalhay B vs TTC Eupen D
@@ -165,7 +483,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-913158@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20261212T190000
 DTEND;TZID=Europe/Brussels:20261212T230000
 SUMMARY:[5E] TTC Eupen D vs Raeren C
@@ -180,7 +498,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH12/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270116T190000
 DTEND;TZID=Europe/Brussels:20270116T230000
 SUMMARY:[5E] TTC Eupen D vs Montzen E
@@ -194,7 +512,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH13/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270122T193000
 DTEND;TZID=Europe/Brussels:20270122T233000
 SUMMARY:[5E] Angleur C vs TTC Eupen D
@@ -207,7 +525,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH14/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270130T190000
 DTEND;TZID=Europe/Brussels:20270130T230000
 SUMMARY:[5E] TTC Eupen D vs St Hubert D
@@ -222,7 +540,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH15/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270213T190000
 DTEND;TZID=Europe/Brussels:20270213T230000
 SUMMARY:[5E] Kttc Recht-St.vith B vs TTC Eupen D
@@ -235,7 +553,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH16/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270220T190000
 DTEND;TZID=Europe/Brussels:20270220T230000
 SUMMARY:[5E] TTC Eupen D vs Renaissance C
@@ -250,7 +568,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH17/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270305T193000
 DTEND;TZID=Europe/Brussels:20270305T233000
 SUMMARY:[5E] Vervia D vs TTC Eupen D
@@ -263,7 +581,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH18/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270313T190000
 DTEND;TZID=Europe/Brussels:20270313T230000
 SUMMARY:[5E] TTC Eupen D vs Minerois H
@@ -277,7 +595,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH19/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270326T200000
 DTEND;TZID=Europe/Brussels:20270327T000000
 SUMMARY:[5E] Angleur B vs TTC Eupen D
@@ -290,7 +608,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH20/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270410T190000
 DTEND;TZID=Europe/Brussels:20270410T230000
 SUMMARY:[5E] TTC Eupen D vs Ts Retinne C
@@ -305,7 +623,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH21/311@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270417T190000
 DTEND;TZID=Europe/Brussels:20270417T230000
 SUMMARY:[5E] TTC Eupen D vs Jalhay B
@@ -319,7 +637,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH22/313@tabt.frenoy.net
-DTSTAMP:20261220T125536Z
+DTSTAMP:20261220T131522Z
 DTSTART;TZID=Europe/Brussels:20270424T190000
 DTEND;TZID=Europe/Brussels:20270424T230000
 SUMMARY:[5E] Raeren C vs TTC Eupen D

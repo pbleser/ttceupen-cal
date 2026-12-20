@@ -29,10 +29,11 @@ type Generator struct {
 	Timezone      *time.Location
 	DivisionMap   map[int]tabt.TeamEntry // division ID -> TeamEntry
 	TeamLetterMap map[string]tabt.TeamEntry
+	CurrentTeams  []string // team letters active in current season
 }
 
 // NewGenerator creates an iCalendar generator.
-func NewGenerator(clubCode, clubName string, teams []tabt.TeamEntry, duration time.Duration) (*Generator, error) {
+func NewGenerator(clubCode, clubName string, currentTeams, allTeams []tabt.TeamEntry, duration time.Duration) (*Generator, error) {
 	loc, err := time.LoadLocation("Europe/Brussels")
 	if err != nil {
 		// Fallback to FixedZone (+1 or +2) if tzdata is missing
@@ -40,11 +41,18 @@ func NewGenerator(clubCode, clubName string, teams []tabt.TeamEntry, duration ti
 	}
 
 	divMap := make(map[int]tabt.TeamEntry)
-	teamLetterMap := make(map[string]tabt.TeamEntry)
-	for _, t := range teams {
+	for _, t := range allTeams {
 		divMap[t.DivisionId] = t
-		teamLetterMap[strings.ToUpper(strings.TrimSpace(t.Team))] = t
 	}
+
+	teamLetterMap := make(map[string]tabt.TeamEntry)
+	var curTeamLetters []string
+	for _, t := range currentTeams {
+		letter := strings.ToUpper(strings.TrimSpace(t.Team))
+		teamLetterMap[letter] = t
+		curTeamLetters = append(curTeamLetters, letter)
+	}
+	sort.Strings(curTeamLetters)
 
 	return &Generator{
 		ClubCode:      clubCode,
@@ -53,6 +61,7 @@ func NewGenerator(clubCode, clubName string, teams []tabt.TeamEntry, duration ti
 		Timezone:      loc,
 		DivisionMap:   divMap,
 		TeamLetterMap: teamLetterMap,
+		CurrentTeams:  curTeamLetters,
 	}, nil
 }
 
@@ -347,9 +356,22 @@ func (g *Generator) WriteCalendars(matches []tabt.MatchEntry, outDir string) (ma
 	}
 	sort.Strings(letters)
 
-	// Generate per-team files
-	for _, letter := range letters {
+	// Helper to sort matches chronologically
+	sortChronological := func(ms []tabt.MatchEntry) {
+		sort.SliceStable(ms, func(i, j int) bool {
+			dtI := ms[i].Date + " " + ms[i].Time
+			dtJ := ms[j].Date + " " + ms[j].Time
+			return dtI < dtJ
+		})
+	}
+
+	// Generate per-team files for teams active in current season
+	for _, letter := range g.CurrentTeams {
 		tMatches := teamMatches[letter]
+		if len(tMatches) == 0 {
+			continue
+		}
+		sortChronological(tMatches)
 		events := g.GenerateEvents(tMatches)
 
 		tEntry := g.TeamLetterMap[letter]
@@ -367,6 +389,7 @@ func (g *Generator) WriteCalendars(matches []tabt.MatchEntry, outDir string) (ma
 	}
 
 	// Generate combined file
+	sortChronological(validMatches)
 	allEvents := g.GenerateEvents(validMatches)
 	combinedTitle := fmt.Sprintf("%s - Alle Mannschaften", g.ClubName)
 	combinedFilename := "ttc-eupen-all.ics"
@@ -393,15 +416,12 @@ func (g *Generator) WriteCalendars(matches []tabt.MatchEntry, outDir string) (ma
 func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error {
 	var teamCards strings.Builder
 
-	// Sort team letters
-	var letters []string
-	for l := range g.TeamLetterMap {
-		letters = append(letters, l)
-	}
-	sort.Strings(letters)
-
-	for _, letter := range letters {
-		tEntry := g.TeamLetterMap[letter]
+	// Generate cards for current season's active teams
+	for _, letter := range g.CurrentTeams {
+		tEntry, ok := g.TeamLetterMap[letter]
+		if !ok {
+			continue
+		}
 		shortDiv := ExtractShortDivision(tEntry.DivisionName)
 		filename := fmt.Sprintf("ttc-eupen-%s.ics", strings.ToLower(letter))
 		count := results[filename]
@@ -592,7 +612,7 @@ func (g *Generator) WriteVdir(matches []tabt.MatchEntry, vdirPath string) (int, 
 		filename := fmt.Sprintf("%s.ics", strings.ReplaceAll(uid, "/", "-"))
 		filePath := filepath.Join(vdirPath, filename)
 
-		content := BuildCalendarString("TTC Eupen", events)
+		content := BuildCalendarString(g.ClubName, events)
 		if err := os.WriteFile(filePath, []byte(content), 0644); err != nil {
 			return count, fmt.Errorf("failed to write %s: %w", filePath, err)
 		}
