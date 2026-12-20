@@ -3,10 +3,13 @@ package ical
 import (
 	_ "embed"
 	"fmt"
+	"html"
+	"net/url"
 	"os"
 	"path/filepath"
 	"regexp"
 	"sort"
+	"strconv"
 	"strings"
 	"time"
 
@@ -220,8 +223,12 @@ func (g *Generator) GenerateEvents(matches []tabt.MatchEntry) []string {
 		homeTeam := g.CleanTeamName(m.HomeTeam, m.HomeClub)
 		awayTeam := g.CleanTeamName(m.AwayTeam, m.AwayClub)
 
-		// Title / Summary: "[2C] HomeTeam vs AwayTeam"
+		// Title / Summary: "[2C] HomeTeam vs AwayTeam", or "[2C] HomeTeam vs AwayTeam (10-6)" if played
+		score := strings.TrimSpace(m.Score)
 		summary := fmt.Sprintf("[%s] %s vs %s", shortDiv, homeTeam, awayTeam)
+		if score != "" {
+			summary = fmt.Sprintf("[%s] %s vs %s (%s)", shortDiv, homeTeam, awayTeam, score)
+		}
 
 		isHome := strings.EqualFold(m.HomeClub, g.ClubCode)
 		role := "Auswärtsspiel ✈️"
@@ -407,13 +414,25 @@ func (g *Generator) WriteCalendars(matches []tabt.MatchEntry, outDir string) (ma
 	}
 
 	// Generate index.html landing page for GitHub Pages
-	_ = g.WriteIndexHTML(outDir, results)
+	_ = g.WriteIndexHTML(outDir, results, validMatches)
 
 	return results, nil
 }
 
+var (
+	germanWeekdays = []string{"So.", "Mo.", "Di.", "Mi.", "Do.", "Fr.", "Sa."}
+	germanMonths   = []string{"", "Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sept.", "Okt.", "Nov.", "Dez."}
+)
+
+func ternary(cond bool, a, b string) string {
+	if cond {
+		return a
+	}
+	return b
+}
+
 // WriteIndexHTML creates a modern, mobile-friendly landing page in outDir.
-func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error {
+func (g *Generator) WriteIndexHTML(outDir string, results map[string]int, matches []tabt.MatchEntry) error {
 	var teamCards strings.Builder
 
 	// Generate cards for current season's active teams
@@ -437,15 +456,161 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
         <div class="actions">
           <a class="btn primary" href="webcal://pbleser.github.io/ttceupen-cal/%s">Abonnieren (iPhone / Mac / Outlook)</a>
           <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttceupen-cal%%2F%s" target="_blank" rel="noopener">Google Kalender</a>
+          <a class="btn outline" href="#spiele" onclick="selectTeam('%s')">Spiele im Browser ansehen</a>
           <a class="btn text" href="%s" download>Kalenderdatei (.ics) herunterladen</a>
         </div>
       </div>`,
-			shortDiv, letter, tEntry.DivisionName, count, filename, filename, filename))
+			shortDiv, letter, tEntry.DivisionName, count, filename, filename, letter, filename))
 	}
 
 	allCount := results["ttc-eupen-all.ics"]
 
-	html := fmt.Sprintf(`<!DOCTYPE html>
+	// Team filter pills
+	var teamPills strings.Builder
+	teamPills.WriteString(`<button class="pill team-filter-btn active" data-team="ALL" onclick="setTeamFilter('ALL', this)">Alle Mannschaften</button>`)
+	for _, letter := range g.CurrentTeams {
+		tEntry := g.TeamLetterMap[letter]
+		shortDiv := ExtractShortDivision(tEntry.DivisionName)
+		teamPills.WriteString(fmt.Sprintf(`
+        <button class="pill team-filter-btn" data-team="%s" onclick="setTeamFilter('%s', this)">Mannschaft %s (%s)</button>`,
+			letter, letter, letter, shortDiv))
+	}
+
+	// Build match browser rows
+	var matchItems strings.Builder
+	for _, m := range matches {
+		if IsByeMatch(m) {
+			continue
+		}
+		letter := g.DetermineTeamLetter(m)
+		homeTeam := g.CleanTeamName(m.HomeTeam, m.HomeClub)
+		awayTeam := g.CleanTeamName(m.AwayTeam, m.AwayClub)
+
+		dateTimeStr := fmt.Sprintf("%s %s", strings.TrimSpace(m.Date), strings.TrimSpace(m.Time))
+		t, err := time.ParseInLocation("2006-01-02 15:04:05", dateTimeStr, g.Timezone)
+		if err != nil {
+			t, _ = time.ParseInLocation("2006-01-02 15:04", dateTimeStr, g.Timezone)
+		}
+		formattedDate := dateTimeStr
+		if !t.IsZero() {
+			formattedDate = fmt.Sprintf("%s %02d. %s %d · %02d:%02d Uhr", germanWeekdays[t.Weekday()], t.Day(), germanMonths[t.Month()], t.Year(), t.Hour(), t.Minute())
+		}
+
+		divName := ""
+		if tEntry, ok := g.DivisionMap[m.DivisionId]; ok {
+			divName = tEntry.DivisionName
+		}
+		shortDiv := ExtractShortDivision(divName)
+
+		isHome := strings.EqualFold(m.HomeClub, g.ClubCode)
+		roleText := "Auswärtsspiel ✈️"
+		roleClass := "role-away"
+		if isHome {
+			roleText = "Heimspiel 🏠"
+			roleClass = "role-home"
+		}
+
+		score := strings.TrimSpace(m.Score)
+		status := "UPCOMING"
+		scoreHTML := `<span class="score-badge upcoming">Noch offen</span>`
+
+		if score != "" {
+			status = "PLAYED"
+			outcomeClass := "outcome-neutral"
+			outcomeText := score
+
+			// Calculate win/loss/draw
+			scoreParts := strings.Split(strings.Fields(score)[0], "-")
+			if len(scoreParts) == 2 {
+				hVal, hErr := strconv.Atoi(scoreParts[0])
+				aVal, aErr := strconv.Atoi(scoreParts[1])
+				if hErr == nil && aErr == nil {
+					eupenVal := aVal
+					oppVal := hVal
+					if isHome {
+						eupenVal = hVal
+						oppVal = aVal
+					}
+					if eupenVal > oppVal {
+						outcomeClass = "outcome-win"
+						outcomeText = fmt.Sprintf("%s (Sieg)", score)
+					} else if eupenVal < oppVal {
+						outcomeClass = "outcome-loss"
+						outcomeText = fmt.Sprintf("%s (Niederlage)", score)
+					} else {
+						outcomeClass = "outcome-draw"
+						outcomeText = fmt.Sprintf("%s (Unentschieden)", score)
+					}
+				}
+			}
+			scoreHTML = fmt.Sprintf(`<span class="score-badge %s">%s</span>`, outcomeClass, html.EscapeString(outcomeText))
+		}
+
+		locStr := FormatLocation(m.VenueEntry)
+		mapsBtn := ""
+		if m.VenueEntry != nil {
+			query := strings.TrimSpace(m.VenueEntry.Name + " " + m.VenueEntry.Street + " " + m.VenueEntry.Town)
+			if query != "" {
+				mapsURL := "https://www.google.com/maps/search/?api=1&query=" + url.QueryEscape(query)
+				mapsBtn = fmt.Sprintf(`<a href="%s" target="_blank" rel="noopener" class="maps-link">📍 Karte</a>`, mapsURL)
+			}
+		}
+
+		var extraVenue string
+		if m.VenueEntry != nil {
+			var parts []string
+			if phone := strings.TrimSpace(m.VenueEntry.Phone); phone != "" {
+				parts = append(parts, "Tel: "+phone)
+			}
+			if comment := strings.TrimSpace(m.VenueEntry.Comment); comment != "" {
+				parts = append(parts, comment)
+			}
+			if len(parts) > 0 {
+				extraVenue = strings.Join(parts, " · ")
+			}
+		}
+
+		roundStr := ""
+		if m.WeekName != "" {
+			roundStr = fmt.Sprintf("Woche %s", m.WeekName)
+		}
+
+		matchItems.WriteString(fmt.Sprintf(`
+        <div class="match-item" data-team="%s" data-status="%s">
+          <div class="match-meta">
+            <span class="meta-tag team-tag">Mannschaft %s (%s)</span>
+            %s
+            <span class="meta-tag date-tag">%s</span>
+            <span class="meta-tag %s">%s</span>
+            %s
+          </div>
+          <div class="match-teams">
+            <span class="team-name %s">%s</span>
+            <span class="vs-divider">vs</span>
+            <span class="team-name %s">%s</span>
+          </div>
+          <div class="match-details">
+            <div class="match-venue">
+              <strong>Spiellokal:</strong> %s %s
+              %s
+            </div>
+            <div class="match-id">Spiel-ID: %s</div>
+          </div>
+        </div>`,
+			letter, status,
+			letter, shortDiv,
+			ternary(roundStr != "", fmt.Sprintf(`<span class="meta-tag">%s</span>`, roundStr), ""),
+			html.EscapeString(formattedDate),
+			roleClass, roleText,
+			scoreHTML,
+			ternary(isHome, "highlight-eupen", ""), html.EscapeString(homeTeam),
+			ternary(!isHome, "highlight-eupen", ""), html.EscapeString(awayTeam),
+			html.EscapeString(locStr), mapsBtn,
+			ternary(extraVenue != "", fmt.Sprintf(`<div class="venue-extra">%s</div>`, html.EscapeString(extraVenue)), ""),
+			html.EscapeString(m.MatchId)))
+	}
+
+	htmlContent := fmt.Sprintf(`<!DOCTYPE html>
 <html lang="de">
 <head>
   <meta charset="utf-8">
@@ -463,6 +628,14 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
       --border: #e2e8f0;
       --badge-bg: #dbeafe;
       --badge-text: #1e40af;
+      --win-bg: #dcfce7;
+      --win-text: #15803d;
+      --loss-bg: #fee2e2;
+      --loss-text: #b91c1c;
+      --draw-bg: #e0f2fe;
+      --draw-text: #0369a1;
+      --upcoming-bg: #f1f5f9;
+      --upcoming-text: #475569;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -475,6 +648,14 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
         --border: #334155;
         --badge-bg: #1e3a8a;
         --badge-text: #bfdbfe;
+        --win-bg: #064e3b;
+        --win-text: #a7f3d0;
+        --loss-bg: #7f1d1d;
+        --loss-text: #fecaca;
+        --draw-bg: #0c4a6e;
+        --draw-text: #bae6fd;
+        --upcoming-bg: #334155;
+        --upcoming-text: #cbd5e1;
       }
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -485,7 +666,7 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
       line-height: 1.5;
       padding: 2rem 1rem;
     }
-    .container { max-width: 900px; margin: 0 auto; }
+    .container { max-width: 960px; margin: 0 auto; }
     header { text-align: center; margin-bottom: 2.5rem; }
     .logo { width: 100px; height: 100px; margin-bottom: 1rem; object-fit: contain; }
     h1 { font-size: 2rem; margin-bottom: 0.5rem; }
@@ -522,14 +703,128 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
       font-size: 0.9rem;
       font-weight: 600;
       text-decoration: none;
-      transition: background 0.15s ease;
+      transition: background 0.15s ease, color 0.15s ease;
+      cursor: pointer;
+      border: none;
     }
     .btn.primary { background: var(--primary); color: #fff; }
     .btn.primary:hover { background: var(--primary-hover); }
     .btn.secondary { background: var(--border); color: var(--text); }
     .btn.secondary:hover { opacity: 0.85; }
+    .btn.outline { background: transparent; border: 1px solid var(--primary); color: var(--primary); }
+    .btn.outline:hover { background: var(--badge-bg); }
     .btn.text { color: var(--text-muted); font-size: 0.85rem; }
     .btn.text:hover { color: var(--text); }
+
+    /* Schedule Browser Section */
+    .schedule-section {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-top: 3rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+    .schedule-header { margin-bottom: 1.5rem; }
+    .schedule-header h2 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+    .filter-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    .filter-label { font-size: 0.85rem; font-weight: 700; color: var(--text-muted); margin-right: 0.5rem; min-width: 80px; }
+    .pill {
+      background: var(--card-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill:hover { border-color: var(--primary); }
+    .pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .filter-stats { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem; }
+
+    /* Match Items */
+    .matches-list { display: flex; flex-direction: column; gap: 1rem; }
+    .match-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: transform 0.1s ease;
+    }
+    .match-item:hover { border-color: var(--primary); }
+    .match-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-size: 0.85rem; }
+    .meta-tag {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      color: var(--text-muted);
+    }
+    .meta-tag.team-tag { font-weight: 700; color: var(--text); border-color: var(--badge-bg); }
+    .meta-tag.date-tag { font-weight: 600; color: var(--text); }
+    .meta-tag.role-home { background: var(--badge-bg); color: var(--badge-text); font-weight: 600; }
+    .meta-tag.role-away { background: var(--border); color: var(--text); }
+
+    .score-badge {
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-left: auto;
+    }
+    .score-badge.outcome-win { background: var(--win-bg); color: var(--win-text); }
+    .score-badge.outcome-loss { background: var(--loss-bg); color: var(--loss-text); }
+    .score-badge.outcome-draw { background: var(--draw-bg); color: var(--draw-text); }
+    .score-badge.outcome-neutral { background: var(--border); color: var(--text); }
+    .score-badge.upcoming { background: var(--upcoming-bg); color: var(--upcoming-text); font-weight: 500; }
+
+    .match-teams {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+    .team-name.highlight-eupen { color: var(--primary); font-weight: 800; }
+    .vs-divider { color: var(--text-muted); font-size: 0.9rem; font-weight: 400; }
+
+    .match-details {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .match-venue { flex: 1; min-width: 260px; line-height: 1.4; }
+    .venue-extra { font-size: 0.8rem; margin-top: 0.2rem; color: var(--text-muted); font-style: italic; }
+    .maps-link {
+      display: inline-block;
+      margin-left: 0.5rem;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.8rem;
+    }
+    .maps-link:hover { text-decoration: underline; }
+    .match-id { font-size: 0.75rem; color: var(--text-muted); }
+
     .help-box {
       background: var(--card-bg);
       border: 1px solid var(--border);
@@ -548,7 +843,7 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
     <header>
       <img src="logo.png" alt="TTC Eupen Logo" class="logo" width="100" height="100">
       <h1>%s (%s)</h1>
-      <p class="subtitle">Abonniere die offiziellen Spielpläne direkt in deinem Smartphone-Kalender</p>
+      <p class="subtitle">Abonniere die offiziellen Spielpläne direkt in deinem Smartphone-Kalender oder durchstöbere sie im Browser</p>
     </header>
 
     <div class="card all-teams" style="margin-bottom: 1.5rem;">
@@ -559,15 +854,45 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
       <p class="div-name">Alle Meisterschaftsspiele aller Eupener Mannschaften in einem Kalender</p>
       <p class="match-count">%d Spiele im Spielplan</p>
       <div class="actions" style="flex-direction: row; flex-wrap: wrap;">
-        <a class="btn primary" style="flex: 1;" href="webcal://pbleser.github.io/ttceupen-cal/ttc-eupen-all.ics">Abonnieren (iPhone / Mac / Outlook)</a>
-        <a class="btn secondary" style="flex: 1;" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttceupen-cal%%2Fttc-eupen-all.ics" target="_blank" rel="noopener">Google Kalender</a>
-        <a class="btn text" href="ttc-eupen-all.ics" download>Kalenderdatei (.ics) herunterladen</a>
+        <a class="btn primary" style="flex: 1; min-width: 220px;" href="webcal://pbleser.github.io/ttceupen-cal/ttc-eupen-all.ics">Abonnieren (iPhone / Mac / Outlook)</a>
+        <a class="btn secondary" style="flex: 1; min-width: 180px;" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttceupen-cal%%2Fttc-eupen-all.ics" target="_blank" rel="noopener">Google Kalender</a>
+        <a class="btn outline" style="flex: 1; min-width: 180px;" href="#spiele" onclick="selectTeam('ALL')">Alle Spiele im Browser</a>
+        <a class="btn text" href="ttc-eupen-all.ics" download>Kalenderdatei (.ics)</a>
       </div>
     </div>
 
     <div class="grid">
       %s
     </div>
+
+    <!-- Match Browser Section -->
+    <section id="spiele" class="schedule-section">
+      <div class="schedule-header">
+        <h2>📅 Spielplan & Ergebnisse im Web-Browser</h2>
+        <p class="subtitle">Filtere nach Mannschaft oder zeige nur ausstehende Spiele / abgeschlossene Ergebnisse an</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group">
+          <span class="filter-label">Mannschaft:</span>
+          %s
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Status:</span>
+          <button class="pill status-filter-btn active" data-status="ALL" onclick="setStatusFilter('ALL', this)">Alle Spiele</button>
+          <button class="pill status-filter-btn" data-status="UPCOMING" onclick="setStatusFilter('UPCOMING', this)">Kommende Spiele</button>
+          <button class="pill status-filter-btn" data-status="PLAYED" onclick="setStatusFilter('PLAYED', this)">Ergebnisse</button>
+        </div>
+      </div>
+
+      <div class="filter-stats">
+        Zeige <strong id="visible-count">0</strong> Spiele an
+      </div>
+
+      <div class="matches-list">
+        %s
+      </div>
+    </section>
 
     <div class="help-box">
       <h2>📱 Wie abonniere ich den Kalender auf dem Smartphone?</h2>
@@ -582,11 +907,66 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
       Datenquelle: Öffentliche TabT-Schnittstelle des KBTBV / VTTL / AfTT. Automatisch aktualisiert.
     </footer>
   </div>
+
+  <script>
+    let currentTeam = 'ALL';
+    let currentStatus = 'ALL';
+
+    function updateFilters() {
+      const matches = document.querySelectorAll('.match-item');
+      let visible = 0;
+      matches.forEach(el => {
+        const team = el.getAttribute('data-team');
+        const status = el.getAttribute('data-status');
+        const matchTeam = (currentTeam === 'ALL' || team === currentTeam);
+        const matchStatus = (currentStatus === 'ALL' || status === currentStatus);
+        if (matchTeam && matchStatus) {
+          el.style.display = '';
+          visible++;
+        } else {
+          el.style.display = 'none';
+        }
+      });
+      const cnt = document.getElementById('visible-count');
+      if (cnt) cnt.textContent = visible;
+    }
+
+    function setTeamFilter(team, btn) {
+      currentTeam = team;
+      document.querySelectorAll('.team-filter-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      updateFilters();
+    }
+
+    function setStatusFilter(status, btn) {
+      currentStatus = status;
+      document.querySelectorAll('.status-filter-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      updateFilters();
+    }
+
+    function selectTeam(letter) {
+      const btn = document.querySelector('.team-filter-btn[data-team="' + letter + '"]');
+      setTeamFilter(letter, btn);
+      const spiele = document.getElementById('spiele');
+      if (spiele) spiele.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    window.addEventListener('load', () => {
+      const hash = window.location.hash.toLowerCase();
+      if (hash.startsWith('#mannschaft-')) {
+        const letter = hash.replace('#mannschaft-', '').toUpperCase();
+        selectTeam(letter);
+      } else {
+        updateFilters();
+      }
+    });
+  </script>
 </body>
-</html>`, g.ClubName, g.ClubCode, g.ClubName, g.ClubCode, allCount, teamCards.String())
+</html>`, g.ClubName, g.ClubCode, g.ClubName, g.ClubCode, allCount, teamCards.String(), teamPills.String(), matchItems.String())
 
 	indexPath := filepath.Join(outDir, "index.html")
-	return os.WriteFile(indexPath, []byte(html), 0644)
+	return os.WriteFile(indexPath, []byte(htmlContent), 0644)
 }
 
 // WriteVdir writes individual .ics files (one event per file) for vdir-based tools like khal.
