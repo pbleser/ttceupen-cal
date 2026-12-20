@@ -194,9 +194,9 @@ func (g *Generator) GenerateEvents(matches []tabt.MatchEntry) []string {
 		summary := fmt.Sprintf("[%s] %s vs %s", shortDiv, m.HomeTeam, m.AwayTeam)
 
 		isHome := strings.EqualFold(m.HomeClub, g.ClubCode)
-		role := "Away Match ✈️"
+		role := "Auswärtsspiel ✈️"
 		if isHome {
-			role = "Home Match 🏠"
+			role = "Heimspiel 🏠"
 		}
 
 		// Location
@@ -206,27 +206,27 @@ func (g *Generator) GenerateEvents(matches []tabt.MatchEntry) []string {
 		var descLines []string
 		descLines = append(descLines, fmt.Sprintf("%s (%s)", summary, role))
 		if divName != "" {
-			descLines = append(descLines, fmt.Sprintf("Division: %s", divName))
+			descLines = append(descLines, fmt.Sprintf("Spielklasse: %s", divName))
 		}
 		if m.WeekName != "" {
-			descLines = append(descLines, fmt.Sprintf("Week / Round: %s", m.WeekName))
+			descLines = append(descLines, fmt.Sprintf("Spielwoche / Runde: %s", m.WeekName))
 		}
 		if m.MatchId != "" {
-			descLines = append(descLines, fmt.Sprintf("Match ID: %s", m.MatchId))
+			descLines = append(descLines, fmt.Sprintf("Spiel-ID: %s", m.MatchId))
 		}
 		if locStr != "" {
-			descLines = append(descLines, fmt.Sprintf("Venue: %s", locStr))
+			descLines = append(descLines, fmt.Sprintf("Spiellokal: %s", locStr))
 		}
 		if m.VenueEntry != nil {
 			if phone := strings.TrimSpace(m.VenueEntry.Phone); phone != "" {
-				descLines = append(descLines, fmt.Sprintf("Phone: %s", phone))
+				descLines = append(descLines, fmt.Sprintf("Telefon: %s", phone))
 			}
 			if comment := strings.TrimSpace(m.VenueEntry.Comment); comment != "" {
-				descLines = append(descLines, fmt.Sprintf("Venue Info: %s", comment))
+				descLines = append(descLines, fmt.Sprintf("Hallen-Info: %s", comment))
 			}
 		}
 		if score := strings.TrimSpace(m.Score); score != "" {
-			descLines = append(descLines, fmt.Sprintf("Result: %s", score))
+			descLines = append(descLines, fmt.Sprintf("Ergebnis: %s", score))
 		}
 
 		uid := m.MatchUniqueId
@@ -347,7 +347,7 @@ func (g *Generator) WriteCalendars(matches []tabt.MatchEntry, outDir string) (ma
 
 	// Generate combined file
 	allEvents := g.GenerateEvents(validMatches)
-	combinedTitle := fmt.Sprintf("%s - All Teams", g.ClubName)
+	combinedTitle := fmt.Sprintf("%s - Alle Mannschaften", g.ClubName)
 	combinedFilename := "ttc-eupen-all.ics"
 	combinedPath := filepath.Join(outDir, combinedFilename)
 
@@ -384,14 +384,14 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
       <div class="card">
         <div class="card-header">
           <span class="badge">%s</span>
-          <h3>Équipe %s</h3>
+          <h3>Mannschaft %s</h3>
         </div>
         <p class="div-name">%s</p>
-        <p class="match-count">%d matchs programmés</p>
+        <p class="match-count">%d Spiele im Spielplan</p>
         <div class="actions">
-          <a class="btn primary" href="webcal://pbleser.github.io/ttceupen-cal/%s">S'abonner (iPhone / Mac / Outlook)</a>
-          <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttceupen-cal%%2F%s" target="_blank" rel="noopener">Google Calendar</a>
-          <a class="btn text" href="%s" download>Télécharger .ics</a>
+          <a class="btn primary" href="webcal://pbleser.github.io/ttceupen-cal/%s">Abonnieren (iPhone / Mac / Outlook)</a>
+          <a class="btn secondary" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttceupen-cal%%2F%s" target="_blank" rel="noopener">Google Kalender</a>
+          <a class="btn text" href="%s" download>Kalenderdatei (.ics) herunterladen</a>
         </div>
       </div>`,
 			shortDiv, letter, tEntry.DivisionName, count, filename, filename, filename))
@@ -400,11 +400,11 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
 	allCount := results["ttc-eupen-all.ics"]
 
 	html := fmt.Sprintf(`<!DOCTYPE html>
-<html lang="fr">
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>%s (%s) — Calendriers</title>
+  <title>%s (%s) — Spielpläne & Kalender</title>
   <style>
     :root {
       --primary: #1e40af;
@@ -499,20 +499,20 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
   <div class="container">
     <header>
       <h1>🏓 %s (%s)</h1>
-      <p class="subtitle">Abonnez-vous aux calendriers officiels pour avoir les matchs sur votre smartphone</p>
+      <p class="subtitle">Abonniere die offiziellen Spielpläne direkt in deinem Smartphone-Kalender</p>
     </header>
 
     <div class="card all-teams" style="margin-bottom: 1.5rem;">
       <div class="card-header">
-        <span class="badge">TOUT LE CLUB</span>
-        <h3>Toutes les équipes (A à E)</h3>
+        <span class="badge">GESAMTER VEREIN</span>
+        <h3>Alle Mannschaften (A bis E)</h3>
       </div>
-      <p class="div-name">Tous les matchs de la saison pour le club</p>
-      <p class="match-count">%d matchs programmés</p>
+      <p class="div-name">Alle Meisterschaftsspiele aller Eupener Mannschaften in einem Kalender</p>
+      <p class="match-count">%d Spiele im Spielplan</p>
       <div class="actions" style="flex-direction: row; flex-wrap: wrap;">
-        <a class="btn primary" style="flex: 1;" href="webcal://pbleser.github.io/ttceupen-cal/ttc-eupen-all.ics">S'abonner (iPhone / Mac / Outlook)</a>
-        <a class="btn secondary" style="flex: 1;" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttceupen-cal%%2Fttc-eupen-all.ics" target="_blank" rel="noopener">Google Calendar</a>
-        <a class="btn text" href="ttc-eupen-all.ics" download>Télécharger .ics</a>
+        <a class="btn primary" style="flex: 1;" href="webcal://pbleser.github.io/ttceupen-cal/ttc-eupen-all.ics">Abonnieren (iPhone / Mac / Outlook)</a>
+        <a class="btn secondary" style="flex: 1;" href="https://calendar.google.com/calendar/render?cid=https%%3A%%2F%%2Fpbleser.github.io%%2Fttceupen-cal%%2Fttc-eupen-all.ics" target="_blank" rel="noopener">Google Kalender</a>
+        <a class="btn text" href="ttc-eupen-all.ics" download>Kalenderdatei (.ics) herunterladen</a>
       </div>
     </div>
 
@@ -521,16 +521,16 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int) error 
     </div>
 
     <div class="help-box">
-      <h2>📱 Comment s'abonner sur smartphone ?</h2>
+      <h2>📱 Wie abonniere ich den Kalender auf dem Smartphone?</h2>
       <ul>
-        <li><strong>iPhone / iPad (iOS) :</strong> Touchez simplement le bouton bleu <em>S'abonner</em> ci-dessus. iOS vous demandera si vous souhaitez vous abonner au calendrier, puis synchronisera automatiquement les mises à jour et les scores.</li>
-        <li><strong>Google Calendar / Android :</strong> Touchez le bouton <em>Google Calendar</em>, ou copiez le lien du bouton bleu puis dans Google Agenda sur le web, allez dans <em>Autres agendas (+)</em> &gt; <em>À partir de l'URL</em>.</li>
-        <li><strong>Mises à jour automatiques :</strong> Ce calendrier est mis à jour chaque semaine après les matchs (scores, éventuels changements d'horaires ou de salles).</li>
+        <li><strong>iPhone / iPad (Apple Kalender) :</strong> Tippe einfach auf den blauen Button <em>Abonnieren</em>. Dein iPhone fragt nach Bestätigung und synchronisiert künftige Aktualisierungen, Hallenänderungen und Ergebnisse automatisch.</li>
+        <li><strong>Google Kalender / Android :</strong> Tippe auf <em>Google Kalender</em>, oder kopiere den Link des blauen Buttons und füge ihn in Google Kalender im Browser unter <em>Weitere Kalender (+)</em> &gt; <em>Per URL hinzufügen</em> ein.</li>
+        <li><strong>Automatische Aktualisierung :</strong> Die Kalender werden zweimal wöchentlich (donnerstags vor dem Spielwochenende für kurzfristige Absagen sowie sonntags nach den Spielen für Ergebnisse) automatisch mit der TabT-Datenbank des Verbands synchronisiert.</li>
       </ul>
     </div>
 
     <footer>
-      Données issues de l'API publique TabT de la FRBTT / AFTT. Mis à jour automatiquement.
+      Datenquelle: Öffentliche TabT-Schnittstelle des KBTBV / VTTL / AfTT. Automatisch aktualisiert.
     </footer>
   </div>
 </body>
