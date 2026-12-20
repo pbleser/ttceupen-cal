@@ -13,6 +13,7 @@ import (
 	"strings"
 	"time"
 
+	"ttcal/routing"
 	"ttcal/tabt"
 )
 
@@ -35,10 +36,11 @@ type Generator struct {
 	DivisionMap    map[int]tabt.TeamEntry // division ID -> TeamEntry
 	TeamLetterMap  map[string]tabt.TeamEntry
 	CurrentTeams   []string // team letters active in current season
+	Router         *routing.Router
 }
 
 // NewGenerator creates an iCalendar generator.
-func NewGenerator(clubCode, clubName, curSeasonName, prevSeasonName string, currentTeams, allTeams []tabt.TeamEntry, duration time.Duration) (*Generator, error) {
+func NewGenerator(clubCode, clubName, curSeasonName, prevSeasonName string, currentTeams, allTeams []tabt.TeamEntry, duration time.Duration, router *routing.Router) (*Generator, error) {
 	loc, err := time.LoadLocation("Europe/Brussels")
 	if err != nil {
 		// Fallback to FixedZone (+1 or +2) if tzdata is missing
@@ -69,6 +71,7 @@ func NewGenerator(clubCode, clubName, curSeasonName, prevSeasonName string, curr
 		DivisionMap:    divMap,
 		TeamLetterMap:  teamLetterMap,
 		CurrentTeams:   curTeamLetters,
+		Router:         router,
 	}, nil
 }
 
@@ -289,6 +292,20 @@ func (g *Generator) GenerateEvents(matches []tabt.MatchEntry) []string {
 		}
 		if score := strings.TrimSpace(m.Score); score != "" {
 			descLines = append(descLines, fmt.Sprintf("Ergebnis: %s", score))
+		}
+
+		// Estimated travel time and navigation links for away games
+		if !isHome && g.Router != nil && m.VenueEntry != nil {
+			vInfo := g.Router.GetVenueInfo(m.VenueEntry, startTime)
+			if vInfo != nil && vInfo.DurationMin > 0 {
+				descLines = append(descLines, fmt.Sprintf("Fahrzeit ab ING Eupen: ca. %d Min.", vInfo.DurationMin))
+				if vInfo.WazeURL != "" {
+					descLines = append(descLines, fmt.Sprintf("Waze Navigation: %s", vInfo.WazeURL))
+				}
+				if vInfo.MapsURL != "" {
+					descLines = append(descLines, fmt.Sprintf("Google Maps: %s", vInfo.MapsURL))
+				}
+			}
 		}
 
 		uid := m.MatchUniqueId
@@ -533,13 +550,40 @@ func (g *Generator) renderMatchItem(m tabt.MatchEntry) string {
 	}
 
 	locStr := FormatLocation(m.VenueEntry)
-	mapsBtn := ""
-	if m.VenueEntry != nil {
+
+	var vInfo *routing.VenueInfo
+	if !isHome && g.Router != nil && m.VenueEntry != nil {
+		vInfo = g.Router.GetVenueInfo(m.VenueEntry, t)
+	}
+
+	travelTag := ""
+	if vInfo != nil && vInfo.DurationMin > 0 {
+		travelTag = fmt.Sprintf(`<span class="meta-tag travel-tag">🚗 ca. %d Min. ab ING Eupen</span>`, vInfo.DurationMin)
+	}
+
+	mapsURL := ""
+	wazeURL := ""
+	if vInfo != nil {
+		mapsURL = vInfo.MapsURL
+		wazeURL = vInfo.WazeURL
+	} else if m.VenueEntry != nil {
 		query := strings.TrimSpace(m.VenueEntry.Name + " " + m.VenueEntry.Street + " " + m.VenueEntry.Town)
 		if query != "" {
-			mapsURL := "https://www.google.com/maps/search/?api=1&query=" + url.QueryEscape(query)
-			mapsBtn = fmt.Sprintf(`<a href="%s" target="_blank" rel="noopener" class="maps-link">📍 Karte</a>`, mapsURL)
+			mapsURL = "https://www.google.com/maps/search/?api=1&query=" + url.QueryEscape(query)
 		}
+	}
+
+	var navButtons string
+	if wazeURL != "" {
+		navButtons += fmt.Sprintf(`<a href="%s" target="_blank" rel="noopener" class="nav-btn waze-btn"><img src="%s" width="16" height="16" alt="Waze"> Waze</a> `,
+			wazeURL, routing.WazeIconDataURL)
+	}
+	if mapsURL != "" {
+		navButtons += fmt.Sprintf(`<a href="%s" target="_blank" rel="noopener" class="nav-btn maps-btn"><img src="%s" width="16" height="16" alt="Google Maps"> Maps</a>`,
+			mapsURL, routing.GoogleMapsIconDataURL)
+	}
+	if navButtons != "" {
+		navButtons = fmt.Sprintf(`<span class="nav-buttons">%s</span>`, navButtons)
 	}
 
 	var extraVenue string
@@ -563,6 +607,7 @@ func (g *Generator) renderMatchItem(m tabt.MatchEntry) string {
               <span class="meta-tag date-tag">%s</span>
               <span class="meta-tag %s">%s</span>
               %s
+              %s
             </div>
             <div class="match-teams">
               <span class="team-name %s">%s</span>
@@ -581,10 +626,11 @@ func (g *Generator) renderMatchItem(m tabt.MatchEntry) string {
 		letter, shortDiv,
 		html.EscapeString(formattedDate),
 		roleClass, roleText,
+		travelTag,
 		scoreHTML,
 		ternary(isHome, "highlight-eupen", ""), html.EscapeString(homeTeam),
 		ternary(!isHome, "highlight-eupen", ""), html.EscapeString(awayTeam),
-		html.EscapeString(locStr), mapsBtn,
+		html.EscapeString(locStr), navButtons,
 		ternary(extraVenue != "", fmt.Sprintf(`<div class="venue-extra">%s</div>`, html.EscapeString(extraVenue)), ""),
 		html.EscapeString(m.MatchId))
 }
@@ -1026,15 +1072,44 @@ func (g *Generator) WriteIndexHTML(outDir string, results map[string]int, curMat
     }
     .match-venue { flex: 1; min-width: 260px; line-height: 1.4; }
     .venue-extra { font-size: 0.8rem; margin-top: 0.2rem; color: var(--text-muted); font-style: italic; }
-    .maps-link {
-      display: inline-block;
+    .nav-buttons {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
       margin-left: 0.5rem;
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.8rem;
+      vertical-align: middle;
     }
-    .maps-link:hover { text-decoration: underline; }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.15s ease;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      color: var(--text);
+    }
+    .nav-btn:hover { border-color: var(--primary); background: var(--border); }
+    .nav-btn.waze-btn:hover { border-color: #33ccff; }
+    .nav-btn.maps-btn:hover { border-color: #ea4335; }
+    .nav-btn img { vertical-align: middle; }
+    .meta-tag.travel-tag {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fde68a;
+      font-weight: 700;
+    }
+    @media (prefers-color-scheme: dark) {
+      .meta-tag.travel-tag {
+        background: #78350f;
+        color: #fef3c7;
+        border-color: #92400e;
+      }
+    }
     .match-id { font-size: 0.75rem; color: var(--text-muted); }
 
     /* Archive Section */

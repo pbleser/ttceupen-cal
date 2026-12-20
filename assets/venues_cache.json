@@ -1,0 +1,434 @@
+{
+  "avenue du stade 19, 4910 theux": {
+    "address": "AVENUE DU STADE 19, 4910 THEUX",
+    "lat": 50.5395896,
+    "lon": 5.809562,
+    "duration_min": 25,
+    "distance_km": 30.274,
+    "waze_url": "https://waze.com/ul?ll=50.539590,5.809562\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.539590,5.809562"
+  },
+  "avenue jardin ecole 82, 4820 dison": {
+    "address": "Avenue Jardin Ecole 82, 4820 DISON",
+    "lat": 50.6055246,
+    "lon": 5.8504517,
+    "duration_min": 20,
+    "distance_km": 20.104,
+    "waze_url": "https://waze.com/ul?ll=50.605525,5.850452\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.605525,5.850452"
+  },
+  "bergscheid 5, 4730 raeren": {
+    "address": "Bergscheid 5, 4730 Raeren",
+    "lat": 50.673418,
+    "lon": 6.1156819,
+    "duration_min": 15,
+    "distance_km": 9.664,
+    "waze_url": "https://waze.com/ul?ll=50.673418,6.115682\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.673418,6.115682"
+  },
+  "chapelle des anges, 68a, 4890 froidthier": {
+    "address": "Chapelle des Anges, 68A, 4890 FROIDTHIER",
+    "lat": 50.6783468,
+    "lon": 5.8595221,
+    "duration_min": 15,
+    "distance_km": 15.749,
+    "waze_url": "https://waze.com/ul?ll=50.678347,5.859522\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.678347,5.859522"
+  },
+  "chemin des campanules, 7, 4950 robertville": {
+    "address": "Chemin des Campanules, 7, 4950 ROBERTVILLE",
+    "lat": 50.4555424,
+    "lon": 6.1250199,
+    "duration_min": 25,
+    "distance_km": 24.784,
+    "waze_url": "https://waze.com/ul?ll=50.455542,6.125020\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.455542,6.125020"
+  },
+  "complexe andré smets - rue du stade, 6b, 4650 herve": {
+    "address": "Complexe André Smets - Rue du Stade, 6B, 4650 HERVE",
+    "lat": 50.6394507,
+    "lon": 5.7909769,
+    "duration_min": 20,
+    "distance_km": 19.275,
+    "waze_url": "https://waze.com/ul?ll=50.639451,5.790977\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.639451,5.790977"
+  },
+  "grand'rue, 186, 4870 trooz": {
+    "address": "Grand'Rue, 186, 4870 TROOZ",
+    "lat": 50.5760033,
+    "lon": 5.6839905,
+    "duration_min": 35,
+    "distance_km": 32.855,
+    "waze_url": "https://waze.com/ul?ll=50.576003,5.683991\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.576003,5.683991"
+  },
+  "lagerstrasse, 36, 4750 elsenborn": {
+    "address": "Lagerstrasse, 36, 4750 ELSENBORN",
+    "lat": 50.4602223,
+    "lon": 6.2140273,
+    "duration_min": 30,
+    "distance_km": 29.85,
+    "waze_url": "https://waze.com/ul?ll=50.460222,6.214027\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.460222,6.214027"
+  },
+  "place du marché 9, 4621 retinne": {
+    "address": "Place du Marché 9, 4621 RETINNE",
+    "lat": 50.6344615,
+    "lon": 5.701599,
+    "duration_min": 25,
+    "distance_km": 25.793,
+    "waze_url": "https://waze.com/ul?ll=50.634462,5.701599\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.634462,5.701599"
+  },
+  "quai des vieux moulins, 4970 stavelot": {
+    "address": "Quai des Vieux Moulins, 4970 STAVELOT",
+    "lat": 50.3932494,
+    "lon": 5.9361338,
+    "duration_min": 40,
+    "distance_km": 53.398,
+    "waze_url": "https://waze.com/ul?ll=50.393249,5.936134\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.393249,5.936134"
+  },
+  "route de berneau, 4600 vise": {
+    "address": "Route de Berneau, 4600 VISE",
+    "lat": 50.7726731,
+    "lon": 5.6607574,
+    "duration_min": 30,
+    "distance_km": 43.202,
+    "waze_url": "https://waze.com/ul?ll=50.772673,5.660757\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.772673,5.660757"
+  },
+  "route militaire, 401, 4432 alleur": {
+    "address": "Route militaire, 401, 4432 ALLEUR",
+    "lat": 50.6822567,
+    "lon": 5.5130921,
+    "duration_min": 30,
+    "distance_km": 41.01,
+    "waze_url": "https://waze.com/ul?ll=50.682257,5.513092\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.682257,5.513092"
+  },
+  "rue  haute 65, 4690 eben-emael": {
+    "address": "RUE  HAUTE 65, 4690 EBEN-EMAEL",
+    "lat": 50.7892672,
+    "lon": 5.6643135,
+    "duration_min": 30,
+    "distance_km": 45.262,
+    "waze_url": "https://waze.com/ul?ll=50.789267,5.664313\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.789267,5.664313"
+  },
+  "rue a. braas 11, 4317 faimes": {
+    "address": "RUE A. BRAAS 11, 4317 FAIMES",
+    "lat": 50.6572946,
+    "lon": 5.2517205,
+    "duration_min": 40,
+    "distance_km": 62.451,
+    "waze_url": "https://waze.com/ul?ll=50.657295,5.251721\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.657295,5.251721"
+  },
+  "rue albert leclercqs 35, 4652 herve": {
+    "address": "RUE ALBERT LECLERCQS 35, 4652 HERVE",
+    "lat": 50.6040632,
+    "lon": 5.7718921,
+    "duration_min": 20,
+    "distance_km": 25.59,
+    "waze_url": "https://waze.com/ul?ll=50.604063,5.771892\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.604063,5.771892"
+  },
+  "rue altenberg 15, 4728 hergenrath": {
+    "address": "Rue Altenberg 15, 4728 HERGENRATH",
+    "lat": 50.7107836,
+    "lon": 6.0452757,
+    "duration_min": 15,
+    "distance_km": 17.124,
+    "waze_url": "https://waze.com/ul?ll=50.710784,6.045276\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.710784,6.045276"
+  },
+  "rue d'esneux, 26, 4140 dolembreux": {
+    "address": "Rue d'Esneux, 26, 4140 DOLEMBREUX",
+    "lat": 50.5356685,
+    "lon": 5.6288137,
+    "duration_min": 40,
+    "distance_km": 47.198,
+    "waze_url": "https://waze.com/ul?ll=50.535668,5.628814\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.535668,5.628814"
+  },
+  "rue de berloz  n°4, 4000 sclessin": {
+    "address": "Rue de BERLOZ  n°4, 4000 SCLESSIN",
+    "lat": 50.6093432,
+    "lon": 5.5503962,
+    "duration_min": 35,
+    "distance_km": 43.704,
+    "waze_url": "https://waze.com/ul?ll=50.609343,5.550396\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.609343,5.550396"
+  },
+  "rue de huy, 192, 4317 faimes (viemme)": {
+    "address": "Rue de Huy, 192, 4317 FAIMES (VIEMME)",
+    "lat": 50.6495244,
+    "lon": 5.2674529,
+    "duration_min": 45,
+    "distance_km": 62.528,
+    "waze_url": "https://waze.com/ul?ll=50.649524,5.267453\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.649524,5.267453"
+  },
+  "rue de l'ecole, 12, 4845 sart-jalhay": {
+    "address": "RUE DE L'ECOLE, 12, 4845 SART-JALHAY",
+    "lat": 50.51349,
+    "lon": 5.93562,
+    "duration_min": 25,
+    "distance_km": 22.014,
+    "waze_url": "https://waze.com/ul?ll=50.513490,5.935620\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.513490,5.935620"
+  },
+  "rue de l'eglise, 8, 4840 welkenraedt": {
+    "address": "Rue de l'Eglise, 8, 4840 WELKENRAEDT",
+    "lat": 50.6607023,
+    "lon": 5.9716179,
+    "duration_min": 10,
+    "distance_km": 5.694,
+    "waze_url": "https://waze.com/ul?ll=50.660702,5.971618\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.660702,5.971618"
+  },
+  "rue de l'institut 30, 4670 blegny": {
+    "address": "Rue de l'Institut 30, 4670 BLEGNY",
+    "lat": 50.6734431,
+    "lon": 5.7226555,
+    "duration_min": 20,
+    "distance_km": 29.416,
+    "waze_url": "https://waze.com/ul?ll=50.673443,5.722656\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.673443,5.722656"
+  },
+  "rue de l'église 27, 4557 tinlot": {
+    "address": "Rue de l'église 27, 4557 Tinlot",
+    "lat": 50.48334,
+    "lon": 5.38396,
+    "duration_min": 50,
+    "distance_km": 69.727,
+    "waze_url": "https://waze.com/ul?ll=50.483340,5.383960\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.483340,5.383960"
+  },
+  "rue de la cité 18, 4360 oreye": {
+    "address": "Rue de la Cité 18, 4360 Oreye",
+    "lat": 50.7286779,
+    "lon": 5.3536941,
+    "duration_min": 35,
+    "distance_km": 55.155,
+    "waze_url": "https://waze.com/ul?ll=50.728678,5.353694\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.728678,5.353694"
+  },
+  "rue de la fagne, 12, 4845 jalhay": {
+    "address": "Rue de la Fagne, 12, 4845 JALHAY",
+    "lat": 50.5585883,
+    "lon": 5.9695161,
+    "duration_min": 15,
+    "distance_km": 13.094,
+    "waze_url": "https://waze.com/ul?ll=50.558588,5.969516\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.558588,5.969516"
+  },
+  "rue de la loignerie, 19, 4050 ninane": {
+    "address": "Rue de la Loignerie, 19, 4050 Ninane",
+    "lat": 50.5793151,
+    "lon": 5.6378295,
+    "duration_min": 40,
+    "distance_km": 34.88,
+    "waze_url": "https://waze.com/ul?ll=50.579315,5.637829\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.579315,5.637829"
+  },
+  "rue de la paix, 30, 4860 wegnez": {
+    "address": "Rue de la Paix, 30, 4860 WEGNEZ",
+    "lat": 50.5818482,
+    "lon": 5.8137402,
+    "duration_min": 20,
+    "distance_km": 25.062,
+    "waze_url": "https://waze.com/ul?ll=50.581848,5.813740\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.581848,5.813740"
+  },
+  "rue des botresses 2, 4420 montegnee": {
+    "address": "Rue des Botresses 2, 4420 MONTEGNEE",
+    "lat": 50.6413583,
+    "lon": 5.5198916,
+    "duration_min": 35,
+    "distance_km": 46.641,
+    "waze_url": "https://waze.com/ul?ll=50.641358,5.519892\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.641358,5.519892"
+  },
+  "rue des croix-de-guerre, 4, 4020 liege": {
+    "address": "Rue des Croix-de-Guerre, 4, 4020 LIEGE",
+    "lat": 50.6269571,
+    "lon": 5.5832566,
+    "duration_min": 30,
+    "distance_km": 39.995,
+    "waze_url": "https://waze.com/ul?ll=50.626957,5.583257\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.626957,5.583257"
+  },
+  "rue des tombes, 30/5, 4520 antheit": {
+    "address": "RUE DES TOMBES, 30/5, 4520 ANTHEIT",
+    "lat": 50.5513489,
+    "lon": 5.2270155,
+    "duration_min": 45,
+    "distance_km": 69.689,
+    "waze_url": "https://waze.com/ul?ll=50.551349,5.227016\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.551349,5.227016"
+  },
+  "rue du centre, 21, 4500 huy": {
+    "address": "Rue du Centre, 21, 4500 HUY",
+    "lat": 50.5266401,
+    "lon": 5.257961,
+    "duration_min": 45,
+    "distance_km": 72.294,
+    "waze_url": "https://waze.com/ul?ll=50.526640,5.257961\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.526640,5.257961"
+  },
+  "rue du chiroux, 18, 4280 thisnes": {
+    "address": "Rue du Chiroux, 18, 4280 THISNES",
+    "lat": 50.6689,
+    "lon": 5.0460551,
+    "duration_min": 50,
+    "distance_km": 78.167,
+    "waze_url": "https://waze.com/ul?ll=50.668900,5.046055\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.668900,5.046055"
+  },
+  "rue du doyard, 114, 4040 herstal": {
+    "address": "Rue du Doyard, 114, 4040 HERSTAL",
+    "lat": 50.6816012,
+    "lon": 5.6310283,
+    "duration_min": 25,
+    "distance_km": 33.442,
+    "waze_url": "https://waze.com/ul?ll=50.681601,5.631028\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.681601,5.631028"
+  },
+  "rue du heusay, n°19, 4610 beyne-heusay": {
+    "address": "Rue du Heusay, n°19, 4610 BEYNE-HEUSAY",
+    "lat": 50.6231525,
+    "lon": 5.6546374,
+    "duration_min": 30,
+    "distance_km": 28.943,
+    "waze_url": "https://waze.com/ul?ll=50.623153,5.654637\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.623153,5.654637"
+  },
+  "rue du vieux thier 12, 4610 bellaire": {
+    "address": "Rue du Vieux Thier 12, 4610 BELLAIRE",
+    "lat": 50.6447087,
+    "lon": 5.6654685,
+    "duration_min": 25,
+    "distance_km": 30.525,
+    "waze_url": "https://waze.com/ul?ll=50.644709,5.665469\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.644709,5.665469"
+  },
+  "rue emile goedert, 2, 4970 francorchamps": {
+    "address": "Rue Emile Goedert, 2, 4970 Francorchamps",
+    "lat": 50.4543259,
+    "lon": 5.9518782,
+    "duration_min": 30,
+    "distance_km": 41.997,
+    "waze_url": "https://waze.com/ul?ll=50.454326,5.951878\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.454326,5.951878"
+  },
+  "rue grand marchin, 18, 4570 marchin": {
+    "address": "Rue Grand Marchin, 18, 4570 MARCHIN",
+    "lat": 50.464161,
+    "lon": 5.2385924,
+    "duration_min": 60,
+    "distance_km": 81.954,
+    "waze_url": "https://waze.com/ul?ll=50.464161,5.238592\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.464161,5.238592"
+  },
+  "rue hubert denis, 24, 4850 montzen": {
+    "address": "Rue Hubert Denis, 24, 4850 MONTZEN",
+    "lat": 50.707371,
+    "lon": 5.955797,
+    "duration_min": 15,
+    "distance_km": 12.041,
+    "waze_url": "https://waze.com/ul?ll=50.707371,5.955797\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.707371,5.955797"
+  },
+  "rue j. pierco 4, 4550 villers-le-temple (nandrin)": {
+    "address": "RUE J. PIERCO 4, 4550 VILLERS-LE-TEMPLE (NANDRIN)",
+    "lat": 50.5094207,
+    "lon": 5.3708505,
+    "duration_min": 50,
+    "distance_km": 68.308,
+    "waze_url": "https://waze.com/ul?ll=50.509421,5.370851\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.509421,5.370851"
+  },
+  "rue jean stassart, 21, 4367 crisnée": {
+    "address": "Rue Jean Stassart, 21, 4367 Crisnée",
+    "lat": 50.708158,
+    "lon": 5.3901451,
+    "duration_min": 35,
+    "distance_km": 51.548,
+    "waze_url": "https://waze.com/ul?ll=50.708158,5.390145\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.708158,5.390145"
+  },
+  "rue lambert marlet 13, 4670 blegny": {
+    "address": "RUE LAMBERT MARLET 13, 4670 BLEGNY",
+    "lat": 50.6840906,
+    "lon": 5.7223098,
+    "duration_min": 25,
+    "distance_km": 30.734,
+    "waze_url": "https://waze.com/ul?ll=50.684091,5.722310\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.684091,5.722310"
+  },
+  "rue léonard moray, 15, 4837 membach": {
+    "address": "Rue Léonard Moray, 15, 4837 MEMBACH",
+    "lat": 50.6199344,
+    "lon": 5.9953048,
+    "duration_min": 5,
+    "distance_km": 3.244,
+    "waze_url": "https://waze.com/ul?ll=50.619934,5.995305\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.619934,5.995305"
+  },
+  "rue renier, 41, 4800 verviers": {
+    "address": "Rue Renier, 41, 4800 VERVIERS",
+    "lat": 50.5966314,
+    "lon": 5.8664902,
+    "duration_min": 20,
+    "distance_km": 14.448,
+    "waze_url": "https://waze.com/ul?ll=50.596631,5.866490\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.596631,5.866490"
+  },
+  "rue vallée, 15, 4681 hermalle-sous-argenteau": {
+    "address": "Rue Vallée, 15, 4681 HERMALLE-SOUS-ARGENTEAU",
+    "lat": 50.7141397,
+    "lon": 5.6805107,
+    "duration_min": 25,
+    "distance_km": 33.82,
+    "waze_url": "https://waze.com/ul?ll=50.714140,5.680511\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.714140,5.680511"
+  },
+  "rue wilson 54, 4830 dolhain-limbourg": {
+    "address": "Rue Wilson 54, 4830 DOLHAIN-LIMBOURG",
+    "lat": 50.6207823,
+    "lon": 5.9388801,
+    "duration_min": 10,
+    "distance_km": 6.907,
+    "waze_url": "https://waze.com/ul?ll=50.620782,5.938880\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.620782,5.938880"
+  },
+  "ruelle de la kan, 4880 aubel": {
+    "address": "Ruelle de la Kan, 4880 AUBEL",
+    "lat": 50.7045317,
+    "lon": 5.860335,
+    "duration_min": 20,
+    "distance_km": 23.438,
+    "waze_url": "https://waze.com/ul?ll=50.704532,5.860335\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.704532,5.860335"
+  },
+  "ruelle des capucins, 2, 4960 malmedy": {
+    "address": "Ruelle des Capucins, 2, 4960 MALMEDY",
+    "lat": 50.4245,
+    "lon": 6.03059,
+    "duration_min": 30,
+    "distance_km": 30.385,
+    "waze_url": "https://waze.com/ul?ll=50.424500,6.030590\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.424500,6.030590"
+  },
+  "zum kuhnenbrunnen 17, 4780 recht": {
+    "address": "Zum Kuhnenbrunnen 17, 4780 RECHT",
+    "lat": 50.3351537,
+    "lon": 6.0454418,
+    "duration_min": 40,
+    "distance_km": 59.42,
+    "waze_url": "https://waze.com/ul?ll=50.335154,6.045442\u0026navigate=yes",
+    "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=50.335154,6.045442"
+  }
+}

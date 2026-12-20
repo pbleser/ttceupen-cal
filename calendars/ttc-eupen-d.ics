@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:match-796033@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250913T190000
 DTEND;TZID=Europe/Brussels:20250914T000000
 SUMMARY:[5G] D vs Emael B (12-4)
@@ -40,7 +40,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-799413@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250920T190000
 DTEND;TZID=Europe/Brussels:20250921T000000
 SUMMARY:[5G] Herve C vs D (3-13)
@@ -50,12 +50,14 @@ DESCRIPTION:[5G] Herve C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklass
  e: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSpiel-ID: 
  LgH02/333\nSpiellokal: Hall Omnisports de Herve\, Complexe André Smets - 
  Rue du Stade\, 6B\, 4650 HERVE\nTelefon: 0497/90.94.82\nHallen-Info: Douch
- es\nErgebnis: 3-13
+ es\nErgebnis: 3-13\nFahrzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: h
+ ttps://waze.com/ul?ll=50.639451\,5.790977&navigate=yes\nGoogle Maps: https
+ ://www.google.com/maps/search/?api=1&query=50.639451\,5.790977
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-803377@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250927T190000
 DTEND;TZID=Europe/Brussels:20250928T000000
 SUMMARY:[5G] D vs Kttc Recht-St.vith B (12-4)
@@ -70,7 +72,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-804214@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251011T190000
 DTEND;TZID=Europe/Brussels:20251012T000000
 SUMMARY:[5G] Raeren B vs D (10-6)
@@ -78,12 +80,15 @@ LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
 DESCRIPTION:[5G] Raeren B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSpiel-ID:
   LgH04/336\nSpiellokal: HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Rae
- ren\nHallen-Info: Douches\nErgebnis: 10-6
+ ren\nHallen-Info: Douches\nErgebnis: 10-6\nFahrzeit ab ING Eupen: ca. 15 M
+ in.\nWaze Navigation: https://waze.com/ul?ll=50.673418\,6.115682&navigate=
+ yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.67341
+ 8\,6.115682
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-811191@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251018T190000
 DTEND;TZID=Europe/Brussels:20251019T000000
 SUMMARY:[5G] D vs Ts Retinne D (10-6)
@@ -98,7 +103,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-814217@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251025T190000
 DTEND;TZID=Europe/Brussels:20251026T000000
 SUMMARY:[5G] Kttc Recht-St.vith C vs D (3-13)
@@ -107,11 +112,14 @@ DESCRIPTION:[5G] Kttc Recht-St.vith C vs TTC Eupen D (Auswärtsspiel ✈️
  )\nSpielklasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 0
  6\nSpiel-ID: LgH06/335\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 1
  7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nErgebnis: 3-13
+ \nFahrzeit ab ING Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul
+ ?ll=50.335154\,6.045442&navigate=yes\nGoogle Maps: https://www.google.com/
+ maps/search/?api=1&query=50.335154\,6.045442
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-818509@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251108T190000
 DTEND;TZID=Europe/Brussels:20251109T000000
 SUMMARY:[5G] D vs Crisnee C (10-6)
@@ -126,7 +134,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-821703@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251115T190000
 DTEND;TZID=Europe/Brussels:20251116T000000
 SUMMARY:[5G] D vs Pingouin D (6-10)
@@ -141,7 +149,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-825323@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251122T190000
 DTEND;TZID=Europe/Brussels:20251123T000000
 SUMMARY:[5G] Tiege L vs D (5-11)
@@ -151,12 +159,14 @@ DESCRIPTION:[5G] Tiege L vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklass
  LgH09/336\nSpiellokal: CTT TIEGE\, RUE DE L'ECOLE\, 12\, 4845 SART-JALHAY\
  nTelefon: 32493151567\nHallen-Info: Local unique :ATTENTION pour GPS si ru
  e de l'école ne donne pas de résultats taper Arzelier\, 1D\nErgebnis: 5-
- 11
+ 11\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/
+ ul?ll=50.513490\,5.935620&navigate=yes\nGoogle Maps: https://www.google.co
+ m/maps/search/?api=1&query=50.513490\,5.935620
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-829421@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251129T190000
 DTEND;TZID=Europe/Brussels:20251130T000000
 SUMMARY:[5G] D vs Raeren C (10-6)
@@ -171,7 +181,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-830967@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251205T200000
 DTEND;TZID=Europe/Brussels:20251206T010000
 SUMMARY:[5G] Montzen E vs D (2-14)
@@ -179,12 +189,15 @@ LOCATION:LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MONTZEN
 DESCRIPTION:[5G] Montzen E vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-ID
  : LgH11/335\nSpiellokal: LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MON
- TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 2-14
+ TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 2-14\nFahrze
+ it ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50.7
+ 07371\,5.955797&navigate=yes\nGoogle Maps: https://www.google.com/maps/sea
+ rch/?api=1&query=50.707371\,5.955797
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-839393@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260117T190000
 DTEND;TZID=Europe/Brussels:20260118T000000
 SUMMARY:[5G] D vs Herve C (9-7)
@@ -199,7 +212,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-843081@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260124T190000
 DTEND;TZID=Europe/Brussels:20260125T000000
 SUMMARY:[5G] Kttc Recht-St.vith B vs D (10-6)
@@ -208,11 +221,14 @@ DESCRIPTION:[5G] Kttc Recht-St.vith B vs TTC Eupen D (Auswärtsspiel ✈️
  )\nSpielklasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 1
  4\nSpiel-ID: LgH14/331\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 1
  7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nErgebnis: 10-6
+ \nFahrzeit ab ING Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul
+ ?ll=50.335154\,6.045442&navigate=yes\nGoogle Maps: https://www.google.com/
+ maps/search/?api=1&query=50.335154\,6.045442
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-845253@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260131T190000
 DTEND;TZID=Europe/Brussels:20260201T000000
 SUMMARY:[5G] Emael B vs D (6-10)
@@ -221,12 +237,14 @@ DESCRIPTION:[5G] Emael B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklass
  e: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 12\nSpiel-ID: 
  LgH12/333\nSpiellokal: TTC EMAEL\, RUE  HAUTE 65\, 4690 EBEN-EMAEL\nHallen
  -Info: Pas de douche. Accès aux moins valides pas partout.\nErgebnis: 6-1
- 0
+ 0\nFahrzeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/u
+ l?ll=50.789267\,5.664313&navigate=yes\nGoogle Maps: https://www.google.com
+ /maps/search/?api=1&query=50.789267\,5.664313
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-848363@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260207T190000
 DTEND;TZID=Europe/Brussels:20260208T000000
 SUMMARY:[5G] D vs Raeren B (2-14)
@@ -241,7 +259,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-852335@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260214T190000
 DTEND;TZID=Europe/Brussels:20260215T000000
 SUMMARY:[5G] Ts Retinne D vs D (8-8)
@@ -251,12 +269,14 @@ DESCRIPTION:[5G] Ts Retinne D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 16\nSpiel
  -ID: LgH16/334\nSpiellokal: Salle les amis du Vieux Retinne\, Place du Mar
  ché 9\, 4621 RETINNE\nTelefon: 0495.15.18.38\nHallen-Info: . Douches\nErg
- ebnis: 8-8
+ ebnis: 8-8\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://w
+ aze.com/ul?ll=50.634462\,5.701599&navigate=yes\nGoogle Maps: https://www.g
+ oogle.com/maps/search/?api=1&query=50.634462\,5.701599
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-856409@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260307T190000
 DTEND;TZID=Europe/Brussels:20260308T000000
 SUMMARY:[5G] D vs Kttc Recht-St.vith C (16-0)
@@ -271,7 +291,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-860733@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260314T190000
 DTEND;TZID=Europe/Brussels:20260315T000000
 SUMMARY:[5G] Crisnee C vs D (8-8)
@@ -282,12 +302,14 @@ DESCRIPTION:[5G] Crisnee C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  : LgH18/336\nSpiellokal: Hall omnisport de Hesbaye\, Rue Jean Stassart\, 2
  1 (en face du 14 pour le GPS)\, 4367 Crisnée\nTelefon: 0478/47.38.67\nHal
  len-Info: Hall accessible à pieds derrière le parking de la piscine - Do
- uches\nErgebnis: 8-8
+ uches\nErgebnis: 8-8\nFahrzeit ab ING Eupen: ca. 35 Min.\nWaze Navigation:
+  https://waze.com/ul?ll=50.708158\,5.390145&navigate=yes\nGoogle Maps: htt
+ ps://www.google.com/maps/search/?api=1&query=50.708158\,5.390145
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-864803@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260328T190000
 DTEND;TZID=Europe/Brussels:20260329T000000
 SUMMARY:[5G] Pingouin D vs D (11-5)
@@ -295,12 +317,15 @@ LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
 DESCRIPTION:[5G] Pingouin D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-I
  D: LgH19/336\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 D
- ISON\nHallen-Info: Douches\nErgebnis: 11-5
+ ISON\nHallen-Info: Douches\nErgebnis: 11-5\nFahrzeit ab ING Eupen: ca. 20 
+ Min.\nWaze Navigation: https://waze.com/ul?ll=50.605525\,5.850452&navigate
+ =yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.6055
+ 25\,5.850452
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-868477@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260404T190000
 DTEND;TZID=Europe/Brussels:20260405T000000
 SUMMARY:[5G] D vs Tiege L (9-7)
@@ -315,7 +340,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-872425@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260418T190000
 DTEND;TZID=Europe/Brussels:20260419T000000
 SUMMARY:[5G] Raeren C vs D (1-15)
@@ -323,12 +348,15 @@ LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
 DESCRIPTION:[5G] Raeren C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 21\nSpiel-ID:
   LgH21/334\nSpiellokal: HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Rae
- ren\nHallen-Info: Douches\nErgebnis: 1-15
+ ren\nHallen-Info: Douches\nErgebnis: 1-15\nFahrzeit ab ING Eupen: ca. 15 M
+ in.\nWaze Navigation: https://waze.com/ul?ll=50.673418\,6.115682&navigate=
+ yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.67341
+ 8\,6.115682
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-875375@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260425T190000
 DTEND;TZID=Europe/Brussels:20260426T000000
 SUMMARY:[5G] D vs Montzen E (9-7)
@@ -343,7 +371,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-877890@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260918T200000
 DTEND;TZID=Europe/Brussels:20260919T010000
 SUMMARY:[5E] Montzen E vs D (2-14)
@@ -351,12 +379,15 @@ LOCATION:LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MONTZEN
 DESCRIPTION:[5E] Montzen E vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-ID
  : LgH01/311\nSpiellokal: LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MON
- TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 2-14
+ TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 2-14\nFahrze
+ it ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50.7
+ 07371\,5.955797&navigate=yes\nGoogle Maps: https://www.google.com/maps/sea
+ rch/?api=1&query=50.707371\,5.955797
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-882664@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260926T190000
 DTEND;TZID=Europe/Brussels:20260927T000000
 SUMMARY:[5E] D vs Angleur C (5-11)
@@ -371,7 +402,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-884592@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261002T193000
 DTEND;TZID=Europe/Brussels:20261003T003000
 SUMMARY:[5E] St Hubert D vs D (8-8)
@@ -379,12 +410,15 @@ LOCATION:Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4\, 4020 LIEGE
 DESCRIPTION:[5E] St Hubert D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielk
  lasse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 03\nSpiel-
  ID: LgH03/311\nSpiellokal: Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4
- \, 4020 LIEGE\nTelefon: 32476538045\nErgebnis: 8-8
+ \, 4020 LIEGE\nTelefon: 32476538045\nErgebnis: 8-8\nFahrzeit ab ING Eupen:
+  ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50.626957\,5.583257&
+ navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query
+ =50.626957\,5.583257
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-889246@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261010T190000
 DTEND;TZID=Europe/Brussels:20261011T000000
 SUMMARY:[5E] D vs Kttc Recht-St.vith B (4-12)
@@ -399,7 +433,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-891518@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261016T193000
 DTEND;TZID=Europe/Brussels:20261017T003000
 SUMMARY:[5E] Renaissance C vs D (6-10)
@@ -407,12 +441,15 @@ LOCATION:SALLE PAROISSIALE\, Rue de Huy\, 192\, 4317 FAIMES (VIEMME)
 DESCRIPTION:[5E] Renaissance C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpie
  lklasse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpie
  l-ID: LgH05/311\nSpiellokal: SALLE PAROISSIALE\, Rue de Huy\, 192\, 4317 F
- AIMES (VIEMME)\nHallen-Info: 2 douches\nErgebnis: 6-10
+ AIMES (VIEMME)\nHallen-Info: 2 douches\nErgebnis: 6-10\nFahrzeit ab ING Eu
+ pen: ca. 45 Min.\nWaze Navigation: https://waze.com/ul?ll=50.649524\,5.267
+ 453&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&q
+ uery=50.649524\,5.267453
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-896534@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261031T190000
 DTEND;TZID=Europe/Brussels:20261101T000000
 SUMMARY:[5E] D vs Vervia D (9-7)
@@ -427,7 +464,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-898074@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261106T193000
 DTEND;TZID=Europe/Brussels:20261107T003000
 SUMMARY:[5E] Minerois H vs D (11-5)
@@ -435,12 +472,15 @@ LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
 DESCRIPTION:[5E] Minerois H vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel-I
  D: LgH07/311\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 F
- ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 11-5
+ ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 11-5\nFahr
+ zeit ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50
+ .678347\,5.859522&navigate=yes\nGoogle Maps: https://www.google.com/maps/s
+ earch/?api=1&query=50.678347\,5.859522
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-903078@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261114T190000
 DTEND;TZID=Europe/Brussels:20261115T000000
 SUMMARY:[5E] D vs Angleur B (6-10)
@@ -455,7 +495,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-905288@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261127T200000
 DTEND;TZID=Europe/Brussels:20261128T010000
 SUMMARY:[5E] Ts Retinne C vs D (12-4)
@@ -465,12 +505,14 @@ DESCRIPTION:[5E] Ts Retinne C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel
  -ID: LgH09/311\nSpiellokal: Salle les amis du Vieux Retinne\, Place du Mar
  ché 9\, 4621 RETINNE\nTelefon: 0495.15.18.38\nHallen-Info: . Douches\nErg
- ebnis: 12-4
+ ebnis: 12-4\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://
+ waze.com/ul?ll=50.634462\,5.701599&navigate=yes\nGoogle Maps: https://www.
+ google.com/maps/search/?api=1&query=50.634462\,5.701599
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-908318@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261204T193000
 DTEND;TZID=Europe/Brussels:20261205T003000
 SUMMARY:[5E] Jalhay B vs D (5-11)
@@ -478,12 +520,15 @@ LOCATION:ECOLE COMMUNALE\, Rue de la Fagne\, 12\, 4845 JALHAY
 DESCRIPTION:[5E] Jalhay B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nSpiel-ID:
   LgH10/311\nSpiellokal: ECOLE COMMUNALE\, Rue de la Fagne\, 12\, 4845 JALH
- AY\nTelefon: 0497/53.45.13\nErgebnis: 5-11
+ AY\nTelefon: 0497/53.45.13\nErgebnis: 5-11\nFahrzeit ab ING Eupen: ca. 15 
+ Min.\nWaze Navigation: https://waze.com/ul?ll=50.558588\,5.969516&navigate
+ =yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.5585
+ 88\,5.969516
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-913158@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261212T190000
 DTEND;TZID=Europe/Brussels:20261213T000000
 SUMMARY:[5E] D vs Raeren C (6-10)
@@ -498,7 +543,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH12/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270116T190000
 DTEND;TZID=Europe/Brussels:20270117T000000
 SUMMARY:[5E] D vs Montzen E
@@ -512,7 +557,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH13/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270122T193000
 DTEND;TZID=Europe/Brussels:20270123T003000
 SUMMARY:[5E] Angleur C vs D
@@ -520,12 +565,14 @@ LOCATION:Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 SCLESSIN
 DESCRIPTION:[5E] Angleur C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 13\nSpiel-ID
  : LgH13/311\nSpiellokal: Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 
- SCLESSIN\nTelefon: 0489252342
+ SCLESSIN\nTelefon: 0489252342\nFahrzeit ab ING Eupen: ca. 35 Min.\nWaze Na
+ vigation: https://waze.com/ul?ll=50.609343\,5.550396&navigate=yes\nGoogle 
+ Maps: https://www.google.com/maps/search/?api=1&query=50.609343\,5.550396
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH14/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270130T190000
 DTEND;TZID=Europe/Brussels:20270131T000000
 SUMMARY:[5E] D vs St Hubert D
@@ -540,7 +587,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH15/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270213T190000
 DTEND;TZID=Europe/Brussels:20270214T000000
 SUMMARY:[5E] Kttc Recht-St.vith B vs D
@@ -548,12 +595,15 @@ LOCATION:SPORTHALLE RECHT\, Zum Kuhnenbrunnen 17\, 4780 RECHT
 DESCRIPTION:[5E] Kttc Recht-St.vith B vs TTC Eupen D (Auswärtsspiel ✈️
  )\nSpielklasse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 1
  5\nSpiel-ID: LgH15/311\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 1
- 7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches
+ 7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nFahrzeit ab IN
+ G Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.335154\,6
+ .045442&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api
+ =1&query=50.335154\,6.045442
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH16/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270220T190000
 DTEND;TZID=Europe/Brussels:20270221T000000
 SUMMARY:[5E] D vs Renaissance C
@@ -568,7 +618,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH17/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270305T193000
 DTEND;TZID=Europe/Brussels:20270306T003000
 SUMMARY:[5E] Vervia D vs D
@@ -576,12 +626,15 @@ LOCATION:CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS
 DESCRIPTION:[5E] Vervia D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 17\nSpiel-ID:
   LgH17/311\nSpiellokal: CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS\nT
- elefon: 087/33.68.14\nHallen-Info: Douches
+ elefon: 087/33.68.14\nHallen-Info: Douches\nFahrzeit ab ING Eupen: ca. 20 
+ Min.\nWaze Navigation: https://waze.com/ul?ll=50.596631\,5.866490&navigate
+ =yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.5966
+ 31\,5.866490
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH18/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270313T190000
 DTEND;TZID=Europe/Brussels:20270314T000000
 SUMMARY:[5E] D vs Minerois H
@@ -595,7 +648,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH19/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270326T200000
 DTEND;TZID=Europe/Brussels:20270327T010000
 SUMMARY:[5E] Angleur B vs D
@@ -603,12 +656,14 @@ LOCATION:Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 SCLESSIN
 DESCRIPTION:[5E] Angleur B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-ID
  : LgH19/311\nSpiellokal: Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 
- SCLESSIN\nTelefon: 0489252342
+ SCLESSIN\nTelefon: 0489252342\nFahrzeit ab ING Eupen: ca. 35 Min.\nWaze Na
+ vigation: https://waze.com/ul?ll=50.609343\,5.550396&navigate=yes\nGoogle 
+ Maps: https://www.google.com/maps/search/?api=1&query=50.609343\,5.550396
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH20/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270410T190000
 DTEND;TZID=Europe/Brussels:20270411T000000
 SUMMARY:[5E] D vs Ts Retinne C
@@ -623,7 +678,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH21/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270417T190000
 DTEND;TZID=Europe/Brussels:20270418T000000
 SUMMARY:[5E] D vs Jalhay B
@@ -637,7 +692,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH22/313@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270424T190000
 DTEND;TZID=Europe/Brussels:20270425T000000
 SUMMARY:[5E] Raeren C vs D
@@ -645,7 +700,9 @@ LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
 DESCRIPTION:[5E] Raeren C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-ID:
   LgH22/313\nSpiellokal: HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Rae
- ren\nHallen-Info: Douches
+ ren\nHallen-Info: Douches\nFahrzeit ab ING Eupen: ca. 15 Min.\nWaze Naviga
+ tion: https://waze.com/ul?ll=50.673418\,6.115682&navigate=yes\nGoogle Maps
+ : https://www.google.com/maps/search/?api=1&query=50.673418\,6.115682
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

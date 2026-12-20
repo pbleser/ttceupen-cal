@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:match-795009@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250913T140000
 DTEND;TZID=Europe/Brussels:20250913T190000
 SUMMARY:[5F] E vs Tiege K (9-7)
@@ -40,7 +40,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-794789@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250913T140000
 DTEND;TZID=Europe/Brussels:20250913T190000
 SUMMARY:[7E] F vs Aubel H (0-10 (fg))
@@ -55,7 +55,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-796089@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250913T190000
 DTEND;TZID=Europe/Brussels:20250914T000000
 SUMMARY:[2B] A vs Minerois D (8-8)
@@ -70,7 +70,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-796011@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250913T190000
 DTEND;TZID=Europe/Brussels:20250914T000000
 SUMMARY:[4F] B vs Dolembreux D (11-5)
@@ -85,7 +85,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-793516@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250913T190000
 DTEND;TZID=Europe/Brussels:20250914T000000
 SUMMARY:[4E] C vs Templiers B (3-13)
@@ -100,7 +100,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-796033@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250913T190000
 DTEND;TZID=Europe/Brussels:20250914T000000
 SUMMARY:[5G] D vs Emael B (12-4)
@@ -115,7 +115,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-797088@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250919T200000
 DTEND;TZID=Europe/Brussels:20250920T010000
 SUMMARY:[5F] Francorchamps D vs E (16-0 ff)
@@ -124,12 +124,15 @@ LOCATION:Ecole Communale de Francorchamps (salle:derrière)\, Rue Emile Goe
 DESCRIPTION:[5F] Francorchamps D vs TTC Eupen E (Auswärtsspiel ✈️)\nSp
  ielklasse: Division 5F - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSp
  iel-ID: LgH02/323\nSpiellokal: Ecole Communale de Francorchamps (salle:der
- rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 16-0 ff
+ rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 16-0 ff\nF
+ ahrzeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll
+ =50.454326\,5.951878&navigate=yes\nGoogle Maps: https://www.google.com/map
+ s/search/?api=1&query=50.454326\,5.951878
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-797919@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250920T140000
 DTEND;TZID=Europe/Brussels:20250920T190000
 SUMMARY:[7E] Francorchamps F vs F (0-0 fg (fg))
@@ -139,12 +142,14 @@ DESCRIPTION:[7E] Francorchamps F vs TTC Eupen F (Auswärtsspiel ✈️)\nSp
  ielklasse: Division 7E - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSp
  iel-ID: LgH02/492\nSpiellokal: Ecole Communale de Francorchamps (salle:der
  rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 0-0 fg (fg
- )
+ )\nFahrzeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/u
+ l?ll=50.454326\,5.951878&navigate=yes\nGoogle Maps: https://www.google.com
+ /maps/search/?api=1&query=50.454326\,5.951878
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-799441@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250920T190000
 DTEND;TZID=Europe/Brussels:20250921T000000
 SUMMARY:[2B] Herve A vs A (6-10)
@@ -154,12 +159,14 @@ DESCRIPTION:[2B] Herve A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklass
  e: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSpiel-ID: 
  LgH02/133\nSpiellokal: Hall Omnisports de Herve\, Complexe André Smets - 
  Rue du Stade\, 6B\, 4650 HERVE\nTelefon: 0497/90.94.82\nHallen-Info: Douch
- es\nErgebnis: 6-10
+ es\nErgebnis: 6-10\nFahrzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: h
+ ttps://waze.com/ul?ll=50.639451\,5.790977&navigate=yes\nGoogle Maps: https
+ ://www.google.com/maps/search/?api=1&query=50.639451\,5.790977
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-799485@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250920T190000
 DTEND;TZID=Europe/Brussels:20250921T000000
 SUMMARY:[4F] Herve B vs B (6-10)
@@ -169,12 +176,14 @@ DESCRIPTION:[4F] Herve B vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklass
  e: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSpiel-ID: 
  LgH02/263\nSpiellokal: Hall Omnisports de Herve\, Complexe André Smets - 
  Rue du Stade\, 6B\, 4650 HERVE\nTelefon: 0497/90.94.82\nHallen-Info: Douch
- es\nErgebnis: 6-10
+ es\nErgebnis: 6-10\nFahrzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: h
+ ttps://waze.com/ul?ll=50.639451\,5.790977&navigate=yes\nGoogle Maps: https
+ ://www.google.com/maps/search/?api=1&query=50.639451\,5.790977
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-799605@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250920T190000
 DTEND;TZID=Europe/Brussels:20250921T000000
 SUMMARY:[4E] Patapongistes C vs C (16-0)
@@ -182,12 +191,15 @@ LOCATION:PATAPING ARENA\, RUE DES TOMBES\, 30/5\, 4520 ANTHEIT
 DESCRIPTION:[4E] Patapongistes C vs TTC Eupen C (Auswärtsspiel ✈️)\nSp
  ielklasse: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSp
  iel-ID: LgH02/253\nSpiellokal: PATAPING ARENA\, RUE DES TOMBES\, 30/5\, 45
- 20 ANTHEIT\nHallen-Info: Pas de douche\nErgebnis: 16-0
+ 20 ANTHEIT\nHallen-Info: Pas de douche\nErgebnis: 16-0\nFahrzeit ab ING Eu
+ pen: ca. 45 Min.\nWaze Navigation: https://waze.com/ul?ll=50.551349\,5.227
+ 016&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&q
+ uery=50.551349\,5.227016
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-799413@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250920T190000
 DTEND;TZID=Europe/Brussels:20250921T000000
 SUMMARY:[5G] Herve C vs D (3-13)
@@ -197,12 +209,14 @@ DESCRIPTION:[5G] Herve C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklass
  e: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 02\nSpiel-ID: 
  LgH02/333\nSpiellokal: Hall Omnisports de Herve\, Complexe André Smets - 
  Rue du Stade\, 6B\, 4650 HERVE\nTelefon: 0497/90.94.82\nHallen-Info: Douch
- es\nErgebnis: 3-13
+ es\nErgebnis: 3-13\nFahrzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: h
+ ttps://waze.com/ul?ll=50.639451\,5.790977&navigate=yes\nGoogle Maps: https
+ ://www.google.com/maps/search/?api=1&query=50.639451\,5.790977
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-802023@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250927T140000
 DTEND;TZID=Europe/Brussels:20250927T190000
 SUMMARY:[5F] E vs Theux C (0-16)
@@ -217,7 +231,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-803381@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250927T190000
 DTEND;TZID=Europe/Brussels:20250928T000000
 SUMMARY:[2B] A vs Ans F (11-5)
@@ -232,7 +246,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-803147@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250927T190000
 DTEND;TZID=Europe/Brussels:20250928T000000
 SUMMARY:[4F] B vs Theux B (10-6)
@@ -247,7 +261,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-803265@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250927T190000
 DTEND;TZID=Europe/Brussels:20250928T000000
 SUMMARY:[4E] C vs Tinlot A (10-6)
@@ -262,7 +276,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-803377@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20250927T190000
 DTEND;TZID=Europe/Brussels:20250928T000000
 SUMMARY:[5G] D vs Kttc Recht-St.vith B (12-4)
@@ -277,7 +291,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-805629@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251010T193000
 DTEND;TZID=Europe/Brussels:20251011T003000
 SUMMARY:[5F] Vervia E vs E (11-5)
@@ -285,12 +299,15 @@ LOCATION:CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS
 DESCRIPTION:[5F] Vervia E vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5F - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSpiel-ID:
   LgH04/326\nSpiellokal: CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS\nT
- elefon: 087/33.68.14\nHallen-Info: Douches\nErgebnis: 11-5
+ elefon: 087/33.68.14\nHallen-Info: Douches\nErgebnis: 11-5\nFahrzeit ab IN
+ G Eupen: ca. 20 Min.\nWaze Navigation: https://waze.com/ul?ll=50.596631\,5
+ .866490&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api
+ =1&query=50.596631\,5.866490
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-808345@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251011T100000
 DTEND;TZID=Europe/Brussels:20251011T150000
 SUMMARY:[7E] Kttc Recht-St.vith G vs F (0-0 fg (fg))
@@ -299,12 +316,14 @@ DESCRIPTION:[7E] Kttc Recht-St.vith G vs TTC Eupen F (Auswärtsspiel ✈️
  )\nSpielklasse: Division 7E - Prov. Liège - Hommes\nSpielwoche / Runde: 0
  4\nSpiel-ID: LgH04/491\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 1
  7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nErgebnis: 0-0 
- fg (fg)
+ fg (fg)\nFahrzeit ab ING Eupen: ca. 40 Min.\nWaze Navigation: https://waze
+ .com/ul?ll=50.335154\,6.045442&navigate=yes\nGoogle Maps: https://www.goog
+ le.com/maps/search/?api=1&query=50.335154\,6.045442
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-806971@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251011T190000
 DTEND;TZID=Europe/Brussels:20251012T000000
 SUMMARY:[2B] Francorchamps B vs A (7-9)
@@ -313,12 +332,15 @@ LOCATION:Ecole Communale de Francorchamps (salle:derrière)\, Rue Emile Goe
 DESCRIPTION:[2B] Francorchamps B vs TTC Eupen A (Auswärtsspiel ✈️)\nSp
  ielklasse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSp
  iel-ID: LgH04/136\nSpiellokal: Ecole Communale de Francorchamps (salle:der
- rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 7-9
+ rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 7-9\nFahrz
+ eit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50.
+ 454326\,5.951878&navigate=yes\nGoogle Maps: https://www.google.com/maps/se
+ arch/?api=1&query=50.454326\,5.951878
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-807285@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251011T190000
 DTEND;TZID=Europe/Brussels:20251012T000000
 SUMMARY:[4F] Vervia D vs B (3-13)
@@ -326,12 +348,15 @@ LOCATION:CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS
 DESCRIPTION:[4F] Vervia D vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklas
  se: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSpiel-ID:
   LgH04/266\nSpiellokal: CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS\nT
- elefon: 087/33.68.14\nHallen-Info: Douches\nErgebnis: 3-13
+ elefon: 087/33.68.14\nHallen-Info: Douches\nErgebnis: 3-13\nFahrzeit ab IN
+ G Eupen: ca. 20 Min.\nWaze Navigation: https://waze.com/ul?ll=50.596631\,5
+ .866490&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api
+ =1&query=50.596631\,5.866490
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-807317@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251011T190000
 DTEND;TZID=Europe/Brussels:20251012T000000
 SUMMARY:[4E] Francorchamps C vs C (12-4)
@@ -340,12 +365,15 @@ LOCATION:Ecole Communale de Francorchamps (salle:derrière)\, Rue Emile Goe
 DESCRIPTION:[4E] Francorchamps C vs TTC Eupen C (Auswärtsspiel ✈️)\nSp
  ielklasse: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSp
  iel-ID: LgH04/256\nSpiellokal: Ecole Communale de Francorchamps (salle:der
- rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 12-4
+ rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 12-4\nFahr
+ zeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50
+ .454326\,5.951878&navigate=yes\nGoogle Maps: https://www.google.com/maps/s
+ earch/?api=1&query=50.454326\,5.951878
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-804214@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251011T190000
 DTEND;TZID=Europe/Brussels:20251012T000000
 SUMMARY:[5G] Raeren B vs D (10-6)
@@ -353,12 +381,15 @@ LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
 DESCRIPTION:[5G] Raeren B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 04\nSpiel-ID:
   LgH04/336\nSpiellokal: HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Rae
- ren\nHallen-Info: Douches\nErgebnis: 10-6
+ ren\nHallen-Info: Douches\nErgebnis: 10-6\nFahrzeit ab ING Eupen: ca. 15 M
+ in.\nWaze Navigation: https://waze.com/ul?ll=50.673418\,6.115682&navigate=
+ yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.67341
+ 8\,6.115682
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-812049@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251018T100000
 DTEND;TZID=Europe/Brussels:20251018T150000
 SUMMARY:[7E] Elsenborn H vs F (0-0 fg (fg))
@@ -366,12 +397,15 @@ LOCATION:HEZERBÖSCH\, Lagerstrasse\, 36\, 4750 ELSENBORN
 DESCRIPTION:[7E] Elsenborn H vs TTC Eupen F (Auswärtsspiel ✈️)\nSpielk
  lasse: Division 7E - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel-
  ID: LgH05/492\nSpiellokal: HEZERBÖSCH\, Lagerstrasse\, 36\, 4750 ELSENBOR
- N\nTelefon: 0495917327\nHallen-Info: Douches\nErgebnis: 0-0 fg (fg)
+ N\nTelefon: 0495917327\nHallen-Info: Douches\nErgebnis: 0-0 fg (fg)\nFahrz
+ eit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50.
+ 460222\,6.214027&navigate=yes\nGoogle Maps: https://www.google.com/maps/se
+ arch/?api=1&query=50.460222\,6.214027
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-810067@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251018T140000
 DTEND;TZID=Europe/Brussels:20251018T190000
 SUMMARY:[5F] E vs Aubel C (3-13)
@@ -386,7 +420,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-811193@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251018T190000
 DTEND;TZID=Europe/Brussels:20251019T000000
 SUMMARY:[2B] A vs Astrid E (8-8)
@@ -401,7 +435,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-811063@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251018T190000
 DTEND;TZID=Europe/Brussels:20251019T000000
 SUMMARY:[4F] B vs Chenee D (12-4)
@@ -416,7 +450,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-810945@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251018T190000
 DTEND;TZID=Europe/Brussels:20251019T000000
 SUMMARY:[4E] C vs Chiroux D (4-12)
@@ -431,7 +465,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-811191@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251018T190000
 DTEND;TZID=Europe/Brussels:20251019T000000
 SUMMARY:[5G] D vs Ts Retinne D (10-6)
@@ -446,7 +480,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-812761@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251024T193000
 DTEND;TZID=Europe/Brussels:20251025T003000
 SUMMARY:[5F] Minerois J vs E (3-13)
@@ -454,12 +488,15 @@ LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
 DESCRIPTION:[5F] Minerois J vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 5F - Prov. Liège - Hommes\nSpielwoche / Runde: 06\nSpiel-I
  D: LgH06/325\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 F
- ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 3-13
+ ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 3-13\nFahr
+ zeit ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50
+ .678347\,5.859522&navigate=yes\nGoogle Maps: https://www.google.com/maps/s
+ earch/?api=1&query=50.678347\,5.859522
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-812685@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251024T200000
 DTEND;TZID=Europe/Brussels:20251025T010000
 SUMMARY:[4E] Montzen C vs C (16-0)
@@ -467,12 +504,15 @@ LOCATION:LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MONTZEN
 DESCRIPTION:[4E] Montzen C vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 06\nSpiel-ID
  : LgH06/255\nSpiellokal: LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MON
- TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 16-0
+ TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 16-0\nFahrze
+ it ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50.7
+ 07371\,5.955797&navigate=yes\nGoogle Maps: https://www.google.com/maps/sea
+ rch/?api=1&query=50.707371\,5.955797
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-813093@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251025T140000
 DTEND;TZID=Europe/Brussels:20251025T190000
 SUMMARY:[7E] Aubel H vs F (0-0 fg (fg))
@@ -483,12 +523,14 @@ DESCRIPTION:[7E] Aubel H vs TTC Eupen F (Auswärtsspiel ✈️)\nSpielklass
  lefon: 087/68.79.00\nHallen-Info: Plus de paiement liquide au bar. Présen
  ce d'une machine à jetons dans le hall d'entrée. Attention\, la machine 
  ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 0-0 fg (f
- g)
+ g)\nFahrzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: https://waze.com/
+ ul?ll=50.704532\,5.860335&navigate=yes\nGoogle Maps: https://www.google.co
+ m/maps/search/?api=1&query=50.704532\,5.860335
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-814695@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251025T190000
 DTEND;TZID=Europe/Brussels:20251026T000000
 SUMMARY:[2B] Chiroux A vs A (13-3)
@@ -496,12 +538,15 @@ LOCATION:SALLE DE GYM ECOLE COMMUNALE\, Rue du Chiroux\, 18\, 4280 THISNES
 DESCRIPTION:[2B] Chiroux A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 06\nSpiel-ID
  : LgH06/135\nSpiellokal: SALLE DE GYM ECOLE COMMUNALE\, Rue du Chiroux\, 1
- 8\, 4280 THISNES\nErgebnis: 13-3
+ 8\, 4280 THISNES\nErgebnis: 13-3\nFahrzeit ab ING Eupen: ca. 50 Min.\nWaze
+  Navigation: https://waze.com/ul?ll=50.668900\,5.046055&navigate=yes\nGoog
+ le Maps: https://www.google.com/maps/search/?api=1&query=50.668900\,5.0460
+ 55
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-814485@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251025T190000
 DTEND;TZID=Europe/Brussels:20251026T000000
 SUMMARY:[4F] Welkenraedt D vs B (3-13)
@@ -510,12 +555,15 @@ LOCATION:SALLE DE GYM ECOLE COMMUNALE\, Rue de l'Eglise\, 8\, 4840 WELKENRA
 DESCRIPTION:[4F] Welkenraedt D vs TTC Eupen B (Auswärtsspiel ✈️)\nSpie
  lklasse: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 06\nSpie
  l-ID: LgH06/265\nSpiellokal: SALLE DE GYM ECOLE COMMUNALE\, Rue de l'Eglis
- e\, 8\, 4840 WELKENRAEDT\nErgebnis: 3-13
+ e\, 8\, 4840 WELKENRAEDT\nErgebnis: 3-13\nFahrzeit ab ING Eupen: ca. 10 Mi
+ n.\nWaze Navigation: https://waze.com/ul?ll=50.660702\,5.971618&navigate=y
+ es\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.660702
+ \,5.971618
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-814217@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251025T190000
 DTEND;TZID=Europe/Brussels:20251026T000000
 SUMMARY:[5G] Kttc Recht-St.vith C vs D (3-13)
@@ -524,11 +572,14 @@ DESCRIPTION:[5G] Kttc Recht-St.vith C vs TTC Eupen D (Auswärtsspiel ✈️
  )\nSpielklasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 0
  6\nSpiel-ID: LgH06/335\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 1
  7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nErgebnis: 3-13
+ \nFahrzeit ab ING Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul
+ ?ll=50.335154\,6.045442&navigate=yes\nGoogle Maps: https://www.google.com/
+ maps/search/?api=1&query=50.335154\,6.045442
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-817327@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251108T140000
 DTEND;TZID=Europe/Brussels:20251108T190000
 SUMMARY:[5F] E vs Dolhain E (7-9)
@@ -543,7 +594,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH07/492@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251108T140000
 DTEND;TZID=Europe/Brussels:20251108T190000
 SUMMARY:[7E] F vs Francorchamps F (0-0 (fg))
@@ -558,7 +609,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-818521@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251108T190000
 DTEND;TZID=Europe/Brussels:20251109T000000
 SUMMARY:[2B] A vs Dolhain A (8-8)
@@ -573,7 +624,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-818185@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251108T190000
 DTEND;TZID=Europe/Brussels:20251109T000000
 SUMMARY:[4F] B vs R. Montegnee D (12-4)
@@ -588,7 +639,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-818087@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251108T190000
 DTEND;TZID=Europe/Brussels:20251109T000000
 SUMMARY:[4E] C vs Dolhain C (7-9)
@@ -603,7 +654,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-818509@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251108T190000
 DTEND;TZID=Europe/Brussels:20251109T000000
 SUMMARY:[5G] D vs Crisnee C (10-6)
@@ -618,7 +669,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-821003@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251115T140000
 DTEND;TZID=Europe/Brussels:20251115T190000
 SUMMARY:[5F] E vs Elsenborn E (10-6)
@@ -633,7 +684,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-821907@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251115T190000
 DTEND;TZID=Europe/Brussels:20251116T000000
 SUMMARY:[2B] A vs Pingouin A (9-7)
@@ -648,7 +699,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-821767@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251115T190000
 DTEND;TZID=Europe/Brussels:20251116T000000
 SUMMARY:[4F] B vs Pingouin C (14-2)
@@ -663,7 +714,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-821899@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251115T190000
 DTEND;TZID=Europe/Brussels:20251116T000000
 SUMMARY:[4E] C vs Marchin D (8-8)
@@ -678,7 +729,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-821703@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251115T190000
 DTEND;TZID=Europe/Brussels:20251116T000000
 SUMMARY:[5G] D vs Pingouin D (6-10)
@@ -693,7 +744,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-823711@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251121T200000
 DTEND;TZID=Europe/Brussels:20251122T010000
 SUMMARY:[5F] Robertville E vs E (10-6)
@@ -703,12 +754,14 @@ DESCRIPTION:[5F] Robertville E vs TTC Eupen E (Auswärtsspiel ✈️)\nSpie
  lklasse: Division 5F - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpie
  l-ID: LgH09/326\nSpiellokal: CTT SMASH ROBERTVILLE\, Chemin des Campanules
  \, 7\, 4950 ROBERTVILLE\nTelefon: 080/44.59.33\nHallen-Info: Douches\nErge
- bnis: 10-6
+ bnis: 10-6\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://w
+ aze.com/ul?ll=50.455542\,6.125020&navigate=yes\nGoogle Maps: https://www.g
+ oogle.com/maps/search/?api=1&query=50.455542\,6.125020
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-834091@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251122T140000
 DTEND;TZID=Europe/Brussels:20251122T190000
 SUMMARY:[7E] F vs Kttc Recht-St.vith G (0-0 fg)
@@ -723,7 +776,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-825933@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251122T190000
 DTEND;TZID=Europe/Brussels:20251123T000000
 SUMMARY:[2B] Gervina B vs A (2-14)
@@ -733,12 +786,14 @@ DESCRIPTION:[2B] Gervina B vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel-ID
  : LgH09/136\nSpiellokal: CENTRE DE FORMATION TENNIS DE TABLE\, RUE LAMBERT
   MARLET 13\, 4670 BLEGNY\nHallen-Info: Suivre CFTT.Local avec douches.\nEr
- gebnis: 2-14
+ gebnis: 2-14\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https:/
+ /waze.com/ul?ll=50.684091\,5.722310&navigate=yes\nGoogle Maps: https://www
+ .google.com/maps/search/?api=1&query=50.684091\,5.722310
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-826271@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251122T190000
 DTEND;TZID=Europe/Brussels:20251123T000000
 SUMMARY:[4F] Oupeye E vs B (0-16)
@@ -747,12 +802,15 @@ LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
 DESCRIPTION:[4F] Oupeye E vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklas
  se: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel-ID:
   LgH09/266\nSpiellokal: FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 468
- 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50\nErgebnis: 0-16
+ 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50\nErgebnis: 0-16\nFahrzeit
+  ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.714
+ 140\,5.680511&navigate=yes\nGoogle Maps: https://www.google.com/maps/searc
+ h/?api=1&query=50.714140\,5.680511
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-825287@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251122T190000
 DTEND;TZID=Europe/Brussels:20251123T000000
 SUMMARY:[4E] Waremme B vs C (15-1)
@@ -760,12 +818,15 @@ LOCATION:Hall Omnisports d'Oreye\, Rue de la Cité 18\, 4360 Oreye
 DESCRIPTION:[4E] Waremme B vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel-ID
  : LgH09/256\nSpiellokal: Hall Omnisports d'Oreye\, Rue de la Cité 18\, 43
- 60 Oreye\nTelefon: -\nHallen-Info: Douches et vestiaires\nErgebnis: 15-1
+ 60 Oreye\nTelefon: -\nHallen-Info: Douches et vestiaires\nErgebnis: 15-1\n
+ Fahrzeit ab ING Eupen: ca. 35 Min.\nWaze Navigation: https://waze.com/ul?l
+ l=50.728678\,5.353694&navigate=yes\nGoogle Maps: https://www.google.com/ma
+ ps/search/?api=1&query=50.728678\,5.353694
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-825323@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251122T190000
 DTEND;TZID=Europe/Brussels:20251123T000000
 SUMMARY:[5G] Tiege L vs D (5-11)
@@ -775,12 +836,14 @@ DESCRIPTION:[5G] Tiege L vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklass
  LgH09/336\nSpiellokal: CTT TIEGE\, RUE DE L'ECOLE\, 12\, 4845 SART-JALHAY\
  nTelefon: 32493151567\nHallen-Info: Local unique :ATTENTION pour GPS si ru
  e de l'école ne donne pas de résultats taper Arzelier\, 1D\nErgebnis: 5-
- 11
+ 11\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/
+ ul?ll=50.513490\,5.935620&navigate=yes\nGoogle Maps: https://www.google.co
+ m/maps/search/?api=1&query=50.513490\,5.935620
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-828239@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251129T140000
 DTEND;TZID=Europe/Brussels:20251129T190000
 SUMMARY:[5F] E vs Astrid L (5-11)
@@ -795,7 +858,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-829305@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251129T190000
 DTEND;TZID=Europe/Brussels:20251130T000000
 SUMMARY:[2B] A vs Tihange B (14-2)
@@ -810,7 +873,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-829277@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251129T190000
 DTEND;TZID=Europe/Brussels:20251130T000000
 SUMMARY:[4F] B vs D. Membach B (6-10)
@@ -825,7 +888,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-829847@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251129T190000
 DTEND;TZID=Europe/Brussels:20251130T000000
 SUMMARY:[4E] C vs Borlez A (0-16 ff)
@@ -840,7 +903,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-829421@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251129T190000
 DTEND;TZID=Europe/Brussels:20251130T000000
 SUMMARY:[5G] D vs Raeren C (10-6)
@@ -855,7 +918,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-831029@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251205T193000
 DTEND;TZID=Europe/Brussels:20251206T003000
 SUMMARY:[4E] Minerois G vs C (8-8)
@@ -863,12 +926,15 @@ LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
 DESCRIPTION:[4E] Minerois G vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-I
  D: LgH11/255\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 F
- ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 8-8
+ ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 8-8\nFahrz
+ eit ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50.
+ 678347\,5.859522&navigate=yes\nGoogle Maps: https://www.google.com/maps/se
+ arch/?api=1&query=50.678347\,5.859522
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-830967@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251205T200000
 DTEND;TZID=Europe/Brussels:20251206T010000
 SUMMARY:[5G] Montzen E vs D (2-14)
@@ -876,12 +942,15 @@ LOCATION:LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MONTZEN
 DESCRIPTION:[5G] Montzen E vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-ID
  : LgH11/335\nSpiellokal: LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MON
- TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 2-14
+ TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 2-14\nFahrze
+ it ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50.7
+ 07371\,5.955797&navigate=yes\nGoogle Maps: https://www.google.com/maps/sea
+ rch/?api=1&query=50.707371\,5.955797
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-832291@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251205T200000
 DTEND;TZID=Europe/Brussels:20251206T010000
 SUMMARY:[5F] Stavelot D vs E (16-0 ff)
@@ -890,12 +959,15 @@ LOCATION:HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Moulins\, 4970 STAVE
 DESCRIPTION:[5F] Stavelot D vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 5F - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-I
  D: LgH11/325\nSpiellokal: HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Mo
- ulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 16-0 ff
+ ulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 16-0 ff\nFahrzeit 
+ ab ING Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.3932
+ 49\,5.936134&navigate=yes\nGoogle Maps: https://www.google.com/maps/search
+ /?api=1&query=50.393249\,5.936134
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH11/492@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251206T140000
 DTEND;TZID=Europe/Brussels:20251206T190000
 SUMMARY:[7E] F vs Elsenborn H (0-0 (fg))
@@ -910,7 +982,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-832607@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251206T190000
 DTEND;TZID=Europe/Brussels:20251207T000000
 SUMMARY:[2B] Ninane C vs A (6-10)
@@ -918,12 +990,15 @@ LOCATION:HALL OMNISPORTS DE NINANE\, Rue de la Loignerie\, 19\, 4050 Ninane
 DESCRIPTION:[2B] Ninane C vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
  se: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-ID:
   LgH11/135\nSpiellokal: HALL OMNISPORTS DE NINANE\, Rue de la Loignerie\, 
- 19\, 4050 Ninane\nTelefon: 0497/324203\nErgebnis: 6-10
+ 19\, 4050 Ninane\nTelefon: 0497/324203\nErgebnis: 6-10\nFahrzeit ab ING Eu
+ pen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.579315\,5.637
+ 829&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&q
+ uery=50.579315\,5.637829
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-832687@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20251206T190000
 DTEND;TZID=Europe/Brussels:20251207T000000
 SUMMARY:[4F] Stavelot C vs B (6-10)
@@ -932,12 +1007,15 @@ LOCATION:HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Moulins\, 4970 STAVE
 DESCRIPTION:[4F] Stavelot C vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 11\nSpiel-I
  D: LgH11/265\nSpiellokal: HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Mo
- ulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 6-10
+ ulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 6-10\nFahrzeit ab 
+ ING Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.393249\
+ ,5.936134&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?a
+ pi=1&query=50.393249\,5.936134
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-838369@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260117T140000
 DTEND;TZID=Europe/Brussels:20260117T190000
 SUMMARY:[5F] E vs Francorchamps D (6-10)
@@ -952,7 +1030,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-838111@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260117T140000
 DTEND;TZID=Europe/Brussels:20260117T190000
 SUMMARY:[7G] F vs Francorchamps F (0-10)
@@ -967,7 +1045,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-839587@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260117T190000
 DTEND;TZID=Europe/Brussels:20260118T000000
 SUMMARY:[2B] A vs Herve A (8-8)
@@ -982,7 +1060,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-839539@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260117T190000
 DTEND;TZID=Europe/Brussels:20260118T000000
 SUMMARY:[4F] B vs Herve B (10-6)
@@ -997,7 +1075,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-839397@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260117T190000
 DTEND;TZID=Europe/Brussels:20260118T000000
 SUMMARY:[4E] C vs Patapongistes C (8-8)
@@ -1012,7 +1090,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-839393@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260117T190000
 DTEND;TZID=Europe/Brussels:20260118T000000
 SUMMARY:[5G] D vs Herve C (9-7)
@@ -1027,7 +1105,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-841193@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260123T193000
 DTEND;TZID=Europe/Brussels:20260124T003000
 SUMMARY:[5F] Theux C vs E (12-4)
@@ -1035,12 +1113,15 @@ LOCATION:CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910 THEUX
 DESCRIPTION:[5F] Theux C vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklass
  e: Division 5F - Prov. Liège - Hommes\nSpielwoche / Runde: 14\nSpiel-ID: 
  LgH14/321\nSpiellokal: CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910
-  THEUX\nHallen-Info: Salle au 1er étage\nErgebnis: 12-4
+  THEUX\nHallen-Info: Salle au 1er étage\nErgebnis: 12-4\nFahrzeit ab ING 
+ Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.539590\,5.8
+ 09562&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1
+ &query=50.539590\,5.809562
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-841595@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260124T100000
 DTEND;TZID=Europe/Brussels:20260124T150000
 SUMMARY:[7G] Tiege P vs F (10-0)
@@ -1050,12 +1131,14 @@ DESCRIPTION:[7G] Tiege P vs TTC Eupen F (Auswärtsspiel ✈️)\nSpielklass
  PLIE7H214/572\nSpiellokal: CTT TIEGE\, RUE DE L'ECOLE\, 12\, 4845 SART-JAL
  HAY\nTelefon: 32493151567\nHallen-Info: Local unique :ATTENTION pour GPS s
  i rue de l'école ne donne pas de résultats taper Arzelier\, 1D\nErgebnis
- : 10-0
+ : 10-0\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.
+ com/ul?ll=50.513490\,5.935620&navigate=yes\nGoogle Maps: https://www.googl
+ e.com/maps/search/?api=1&query=50.513490\,5.935620
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-845892@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260124T190000
 DTEND;TZID=Europe/Brussels:20260125T000000
 SUMMARY:[2B] Ans F vs A (0-16 ff)
@@ -1064,12 +1147,14 @@ DESCRIPTION:[2B] Ans F vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklasse:
   Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 14\nSpiel-ID: Lg
  H14/131\nSpiellokal: Complexe\, Route militaire\, 401\, 4432 ALLEUR\nHalle
  n-Info: semelles blanches ou non-marquantes obligatoires\nErgebnis: 0-16 f
- f
+ f\nFahrzeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/u
+ l?ll=50.682257\,5.513092&navigate=yes\nGoogle Maps: https://www.google.com
+ /maps/search/?api=1&query=50.682257\,5.513092
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-842817@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260124T190000
 DTEND;TZID=Europe/Brussels:20260125T000000
 SUMMARY:[4F] Theux B vs B (5-11)
@@ -1077,12 +1162,15 @@ LOCATION:CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910 THEUX
 DESCRIPTION:[4F] Theux B vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklass
  e: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 14\nSpiel-ID: 
  LgH14/261\nSpiellokal: CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910
-  THEUX\nHallen-Info: Salle au 1er étage\nErgebnis: 5-11
+  THEUX\nHallen-Info: Salle au 1er étage\nErgebnis: 5-11\nFahrzeit ab ING 
+ Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.539590\,5.8
+ 09562&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1
+ &query=50.539590\,5.809562
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-843037@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260124T190000
 DTEND;TZID=Europe/Brussels:20260125T000000
 SUMMARY:[4E] Tinlot A vs C (5-11)
@@ -1091,12 +1179,15 @@ DESCRIPTION:[4E] Tinlot A vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielklas
  se: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 14\nSpiel-ID:
   LgH14/251\nSpiellokal: Salle la Tinlotoise\, Rue de l'église 27\, 4557 T
  inlot\nTelefon: 0497517651\nHallen-Info: Douches Hommes/Dames. Nouveau rev
- êtement de salle : semelles noires interdites !\nErgebnis: 5-11
+ êtement de salle : semelles noires interdites !\nErgebnis: 5-11\nFahrzeit
+  ab ING Eupen: ca. 50 Min.\nWaze Navigation: https://waze.com/ul?ll=50.483
+ 340\,5.383960&navigate=yes\nGoogle Maps: https://www.google.com/maps/searc
+ h/?api=1&query=50.483340\,5.383960
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-843081@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260124T190000
 DTEND;TZID=Europe/Brussels:20260125T000000
 SUMMARY:[5G] Kttc Recht-St.vith B vs D (10-6)
@@ -1105,11 +1196,14 @@ DESCRIPTION:[5G] Kttc Recht-St.vith B vs TTC Eupen D (Auswärtsspiel ✈️
  )\nSpielklasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 1
  4\nSpiel-ID: LgH14/331\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 1
  7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nErgebnis: 10-6
+ \nFahrzeit ab ING Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul
+ ?ll=50.335154\,6.045442&navigate=yes\nGoogle Maps: https://www.google.com/
+ maps/search/?api=1&query=50.335154\,6.045442
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-844189@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260125T180000
 DTEND;TZID=Europe/Brussels:20260125T230000
 SUMMARY:[4E] Templiers B vs C (15-1)
@@ -1118,12 +1212,15 @@ LOCATION:ESPACE DES TEMPLIERS\, RUE J. PIERCO 4\, 4550 VILLERS-LE-TEMPLE (N
 DESCRIPTION:[4E] Templiers B vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielk
  lasse: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 12\nSpiel-
  ID: LgH12/253\nSpiellokal: ESPACE DES TEMPLIERS\, RUE J. PIERCO 4\, 4550 V
- ILLERS-LE-TEMPLE (NANDRIN)\nTelefon: 0479795457\nErgebnis: 15-1
+ ILLERS-LE-TEMPLE (NANDRIN)\nTelefon: 0479795457\nErgebnis: 15-1\nFahrzeit 
+ ab ING Eupen: ca. 50 Min.\nWaze Navigation: https://waze.com/ul?ll=50.5094
+ 21\,5.370851&navigate=yes\nGoogle Maps: https://www.google.com/maps/search
+ /?api=1&query=50.509421\,5.370851
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-844659@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260130T200000
 DTEND;TZID=Europe/Brussels:20260131T010000
 SUMMARY:[5F] Tiege K vs E (9-7)
@@ -1133,12 +1230,14 @@ DESCRIPTION:[5F] Tiege K vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklass
  LgH12/323\nSpiellokal: CTT TIEGE\, RUE DE L'ECOLE\, 12\, 4845 SART-JALHAY\
  nTelefon: 32493151567\nHallen-Info: Local unique :ATTENTION pour GPS si ru
  e de l'école ne donne pas de résultats taper Arzelier\, 1D\nErgebnis: 9-
- 7
+ 7\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/u
+ l?ll=50.513490\,5.935620&navigate=yes\nGoogle Maps: https://www.google.com
+ /maps/search/?api=1&query=50.513490\,5.935620
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-844953@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260131T140000
 DTEND;TZID=Europe/Brussels:20260131T190000
 SUMMARY:[7G] Aubel G vs F (8-2)
@@ -1148,12 +1247,15 @@ DESCRIPTION:[7G] Aubel G vs TTC Eupen F (Auswärtsspiel ✈️)\nSpielklass
  PLIE7H212/573\nSpiellokal: HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL
  \nTelefon: 087/68.79.00\nHallen-Info: Plus de paiement liquide au bar. Pr
  ésence d'une machine à jetons dans le hall d'entrée. Attention\, la mac
- hine ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 8-2
+ hine ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 8-2\
+ nFahrzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: https://waze.com/ul?
+ ll=50.704532\,5.860335&navigate=yes\nGoogle Maps: https://www.google.com/m
+ aps/search/?api=1&query=50.704532\,5.860335
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-836055@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260131T190000
 DTEND;TZID=Europe/Brussels:20260201T000000
 SUMMARY:[2B] Minerois D vs A (8-8)
@@ -1161,12 +1263,15 @@ LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
 DESCRIPTION:[2B] Minerois D vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 12\nSpiel-I
  D: LgH12/133\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 F
- ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 8-8
+ ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 8-8\nFahrz
+ eit ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50.
+ 678347\,5.859522&navigate=yes\nGoogle Maps: https://www.google.com/maps/se
+ arch/?api=1&query=50.678347\,5.859522
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-845691@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260131T190000
 DTEND;TZID=Europe/Brussels:20260201T000000
 SUMMARY:[4F] Dolembreux D vs B (5-11)
@@ -1174,12 +1279,14 @@ LOCATION:Salle DEVAHIVE\, Rue d'Esneux\, 26\, 4140 DOLEMBREUX
 DESCRIPTION:[4F] Dolembreux D vs TTC Eupen B (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 12\nSpiel
  -ID: LgH12/263\nSpiellokal: Salle DEVAHIVE\, Rue d'Esneux\, 26\, 4140 DOLE
- MBREUX\nErgebnis: 5-11
+ MBREUX\nErgebnis: 5-11\nFahrzeit ab ING Eupen: ca. 40 Min.\nWaze Navigatio
+ n: https://waze.com/ul?ll=50.535668\,5.628814&navigate=yes\nGoogle Maps: h
+ ttps://www.google.com/maps/search/?api=1&query=50.535668\,5.628814
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-845253@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260131T190000
 DTEND;TZID=Europe/Brussels:20260201T000000
 SUMMARY:[5G] Emael B vs D (6-10)
@@ -1188,12 +1295,14 @@ DESCRIPTION:[5G] Emael B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklass
  e: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 12\nSpiel-ID: 
  LgH12/333\nSpiellokal: TTC EMAEL\, RUE  HAUTE 65\, 4690 EBEN-EMAEL\nHallen
  -Info: Pas de douche. Accès aux moins valides pas partout.\nErgebnis: 6-1
- 0
+ 0\nFahrzeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/u
+ l?ll=50.789267\,5.664313&navigate=yes\nGoogle Maps: https://www.google.com
+ /maps/search/?api=1&query=50.789267\,5.664313
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-847315@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260207T140000
 DTEND;TZID=Europe/Brussels:20260207T190000
 SUMMARY:[5F] E vs Vervia E (6-10)
@@ -1208,7 +1317,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-847021@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260207T140000
 DTEND;TZID=Europe/Brussels:20260207T190000
 SUMMARY:[7G] F vs Kttc Recht-St.vith G (0-10)
@@ -1223,7 +1332,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-848087@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260207T190000
 DTEND;TZID=Europe/Brussels:20260208T000000
 SUMMARY:[2B] A vs Francorchamps B (13-3)
@@ -1238,7 +1347,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-848373@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260207T190000
 DTEND;TZID=Europe/Brussels:20260208T000000
 SUMMARY:[4F] B vs Vervia D (12-4)
@@ -1253,7 +1362,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-848079@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260207T190000
 DTEND;TZID=Europe/Brussels:20260208T000000
 SUMMARY:[4E] C vs Francorchamps C (13-3)
@@ -1268,7 +1377,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-848363@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260207T190000
 DTEND;TZID=Europe/Brussels:20260208T000000
 SUMMARY:[5G] D vs Raeren B (2-14)
@@ -1283,7 +1392,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-850099@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260213T193000
 DTEND;TZID=Europe/Brussels:20260214T003000
 SUMMARY:[5F] Aubel C vs E (15-1)
@@ -1293,12 +1402,15 @@ DESCRIPTION:[5F] Aubel C vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklass
  LgH16/324\nSpiellokal: HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL\nTe
  lefon: 087/68.79.00\nHallen-Info: Plus de paiement liquide au bar. Présen
  ce d'une machine à jetons dans le hall d'entrée. Attention\, la machine 
- ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 15-1
+ ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 15-1\nFah
+ rzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: https://waze.com/ul?ll=5
+ 0.704532\,5.860335&navigate=yes\nGoogle Maps: https://www.google.com/maps/
+ search/?api=1&query=50.704532\,5.860335
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-849628@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260214T140000
 DTEND;TZID=Europe/Brussels:20260214T190000
 SUMMARY:[7G] F vs Stavelot I (0-10 ff)
@@ -1313,7 +1425,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-852781@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260214T190000
 DTEND;TZID=Europe/Brussels:20260215T000000
 SUMMARY:[2B] Astrid E vs A (8-8)
@@ -1323,12 +1435,14 @@ DESCRIPTION:[2B] Astrid E vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
  se: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 16\nSpiel-ID:
   LgH16/134\nSpiellokal: RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\
  , 114\, 4040 HERSTAL\nTelefon: 04/240.17.32\nHallen-Info: Douches\nErgebni
- s: 8-8
+ s: 8-8\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.
+ com/ul?ll=50.681601\,5.631028&navigate=yes\nGoogle Maps: https://www.googl
+ e.com/maps/search/?api=1&query=50.681601\,5.631028
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-852259@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260214T190000
 DTEND;TZID=Europe/Brussels:20260215T000000
 SUMMARY:[4F] Chenee D vs B (7-9)
@@ -1337,12 +1451,15 @@ LOCATION:Salle Communale Sport et Culture\, Rue du Vieux Thier 12\, 4610 BE
 DESCRIPTION:[4F] Chenee D vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklas
  se: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 16\nSpiel-ID:
   LgH16/264\nSpiellokal: Salle Communale Sport et Culture\, Rue du Vieux Th
- ier 12\, 4610 BELLAIRE\nHallen-Info: semelles claires\nErgebnis: 7-9
+ ier 12\, 4610 BELLAIRE\nHallen-Info: semelles claires\nErgebnis: 7-9\nFahr
+ zeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50
+ .644709\,5.665469&navigate=yes\nGoogle Maps: https://www.google.com/maps/s
+ earch/?api=1&query=50.644709\,5.665469
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-851953@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260214T190000
 DTEND;TZID=Europe/Brussels:20260215T000000
 SUMMARY:[4E] Chiroux D vs C (13-3)
@@ -1350,12 +1467,15 @@ LOCATION:SALLE DE GYM ECOLE COMMUNALE\, Rue du Chiroux\, 18\, 4280 THISNES
 DESCRIPTION:[4E] Chiroux D vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 16\nSpiel-ID
  : LgH16/254\nSpiellokal: SALLE DE GYM ECOLE COMMUNALE\, Rue du Chiroux\, 1
- 8\, 4280 THISNES\nErgebnis: 13-3
+ 8\, 4280 THISNES\nErgebnis: 13-3\nFahrzeit ab ING Eupen: ca. 50 Min.\nWaze
+  Navigation: https://waze.com/ul?ll=50.668900\,5.046055&navigate=yes\nGoog
+ le Maps: https://www.google.com/maps/search/?api=1&query=50.668900\,5.0460
+ 55
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-852335@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260214T190000
 DTEND;TZID=Europe/Brussels:20260215T000000
 SUMMARY:[5G] Ts Retinne D vs D (8-8)
@@ -1365,12 +1485,14 @@ DESCRIPTION:[5G] Ts Retinne D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 16\nSpiel
  -ID: LgH16/334\nSpiellokal: Salle les amis du Vieux Retinne\, Place du Mar
  ché 9\, 4621 RETINNE\nTelefon: 0495.15.18.38\nHallen-Info: . Douches\nErg
- ebnis: 8-8
+ ebnis: 8-8\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://w
+ aze.com/ul?ll=50.634462\,5.701599&navigate=yes\nGoogle Maps: https://www.g
+ oogle.com/maps/search/?api=1&query=50.634462\,5.701599
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-855685@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260307T140000
 DTEND;TZID=Europe/Brussels:20260307T190000
 SUMMARY:[5F] E vs Minerois J (9-7)
@@ -1385,7 +1507,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-855435@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260307T140000
 DTEND;TZID=Europe/Brussels:20260307T190000
 SUMMARY:[7G] F vs Aubel G (2-8)
@@ -1400,7 +1522,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-856843@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260307T190000
 DTEND;TZID=Europe/Brussels:20260308T000000
 SUMMARY:[2B] A vs Chiroux A (5-11)
@@ -1415,7 +1537,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-856803@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260307T190000
 DTEND;TZID=Europe/Brussels:20260308T000000
 SUMMARY:[4F] B vs Welkenraedt D (11-5)
@@ -1430,7 +1552,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-856399@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260307T190000
 DTEND;TZID=Europe/Brussels:20260308T000000
 SUMMARY:[4E] C vs Montzen C (3-13)
@@ -1445,7 +1567,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-856409@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260307T190000
 DTEND;TZID=Europe/Brussels:20260308T000000
 SUMMARY:[5G] D vs Kttc Recht-St.vith C (16-0)
@@ -1460,7 +1582,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-858571@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260313T200000
 DTEND;TZID=Europe/Brussels:20260314T010000
 SUMMARY:[2B] Dolhain A vs A (9-7)
@@ -1468,12 +1590,15 @@ LOCATION:Hall sportif de Dolhain\, Rue Wilson 54\, 4830 DOLHAIN-LIMBOURG
 DESCRIPTION:[2B] Dolhain A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSpiel-ID
  : LgH18/136\nSpiellokal: Hall sportif de Dolhain\, Rue Wilson 54\, 4830 DO
- LHAIN-LIMBOURG\nTelefon: 0497/488019\nHallen-Info: Douche\nErgebnis: 9-7
+ LHAIN-LIMBOURG\nTelefon: 0497/488019\nHallen-Info: Douche\nErgebnis: 9-7\n
+ Fahrzeit ab ING Eupen: ca. 10 Min.\nWaze Navigation: https://waze.com/ul?l
+ l=50.620782\,5.938880&navigate=yes\nGoogle Maps: https://www.google.com/ma
+ ps/search/?api=1&query=50.620782\,5.938880
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-858575@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260313T200000
 DTEND;TZID=Europe/Brussels:20260314T010000
 SUMMARY:[4E] Dolhain C vs C (14-2)
@@ -1481,12 +1606,15 @@ LOCATION:Hall sportif de Dolhain\, Rue Wilson 54\, 4830 DOLHAIN-LIMBOURG
 DESCRIPTION:[4E] Dolhain C vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSpiel-ID
  : LgH18/256\nSpiellokal: Hall sportif de Dolhain\, Rue Wilson 54\, 4830 DO
- LHAIN-LIMBOURG\nTelefon: 0497/488019\nHallen-Info: Douche\nErgebnis: 14-2
+ LHAIN-LIMBOURG\nTelefon: 0497/488019\nHallen-Info: Douche\nErgebnis: 14-2\
+ nFahrzeit ab ING Eupen: ca. 10 Min.\nWaze Navigation: https://waze.com/ul?
+ ll=50.620782\,5.938880&navigate=yes\nGoogle Maps: https://www.google.com/m
+ aps/search/?api=1&query=50.620782\,5.938880
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-858503@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260313T200000
 DTEND;TZID=Europe/Brussels:20260314T010000
 SUMMARY:[5F] Dolhain E vs E (12-4)
@@ -1494,12 +1622,15 @@ LOCATION:Hall sportif de Dolhain\, Rue Wilson 54\, 4830 DOLHAIN-LIMBOURG
 DESCRIPTION:[5F] Dolhain E vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 5F - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSpiel-ID
  : LgH18/326\nSpiellokal: Hall sportif de Dolhain\, Rue Wilson 54\, 4830 DO
- LHAIN-LIMBOURG\nTelefon: 0497/488019\nHallen-Info: Douche\nErgebnis: 12-4
+ LHAIN-LIMBOURG\nTelefon: 0497/488019\nHallen-Info: Douche\nErgebnis: 12-4\
+ nFahrzeit ab ING Eupen: ca. 10 Min.\nWaze Navigation: https://waze.com/ul?
+ ll=50.620782\,5.938880&navigate=yes\nGoogle Maps: https://www.google.com/m
+ aps/search/?api=1&query=50.620782\,5.938880
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-859229@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260314T140000
 DTEND;TZID=Europe/Brussels:20260314T190000
 SUMMARY:[7G] Francorchamps F vs F (7-3)
@@ -1508,12 +1639,15 @@ LOCATION:Ecole Communale de Francorchamps (salle:derrière)\, Rue Emile Goe
 DESCRIPTION:[7G] Francorchamps F vs TTC Eupen F (Auswärtsspiel ✈️)\nSp
  ielklasse: Division 7G - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSp
  iel-ID: PLIE7H218/572\nSpiellokal: Ecole Communale de Francorchamps (salle
- :derrière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 7-3
+ :derrière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nErgebnis: 7-3\nF
+ ahrzeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll
+ =50.454326\,5.951878&navigate=yes\nGoogle Maps: https://www.google.com/map
+ s/search/?api=1&query=50.454326\,5.951878
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-860855@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260314T190000
 DTEND;TZID=Europe/Brussels:20260315T000000
 SUMMARY:[4F] R. Montegnee D vs B (3-13)
@@ -1522,12 +1656,15 @@ LOCATION:GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botresses 2\, 4420 MONTEGNE
 DESCRIPTION:[4F] R. Montegnee D vs TTC Eupen B (Auswärtsspiel ✈️)\nSpi
  elklasse: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 18\nSpi
  el-ID: LgH18/266\nSpiellokal: GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botre
- sses 2\, 4420 MONTEGNEE\nHallen-Info: Douches\nErgebnis: 3-13
+ sses 2\, 4420 MONTEGNEE\nHallen-Info: Douches\nErgebnis: 3-13\nFahrzeit ab
+  ING Eupen: ca. 35 Min.\nWaze Navigation: https://waze.com/ul?ll=50.641358
+ \,5.519892&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?
+ api=1&query=50.641358\,5.519892
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-860733@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260314T190000
 DTEND;TZID=Europe/Brussels:20260315T000000
 SUMMARY:[5G] Crisnee C vs D (8-8)
@@ -1538,12 +1675,14 @@ DESCRIPTION:[5G] Crisnee C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  : LgH18/336\nSpiellokal: Hall omnisport de Hesbaye\, Rue Jean Stassart\, 2
  1 (en face du 14 pour le GPS)\, 4367 Crisnée\nTelefon: 0478/47.38.67\nHal
  len-Info: Hall accessible à pieds derrière le parking de la piscine - Do
- uches\nErgebnis: 8-8
+ uches\nErgebnis: 8-8\nFahrzeit ab ING Eupen: ca. 35 Min.\nWaze Navigation:
+  https://waze.com/ul?ll=50.708158\,5.390145&navigate=yes\nGoogle Maps: htt
+ ps://www.google.com/maps/search/?api=1&query=50.708158\,5.390145
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-865675@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260327T193000
 DTEND;TZID=Europe/Brussels:20260328T003000
 SUMMARY:[4E] Marchin D vs C (9-7)
@@ -1551,12 +1690,15 @@ LOCATION:SALLE FERNAND BORGHOMS\, Rue Grand Marchin\, 18\, 4570 MARCHIN
 DESCRIPTION:[4E] Marchin D vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-ID
  : LgH19/256\nSpiellokal: SALLE FERNAND BORGHOMS\, Rue Grand Marchin\, 18\,
-  4570 MARCHIN\nHallen-Info: Douches\nErgebnis: 9-7
+  4570 MARCHIN\nHallen-Info: Douches\nErgebnis: 9-7\nFahrzeit ab ING Eupen:
+  ca. 60 Min.\nWaze Navigation: https://waze.com/ul?ll=50.464161\,5.238592&
+ navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query
+ =50.464161\,5.238592
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-862783@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260327T200000
 DTEND;TZID=Europe/Brussels:20260328T010000
 SUMMARY:[5F] Elsenborn E vs E (3-13)
@@ -1564,12 +1706,15 @@ LOCATION:HEZERBÖSCH\, Lagerstrasse\, 36\, 4750 ELSENBORN
 DESCRIPTION:[5F] Elsenborn E vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielk
  lasse: Division 5F - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-
  ID: LgH19/326\nSpiellokal: HEZERBÖSCH\, Lagerstrasse\, 36\, 4750 ELSENBOR
- N\nTelefon: 0495917327\nHallen-Info: Douches\nErgebnis: 3-13
+ N\nTelefon: 0495917327\nHallen-Info: Douches\nErgebnis: 3-13\nFahrzeit ab 
+ ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50.460222\
+ ,6.214027&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?a
+ pi=1&query=50.460222\,6.214027
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-865109@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260328T140000
 DTEND;TZID=Europe/Brussels:20260328T190000
 SUMMARY:[7G] F vs Tiege P (0-10)
@@ -1583,7 +1728,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-864715@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260328T190000
 DTEND;TZID=Europe/Brussels:20260329T000000
 SUMMARY:[2B] Pingouin A vs A (7-9)
@@ -1591,12 +1736,15 @@ LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
 DESCRIPTION:[2B] Pingouin A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-I
  D: LgH19/136\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 D
- ISON\nHallen-Info: Douches\nErgebnis: 7-9
+ ISON\nHallen-Info: Douches\nErgebnis: 7-9\nFahrzeit ab ING Eupen: ca. 20 M
+ in.\nWaze Navigation: https://waze.com/ul?ll=50.605525\,5.850452&navigate=
+ yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.60552
+ 5\,5.850452
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-864815@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260328T190000
 DTEND;TZID=Europe/Brussels:20260329T000000
 SUMMARY:[4F] Pingouin C vs B (4-12)
@@ -1604,12 +1752,15 @@ LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
 DESCRIPTION:[4F] Pingouin C vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-I
  D: LgH19/266\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 D
- ISON\nHallen-Info: Douches\nErgebnis: 4-12
+ ISON\nHallen-Info: Douches\nErgebnis: 4-12\nFahrzeit ab ING Eupen: ca. 20 
+ Min.\nWaze Navigation: https://waze.com/ul?ll=50.605525\,5.850452&navigate
+ =yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.6055
+ 25\,5.850452
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-864803@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260328T190000
 DTEND;TZID=Europe/Brussels:20260329T000000
 SUMMARY:[5G] Pingouin D vs D (11-5)
@@ -1617,12 +1768,15 @@ LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
 DESCRIPTION:[5G] Pingouin D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-I
  D: LgH19/336\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 D
- ISON\nHallen-Info: Douches\nErgebnis: 11-5
+ ISON\nHallen-Info: Douches\nErgebnis: 11-5\nFahrzeit ab ING Eupen: ca. 20 
+ Min.\nWaze Navigation: https://waze.com/ul?ll=50.605525\,5.850452&navigate
+ =yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.6055
+ 25\,5.850452
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-866759@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260404T100000
 DTEND;TZID=Europe/Brussels:20260404T150000
 SUMMARY:[7G] Kttc Recht-St.vith G vs F (10-0)
@@ -1631,12 +1785,14 @@ DESCRIPTION:[7G] Kttc Recht-St.vith G vs TTC Eupen F (Auswärtsspiel ✈️
  )\nSpielklasse: Division 7G - Prov. Liège - Hommes\nSpielwoche / Runde: 2
  0\nSpiel-ID: PLIE7H220/571\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunn
  en 17\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nErgebnis: 
- 10-0
+ 10-0\nFahrzeit ab ING Eupen: ca. 40 Min.\nWaze Navigation: https://waze.co
+ m/ul?ll=50.335154\,6.045442&navigate=yes\nGoogle Maps: https://www.google.
+ com/maps/search/?api=1&query=50.335154\,6.045442
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-867603@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260404T140000
 DTEND;TZID=Europe/Brussels:20260404T190000
 SUMMARY:[5F] E vs Robertville E (7-9)
@@ -1651,7 +1807,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-868491@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260404T190000
 DTEND;TZID=Europe/Brussels:20260405T000000
 SUMMARY:[2B] A vs Gervina B (13-3)
@@ -1666,7 +1822,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-868377@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260404T190000
 DTEND;TZID=Europe/Brussels:20260405T000000
 SUMMARY:[4F] B vs Oupeye E (12-4)
@@ -1681,7 +1837,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-868479@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260404T190000
 DTEND;TZID=Europe/Brussels:20260405T000000
 SUMMARY:[4E] C vs Waremme B (4-12)
@@ -1696,7 +1852,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-868477@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260404T190000
 DTEND;TZID=Europe/Brussels:20260405T000000
 SUMMARY:[5G] D vs Tiege L (9-7)
@@ -1711,7 +1867,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-870137@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260417T200000
 DTEND;TZID=Europe/Brussels:20260418T010000
 SUMMARY:[4E] Borlez A vs C (16-0)
@@ -1719,12 +1875,15 @@ LOCATION:ECOLE COMMUNALE\, RUE A. BRAAS 11\, 4317 FAIMES
 DESCRIPTION:[4E] Borlez A vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielklas
  se: Division 4E - Prov. Liège - Hommes\nSpielwoche / Runde: 21\nSpiel-ID:
   LgH21/254\nSpiellokal: ECOLE COMMUNALE\, RUE A. BRAAS 11\, 4317 FAIMES\nT
- elefon: 0496520498\nHallen-Info: Douches\nErgebnis: 16-0
+ elefon: 0496520498\nHallen-Info: Douches\nErgebnis: 16-0\nFahrzeit ab ING 
+ Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.657295\,5.2
+ 51721&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1
+ &query=50.657295\,5.251721
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-870361@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260417T200000
 DTEND;TZID=Europe/Brussels:20260418T010000
 SUMMARY:[5F] Astrid L vs E (4-12)
@@ -1734,12 +1893,14 @@ DESCRIPTION:[5F] Astrid L vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5F - Prov. Liège - Hommes\nSpielwoche / Runde: 21\nSpiel-ID:
   LgH21/324\nSpiellokal: RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\
  , 114\, 4040 HERSTAL\nTelefon: 04/240.17.32\nHallen-Info: Douches\nErgebni
- s: 4-12
+ s: 4-12\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze
+ .com/ul?ll=50.681601\,5.631028&navigate=yes\nGoogle Maps: https://www.goog
+ le.com/maps/search/?api=1&query=50.681601\,5.631028
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-872669@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260418T190000
 DTEND;TZID=Europe/Brussels:20260419T000000
 SUMMARY:[2B] Tihange B vs A (9-7)
@@ -1747,12 +1908,15 @@ LOCATION:GYMNASE COMMUNAL\, Rue du Centre\, 21\, 4500 HUY
 DESCRIPTION:[2B] Tihange B vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 2B - Prov. Liège - Hommes\nSpielwoche / Runde: 21\nSpiel-ID
  : LgH21/134\nSpiellokal: GYMNASE COMMUNAL\, Rue du Centre\, 21\, 4500 HUY\
- nHallen-Info: Douches\nErgebnis: 9-7
+ nHallen-Info: Douches\nErgebnis: 9-7\nFahrzeit ab ING Eupen: ca. 45 Min.\n
+ Waze Navigation: https://waze.com/ul?ll=50.526640\,5.257961&navigate=yes\n
+ Google Maps: https://www.google.com/maps/search/?api=1&query=50.526640\,5.
+ 257961
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-871785@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260418T190000
 DTEND;TZID=Europe/Brussels:20260419T000000
 SUMMARY:[4F] D. Membach B vs B (7-9)
@@ -1760,12 +1924,15 @@ LOCATION:SALLE SAINT-JEAN\, Rue Léonard Moray\, 15\, 4837 MEMBACH
 DESCRIPTION:[4F] D. Membach B vs TTC Eupen B (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 4F - Prov. Liège - Hommes\nSpielwoche / Runde: 21\nSpiel
  -ID: LgH21/264\nSpiellokal: SALLE SAINT-JEAN\, Rue Léonard Moray\, 15\, 4
- 837 MEMBACH\nTelefon: 087/74.20.02\nErgebnis: 7-9
+ 837 MEMBACH\nTelefon: 087/74.20.02\nErgebnis: 7-9\nFahrzeit ab ING Eupen: 
+ ca. 5 Min.\nWaze Navigation: https://waze.com/ul?ll=50.619934\,5.995305&na
+ vigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=5
+ 0.619934\,5.995305
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-872425@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260418T190000
 DTEND;TZID=Europe/Brussels:20260419T000000
 SUMMARY:[5G] Raeren C vs D (1-15)
@@ -1773,12 +1940,15 @@ LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
 DESCRIPTION:[5G] Raeren C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 21\nSpiel-ID:
   LgH21/334\nSpiellokal: HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Rae
- ren\nHallen-Info: Douches\nErgebnis: 1-15
+ ren\nHallen-Info: Douches\nErgebnis: 1-15\nFahrzeit ab ING Eupen: ca. 15 M
+ in.\nWaze Navigation: https://waze.com/ul?ll=50.673418\,6.115682&navigate=
+ yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.67341
+ 8\,6.115682
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-875962@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260425T100000
 DTEND;TZID=Europe/Brussels:20260425T150000
 SUMMARY:[7G] Stavelot I vs F (9-1)
@@ -1787,12 +1957,15 @@ LOCATION:HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Moulins\, 4970 STAVE
 DESCRIPTION:[7G] Stavelot I vs TTC Eupen F (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 7G - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-I
  D: PLIE7H222/572\nSpiellokal: HALL DES SPORTS DES BRESSAIX\, Quai des Vieu
- x Moulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 9-1
+ x Moulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 9-1\nFahrzeit 
+ ab ING Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.3932
+ 49\,5.936134&navigate=yes\nGoogle Maps: https://www.google.com/maps/search
+ /?api=1&query=50.393249\,5.936134
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-874299@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260425T140000
 DTEND;TZID=Europe/Brussels:20260425T190000
 SUMMARY:[5F] E vs Stavelot D (2-14)
@@ -1807,7 +1980,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-874117@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260425T190000
 DTEND;TZID=Europe/Brussels:20260426T000000
 SUMMARY:[2B] A vs Ninane C (16-0 ff)
@@ -1822,7 +1995,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-875133@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260425T190000
 DTEND;TZID=Europe/Brussels:20260426T000000
 SUMMARY:[4F] B vs Stavelot C (16-0)
@@ -1837,7 +2010,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-875365@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260425T190000
 DTEND;TZID=Europe/Brussels:20260426T000000
 SUMMARY:[4E] C vs Minerois G (10-6)
@@ -1852,7 +2025,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-875375@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260425T190000
 DTEND;TZID=Europe/Brussels:20260426T000000
 SUMMARY:[5G] D vs Montzen E (9-7)
@@ -1867,7 +2040,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-877890@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260918T200000
 DTEND;TZID=Europe/Brussels:20260919T010000
 SUMMARY:[5E] Montzen E vs D (2-14)
@@ -1875,12 +2048,15 @@ LOCATION:LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MONTZEN
 DESCRIPTION:[5E] Montzen E vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-ID
  : LgH01/311\nSpiellokal: LA MONTZENOISE\, Rue Hubert Denis\, 24\, 4850 MON
- TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 2-14
+ TZEN\nTelefon: 0485/51.55.75\nHallen-Info: Douches\nErgebnis: 2-14\nFahrze
+ it ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50.7
+ 07371\,5.955797&navigate=yes\nGoogle Maps: https://www.google.com/maps/sea
+ rch/?api=1&query=50.707371\,5.955797
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-878136@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260919T100000
 DTEND;TZID=Europe/Brussels:20260919T150000
 SUMMARY:[7B] Stavelot I vs E (7-3)
@@ -1889,12 +2065,15 @@ LOCATION:HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Moulins\, 4970 STAVE
 DESCRIPTION:[7B] Stavelot I vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 7B - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-I
  D: LgH01/461\nSpiellokal: HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Mo
- ulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 7-3
+ ulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 7-3\nFahrzeit ab I
+ NG Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.393249\,
+ 5.936134&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?ap
+ i=1&query=50.393249\,5.936134
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-879480@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260919T190000
 DTEND;TZID=Europe/Brussels:20260920T000000
 SUMMARY:[2C] Pingouin A vs A (4-12)
@@ -1902,12 +2081,15 @@ LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
 DESCRIPTION:[2C] Pingouin A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-I
  D: LgH01/141\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 D
- ISON\nHallen-Info: Douches\nErgebnis: 4-12
+ ISON\nHallen-Info: Douches\nErgebnis: 4-12\nFahrzeit ab ING Eupen: ca. 20 
+ Min.\nWaze Navigation: https://waze.com/ul?ll=50.605525\,5.850452&navigate
+ =yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.6055
+ 25\,5.850452
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-879448@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260919T190000
 DTEND;TZID=Europe/Brussels:20260920T000000
 SUMMARY:[3E] Pingouin B vs B (10-6)
@@ -1915,12 +2097,15 @@ LOCATION:Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 DISON
 DESCRIPTION:[3E] Pingouin B vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 3E - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-I
  D: LgH01/201\nSpiellokal: Bulle de Dison\, Avenue Jardin Ecole 82\, 4820 D
- ISON\nHallen-Info: Douches\nErgebnis: 10-6
+ ISON\nHallen-Info: Douches\nErgebnis: 10-6\nFahrzeit ab ING Eupen: ca. 20 
+ Min.\nWaze Navigation: https://waze.com/ul?ll=50.605525\,5.850452&navigate
+ =yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.6055
+ 25\,5.850452
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-879614@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260919T190000
 DTEND;TZID=Europe/Brussels:20260920T000000
 SUMMARY:[5G] Stavelot D vs C (7-9)
@@ -1929,12 +2114,15 @@ LOCATION:HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Moulins\, 4970 STAVE
 DESCRIPTION:[5G] Stavelot D vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 01\nSpiel-I
  D: LgH01/331\nSpiellokal: HALL DES SPORTS DES BRESSAIX\, Quai des Vieux Mo
- ulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 7-9
+ ulins\, 4970 STAVELOT\nTelefon: 080/39.91.79\nErgebnis: 7-9\nFahrzeit ab I
+ NG Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.393249\,
+ 5.936134&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?ap
+ i=1&query=50.393249\,5.936134
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-881794@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260926T140000
 DTEND;TZID=Europe/Brussels:20260926T190000
 SUMMARY:[7B] E vs Ozanam E (5-5)
@@ -1949,7 +2137,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-883068@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260926T190000
 DTEND;TZID=Europe/Brussels:20260927T000000
 SUMMARY:[2C] A vs Oupeye A (10-6)
@@ -1964,7 +2152,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-883026@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260926T190000
 DTEND;TZID=Europe/Brussels:20260927T000000
 SUMMARY:[3E] B vs Oupeye D (10-6)
@@ -1979,7 +2167,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-882794@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260926T190000
 DTEND;TZID=Europe/Brussels:20260927T000000
 SUMMARY:[5G] C vs Oupeye E (13-3)
@@ -1994,7 +2182,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-882664@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20260926T190000
 DTEND;TZID=Europe/Brussels:20260927T000000
 SUMMARY:[5E] D vs Angleur C (5-11)
@@ -2009,7 +2197,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-884592@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261002T193000
 DTEND;TZID=Europe/Brussels:20261003T003000
 SUMMARY:[5E] St Hubert D vs D (8-8)
@@ -2017,12 +2205,15 @@ LOCATION:Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4\, 4020 LIEGE
 DESCRIPTION:[5E] St Hubert D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielk
  lasse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 03\nSpiel-
  ID: LgH03/311\nSpiellokal: Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4
- \, 4020 LIEGE\nTelefon: 32476538045\nErgebnis: 8-8
+ \, 4020 LIEGE\nTelefon: 32476538045\nErgebnis: 8-8\nFahrzeit ab ING Eupen:
+  ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50.626957\,5.583257&
+ navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query
+ =50.626957\,5.583257
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-884780@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261003T100000
 DTEND;TZID=Europe/Brussels:20261003T150000
 SUMMARY:[7B] Vise F vs E (10-0)
@@ -2030,12 +2221,15 @@ LOCATION:HALL OMNISPORTS\, Route de Berneau\, 4600 VISE
 DESCRIPTION:[7B] Vise F vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklasse
  : Division 7B - Prov. Liège - Hommes\nSpielwoche / Runde: 03\nSpiel-ID: L
  gH03/461\nSpiellokal: HALL OMNISPORTS\, Route de Berneau\, 4600 VISE\nTele
- fon: 04/379.44.26\nHallen-Info: Douches\nErgebnis: 10-0
+ fon: 04/379.44.26\nHallen-Info: Douches\nErgebnis: 10-0\nFahrzeit ab ING E
+ upen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50.772673\,5.66
+ 0757&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&
+ query=50.772673\,5.660757
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-886214@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261003T190000
 DTEND;TZID=Europe/Brussels:20261004T000000
 SUMMARY:[2C] Aubel A vs A (8-8)
@@ -2045,12 +2239,15 @@ DESCRIPTION:[2C] Aubel A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklass
  LgH03/141\nSpiellokal: HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL\nTe
  lefon: 087/68.79.00\nHallen-Info: Plus de paiement liquide au bar. Présen
  ce d'une machine à jetons dans le hall d'entrée. Attention\, la machine 
- ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 8-8
+ ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 8-8\nFahr
+ zeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: https://waze.com/ul?ll=50
+ .704532\,5.860335&navigate=yes\nGoogle Maps: https://www.google.com/maps/s
+ earch/?api=1&query=50.704532\,5.860335
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-886322@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261003T190000
 DTEND;TZID=Europe/Brussels:20261004T000000
 SUMMARY:[3E] Aubel B vs B (10-6)
@@ -2060,12 +2257,15 @@ DESCRIPTION:[3E] Aubel B vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklass
  LgH03/201\nSpiellokal: HALL OMNISPORTS\, Ruelle de la Kan\, 4880 AUBEL\nTe
  lefon: 087/68.79.00\nHallen-Info: Plus de paiement liquide au bar. Présen
  ce d'une machine à jetons dans le hall d'entrée. Attention\, la machine 
- ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 10-6
+ ne rend pas la monnaie\, paiement par carte possible.\nErgebnis: 10-6\nFah
+ rzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: https://waze.com/ul?ll=5
+ 0.704532\,5.860335&navigate=yes\nGoogle Maps: https://www.google.com/maps/
+ search/?api=1&query=50.704532\,5.860335
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-885892@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261003T190000
 DTEND;TZID=Europe/Brussels:20261004T000000
 SUMMARY:[5G] Wolves Xhendelesse B vs C (11-5)
@@ -2076,12 +2276,15 @@ DESCRIPTION:[5G] Wolves Xhendelesse B vs TTC Eupen C (Auswärtsspiel ✈️
  3\nSpiel-ID: LgH03/331\nSpiellokal: ECOLE COMMUNALE DE XHENDELESSE\, RUE A
  LBERT LECLERCQS 35\, 4652 HERVE\nTelefon: 0491762167\nHallen-Info: Entrée
   de la salle par la route perpendiculaire \, du coté parking (arrière de
-  l'école à droite)\nErgebnis: 11-5
+  l'école à droite)\nErgebnis: 11-5\nFahrzeit ab ING Eupen: ca. 20 Min.\n
+ Waze Navigation: https://waze.com/ul?ll=50.604063\,5.771892&navigate=yes\n
+ Google Maps: https://www.google.com/maps/search/?api=1&query=50.604063\,5.
+ 771892
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-888482@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261010T140000
 DTEND;TZID=Europe/Brussels:20261010T190000
 SUMMARY:[7B] E vs Oupeye I (1-9)
@@ -2096,7 +2299,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-889718@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261010T190000
 DTEND;TZID=Europe/Brussels:20261011T000000
 SUMMARY:[2C] A vs St Hubert A (13-3)
@@ -2111,7 +2314,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-889310@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261010T190000
 DTEND;TZID=Europe/Brussels:20261011T000000
 SUMMARY:[3E] B vs Herve A (1-15)
@@ -2126,7 +2329,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-889488@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261010T190000
 DTEND;TZID=Europe/Brussels:20261011T000000
 SUMMARY:[5G] C vs Francorchamps D (11-5)
@@ -2141,7 +2344,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-889246@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261010T190000
 DTEND;TZID=Europe/Brussels:20261011T000000
 SUMMARY:[5E] D vs Kttc Recht-St.vith B (4-12)
@@ -2156,7 +2359,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-891518@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261016T193000
 DTEND;TZID=Europe/Brussels:20261017T003000
 SUMMARY:[5E] Renaissance C vs D (6-10)
@@ -2164,12 +2367,15 @@ LOCATION:SALLE PAROISSIALE\, Rue de Huy\, 192\, 4317 FAIMES (VIEMME)
 DESCRIPTION:[5E] Renaissance C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpie
  lklasse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpie
  l-ID: LgH05/311\nSpiellokal: SALLE PAROISSIALE\, Rue de Huy\, 192\, 4317 F
- AIMES (VIEMME)\nHallen-Info: 2 douches\nErgebnis: 6-10
+ AIMES (VIEMME)\nHallen-Info: 2 douches\nErgebnis: 6-10\nFahrzeit ab ING Eu
+ pen: ca. 45 Min.\nWaze Navigation: https://waze.com/ul?ll=50.649524\,5.267
+ 453&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&q
+ uery=50.649524\,5.267453
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-891356@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261016T200000
 DTEND;TZID=Europe/Brussels:20261017T010000
 SUMMARY:[3E] Ans G vs B (11-5)
@@ -2177,12 +2383,15 @@ LOCATION:Complexe\, Route militaire\, 401\, 4432 ALLEUR
 DESCRIPTION:[3E] Ans G vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklasse:
   Division 3E - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel-ID: Lg
  H05/201\nSpiellokal: Complexe\, Route militaire\, 401\, 4432 ALLEUR\nHalle
- n-Info: semelles blanches ou non-marquantes obligatoires\nErgebnis: 11-5
+ n-Info: semelles blanches ou non-marquantes obligatoires\nErgebnis: 11-5\n
+ Fahrzeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?l
+ l=50.682257\,5.513092&navigate=yes\nGoogle Maps: https://www.google.com/ma
+ ps/search/?api=1&query=50.682257\,5.513092
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-891318@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261016T200000
 DTEND;TZID=Europe/Brussels:20261017T010000
 SUMMARY:[5G] Theux C vs C (3-13)
@@ -2190,12 +2399,15 @@ LOCATION:CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910 THEUX
 DESCRIPTION:[5G] Theux C vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielklass
  e: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel-ID: 
  LgH05/331\nSpiellokal: CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910
-  THEUX\nHallen-Info: Salle au 1er étage\nErgebnis: 3-13
+  THEUX\nHallen-Info: Salle au 1er étage\nErgebnis: 3-13\nFahrzeit ab ING 
+ Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.539590\,5.8
+ 09562&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1
+ &query=50.539590\,5.809562
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-893560@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261017T140000
 DTEND;TZID=Europe/Brussels:20261017T190000
 SUMMARY:[7B] Oupeye J vs E (8-2)
@@ -2204,12 +2416,15 @@ LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
 DESCRIPTION:[7B] Oupeye J vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklas
  se: Division 7B - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel-ID:
   LgH05/461\nSpiellokal: FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 468
- 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50\nErgebnis: 8-2
+ 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50\nErgebnis: 8-2\nFahrzeit 
+ ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.7141
+ 40\,5.680511&navigate=yes\nGoogle Maps: https://www.google.com/maps/search
+ /?api=1&query=50.714140\,5.680511
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-893156@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261017T190000
 DTEND;TZID=Europe/Brussels:20261018T000000
 SUMMARY:[2C] Ans F vs A (3-13)
@@ -2217,12 +2432,15 @@ LOCATION:Complexe\, Route militaire\, 401\, 4432 ALLEUR
 DESCRIPTION:[2C] Ans F vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklasse:
   Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 05\nSpiel-ID: Lg
  H05/141\nSpiellokal: Complexe\, Route militaire\, 401\, 4432 ALLEUR\nHalle
- n-Info: semelles blanches ou non-marquantes obligatoires\nErgebnis: 3-13
+ n-Info: semelles blanches ou non-marquantes obligatoires\nErgebnis: 3-13\n
+ Fahrzeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?l
+ l=50.682257\,5.513092&navigate=yes\nGoogle Maps: https://www.google.com/ma
+ ps/search/?api=1&query=50.682257\,5.513092
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-895466@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261031T140000
 DTEND;TZID=Europe/Brussels:20261031T190000
 SUMMARY:[7B] E vs Astrid R (6-4)
@@ -2237,7 +2455,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-896742@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261031T190000
 DTEND;TZID=Europe/Brussels:20261101T000000
 SUMMARY:[2C] A vs Astrid E (8-8)
@@ -2252,7 +2470,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-896728@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261031T190000
 DTEND;TZID=Europe/Brussels:20261101T000000
 SUMMARY:[3E] B vs Astoria B (7-9)
@@ -2267,7 +2485,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-896384@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261031T190000
 DTEND;TZID=Europe/Brussels:20261101T000000
 SUMMARY:[5G] C vs D. Membach C (15-1)
@@ -2282,7 +2500,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-896534@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261031T190000
 DTEND;TZID=Europe/Brussels:20261101T000000
 SUMMARY:[5E] D vs Vervia D (9-7)
@@ -2297,7 +2515,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-898074@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261106T193000
 DTEND;TZID=Europe/Brussels:20261107T003000
 SUMMARY:[5E] Minerois H vs D (11-5)
@@ -2305,12 +2523,15 @@ LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
 DESCRIPTION:[5E] Minerois H vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel-I
  D: LgH07/311\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 F
- ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 11-5
+ ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 11-5\nFahr
+ zeit ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50
+ .678347\,5.859522&navigate=yes\nGoogle Maps: https://www.google.com/maps/s
+ earch/?api=1&query=50.678347\,5.859522
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-898040@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261106T200000
 DTEND;TZID=Europe/Brussels:20261107T010000
 SUMMARY:[3E] Borlez A vs B (16-0 ff)
@@ -2318,12 +2539,15 @@ LOCATION:ECOLE COMMUNALE\, RUE A. BRAAS 11\, 4317 FAIMES
 DESCRIPTION:[3E] Borlez A vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklas
  se: Division 3E - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel-ID:
   LgH07/201\nSpiellokal: ECOLE COMMUNALE\, RUE A. BRAAS 11\, 4317 FAIMES\nT
- elefon: 0496520498\nHallen-Info: Douches\nErgebnis: 16-0 ff
+ elefon: 0496520498\nHallen-Info: Douches\nErgebnis: 16-0 ff\nFahrzeit ab I
+ NG Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.657295\,
+ 5.251721&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?ap
+ i=1&query=50.657295\,5.251721
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-898584@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261107T140000
 DTEND;TZID=Europe/Brussels:20261107T190000
 SUMMARY:[7B] Theux G vs E (9-1)
@@ -2331,12 +2555,15 @@ LOCATION:CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910 THEUX
 DESCRIPTION:[7B] Theux G vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklass
  e: Division 7B - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel-ID: 
  LgH07/461\nSpiellokal: CENTRE SPORTIF DE THEUX\, AVENUE DU STADE 19\, 4910
-  THEUX\nHallen-Info: Salle au 1er étage\nErgebnis: 9-1
+  THEUX\nHallen-Info: Salle au 1er étage\nErgebnis: 9-1\nFahrzeit ab ING E
+ upen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.539590\,5.80
+ 9562&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&
+ query=50.539590\,5.809562
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-898622@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261107T190000
 DTEND;TZID=Europe/Brussels:20261108T000000
 SUMMARY:[2C] Minerois C vs A (0-0 fg)
@@ -2344,12 +2571,15 @@ LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
 DESCRIPTION:[2C] Minerois C vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel-I
  D: LgH07/141\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 F
- ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 0-0 fg
+ ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nErgebnis: 0-0 fg\nFa
+ hrzeit ab ING Eupen: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=
+ 50.678347\,5.859522&navigate=yes\nGoogle Maps: https://www.google.com/maps
+ /search/?api=1&query=50.678347\,5.859522
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-899676@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261107T190000
 DTEND;TZID=Europe/Brussels:20261108T000000
 SUMMARY:[5G] Dolembreux D vs C (3-13)
@@ -2357,12 +2587,14 @@ LOCATION:Salle DEVAHIVE\, Rue d'Esneux\, 26\, 4140 DOLEMBREUX
 DESCRIPTION:[5G] Dolembreux D vs TTC Eupen C (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 07\nSpiel
  -ID: LgH07/331\nSpiellokal: Salle DEVAHIVE\, Rue d'Esneux\, 26\, 4140 DOLE
- MBREUX\nErgebnis: 3-13
+ MBREUX\nErgebnis: 3-13\nFahrzeit ab ING Eupen: ca. 40 Min.\nWaze Navigatio
+ n: https://waze.com/ul?ll=50.535668\,5.628814&navigate=yes\nGoogle Maps: h
+ ttps://www.google.com/maps/search/?api=1&query=50.535668\,5.628814
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-903230@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261114T190000
 DTEND;TZID=Europe/Brussels:20261115T000000
 SUMMARY:[2C] A vs R. Montegnee B (11-5)
@@ -2377,7 +2609,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-903118@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261114T190000
 DTEND;TZID=Europe/Brussels:20261115T000000
 SUMMARY:[3E] B vs R. Montegnee C (9-7)
@@ -2392,7 +2624,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-902770@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261114T190000
 DTEND;TZID=Europe/Brussels:20261115T000000
 SUMMARY:[5G] C vs Tiege L (16-0)
@@ -2407,7 +2639,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-903078@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261114T190000
 DTEND;TZID=Europe/Brussels:20261115T000000
 SUMMARY:[5E] D vs Angleur B (6-10)
@@ -2422,7 +2654,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-905310@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261127T200000
 DTEND;TZID=Europe/Brussels:20261128T010000
 SUMMARY:[3E] Beyne B vs B (10-6)
@@ -2433,12 +2665,15 @@ DESCRIPTION:[3E] Beyne B vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklass
  LgH09/201\nSpiellokal: ECOLE COMMUNALE DE BEYNE CENTRE (préau couvert)\, 
  Rue du Heusay\, n°19\, 4610 BEYNE-HEUSAY\nTelefon: 0486/18.62.51\nHallen-
  Info: L'accès à la cour de l'école se fait par la Grand'Route à hauteu
- r du n°246 (en face de la station à essence DAT'S)\nErgebnis: 10-6
+ r du n°246 (en face de la station à essence DAT'S)\nErgebnis: 10-6\nFahr
+ zeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50
+ .623153\,5.654637&navigate=yes\nGoogle Maps: https://www.google.com/maps/s
+ earch/?api=1&query=50.623153\,5.654637
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-905288@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261127T200000
 DTEND;TZID=Europe/Brussels:20261128T010000
 SUMMARY:[5E] Ts Retinne C vs D (12-4)
@@ -2448,12 +2683,14 @@ DESCRIPTION:[5E] Ts Retinne C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel
  -ID: LgH09/311\nSpiellokal: Salle les amis du Vieux Retinne\, Place du Mar
  ché 9\, 4621 RETINNE\nTelefon: 0495.15.18.38\nHallen-Info: . Douches\nErg
- ebnis: 12-4
+ ebnis: 12-4\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://
+ waze.com/ul?ll=50.634462\,5.701599&navigate=yes\nGoogle Maps: https://www.
+ google.com/maps/search/?api=1&query=50.634462\,5.701599
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-904858@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261128T100000
 DTEND;TZID=Europe/Brussels:20261128T150000
 SUMMARY:[7B] Beyne H vs E (10-0 ff)
@@ -2464,12 +2701,15 @@ DESCRIPTION:[7B] Beyne H vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklass
  LgH09/461\nSpiellokal: ECOLE COMMUNALE DE BEYNE CENTRE (préau couvert)\, 
  Rue du Heusay\, n°19\, 4610 BEYNE-HEUSAY\nTelefon: 0486/18.62.51\nHallen-
  Info: L'accès à la cour de l'école se fait par la Grand'Route à hauteu
- r du n°246 (en face de la station à essence DAT'S)\nErgebnis: 10-0 ff
+ r du n°246 (en face de la station à essence DAT'S)\nErgebnis: 10-0 ff\nF
+ ahrzeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll
+ =50.623153\,5.654637&navigate=yes\nGoogle Maps: https://www.google.com/map
+ s/search/?api=1&query=50.623153\,5.654637
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-907104@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261128T190000
 DTEND;TZID=Europe/Brussels:20261129T000000
 SUMMARY:[2C] Ts Retinne A vs A (3-13)
@@ -2479,12 +2719,14 @@ DESCRIPTION:[2C] Ts Retinne A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel
  -ID: LgH09/141\nSpiellokal: Salle les amis du Vieux Retinne\, Place du Mar
  ché 9\, 4621 RETINNE\nTelefon: 0495.15.18.38\nHallen-Info: . Douches\nErg
- ebnis: 3-13
+ ebnis: 3-13\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://
+ waze.com/ul?ll=50.634462\,5.701599&navigate=yes\nGoogle Maps: https://www.
+ google.com/maps/search/?api=1&query=50.634462\,5.701599
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-907204@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261128T190000
 DTEND;TZID=Europe/Brussels:20261129T000000
 SUMMARY:[5G] Ts Retinne D vs C (3-13)
@@ -2494,12 +2736,14 @@ DESCRIPTION:[5G] Ts Retinne D vs TTC Eupen C (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 09\nSpiel
  -ID: LgH09/331\nSpiellokal: Salle les amis du Vieux Retinne\, Place du Mar
  ché 9\, 4621 RETINNE\nTelefon: 0495.15.18.38\nHallen-Info: . Douches\nErg
- ebnis: 3-13
+ ebnis: 3-13\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://
+ waze.com/ul?ll=50.634462\,5.701599&navigate=yes\nGoogle Maps: https://www.
+ google.com/maps/search/?api=1&query=50.634462\,5.701599
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-908318@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261204T193000
 DTEND;TZID=Europe/Brussels:20261205T003000
 SUMMARY:[5E] Jalhay B vs D (5-11)
@@ -2507,12 +2751,15 @@ LOCATION:ECOLE COMMUNALE\, Rue de la Fagne\, 12\, 4845 JALHAY
 DESCRIPTION:[5E] Jalhay B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nSpiel-ID:
   LgH10/311\nSpiellokal: ECOLE COMMUNALE\, Rue de la Fagne\, 12\, 4845 JALH
- AY\nTelefon: 0497/53.45.13\nErgebnis: 5-11
+ AY\nTelefon: 0497/53.45.13\nErgebnis: 5-11\nFahrzeit ab ING Eupen: ca. 15 
+ Min.\nWaze Navigation: https://waze.com/ul?ll=50.558588\,5.969516&navigate
+ =yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.5585
+ 88\,5.969516
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-908484@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261204T200000
 DTEND;TZID=Europe/Brussels:20261205T010000
 SUMMARY:[3E] Robertville C vs B (3-13)
@@ -2522,12 +2769,14 @@ DESCRIPTION:[3E] Robertville C vs TTC Eupen B (Auswärtsspiel ✈️)\nSpie
  lklasse: Division 3E - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nSpie
  l-ID: LgH10/201\nSpiellokal: CTT SMASH ROBERTVILLE\, Chemin des Campanules
  \, 7\, 4950 ROBERTVILLE\nTelefon: 080/44.59.33\nHallen-Info: Douches\nErge
- bnis: 3-13
+ bnis: 3-13\nFahrzeit ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://w
+ aze.com/ul?ll=50.455542\,6.125020&navigate=yes\nGoogle Maps: https://www.g
+ oogle.com/maps/search/?api=1&query=50.455542\,6.125020
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-910808@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261204T200000
 DTEND;TZID=Europe/Brussels:20261205T010000
 SUMMARY:[5G] Blegny F vs C (2-14)
@@ -2535,12 +2784,14 @@ LOCATION:INSTITUT SAINT-JOSEPH\, Rue de l'Institut 30\, 4670 BLEGNY
 DESCRIPTION:[5G] Blegny F vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nSpiel-ID:
   LgH10/331\nSpiellokal: INSTITUT SAINT-JOSEPH\, Rue de l'Institut 30\, 467
- 0 BLEGNY\nErgebnis: 2-14
+ 0 BLEGNY\nErgebnis: 2-14\nFahrzeit ab ING Eupen: ca. 20 Min.\nWaze Navigat
+ ion: https://waze.com/ul?ll=50.673443\,5.722656&navigate=yes\nGoogle Maps:
+  https://www.google.com/maps/search/?api=1&query=50.673443\,5.722656
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-909878@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261205T190000
 DTEND;TZID=Europe/Brussels:20261206T000000
 SUMMARY:[2C] Malmedy A vs A (4-12)
@@ -2549,12 +2800,15 @@ DESCRIPTION:[2C] Malmedy A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 10\nSpiel-ID
  : LgH10/141\nSpiellokal: ECOLE COMMUNALE\, Ruelle des Capucins\, 2\, 4960 
  MALMEDY\nTelefon: 0476335174\nHallen-Info: Vestiaires et douches disponibl
- es - accès en voiture par l'avenue de la Centenaire\nErgebnis: 4-12
+ es - accès en voiture par l'avenue de la Centenaire\nErgebnis: 4-12\nFahr
+ zeit ab ING Eupen: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50
+ .424500\,6.030590&navigate=yes\nGoogle Maps: https://www.google.com/maps/s
+ earch/?api=1&query=50.424500\,6.030590
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-912120@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261212T140000
 DTEND;TZID=Europe/Brussels:20261212T190000
 SUMMARY:[7B] E vs Templiers F (6-4)
@@ -2569,7 +2823,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-912766@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261212T190000
 DTEND;TZID=Europe/Brussels:20261213T000000
 SUMMARY:[2C] A vs Prayon A (16-0 ff)
@@ -2584,7 +2838,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-912938@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261212T190000
 DTEND;TZID=Europe/Brussels:20261213T000000
 SUMMARY:[3E] B vs Minerois E (12-4)
@@ -2599,7 +2853,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-913180@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261212T190000
 DTEND;TZID=Europe/Brussels:20261213T000000
 SUMMARY:[5G] C vs Raeren B (7-9)
@@ -2614,7 +2868,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-913158@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20261212T190000
 DTEND;TZID=Europe/Brussels:20261213T000000
 SUMMARY:[5E] D vs Raeren C (6-10)
@@ -2629,7 +2883,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH12/461@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270116T140000
 DTEND;TZID=Europe/Brussels:20270116T190000
 SUMMARY:[7B] E vs Stavelot I
@@ -2643,7 +2897,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH12/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270116T190000
 DTEND;TZID=Europe/Brussels:20270117T000000
 SUMMARY:[2C] A vs Pingouin A
@@ -2657,7 +2911,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH12/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270116T190000
 DTEND;TZID=Europe/Brussels:20270117T000000
 SUMMARY:[3E] B vs Pingouin B
@@ -2671,7 +2925,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH12/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270116T190000
 DTEND;TZID=Europe/Brussels:20270117T000000
 SUMMARY:[5G] C vs Stavelot D
@@ -2685,7 +2939,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH12/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270116T190000
 DTEND;TZID=Europe/Brussels:20270117T000000
 SUMMARY:[5E] D vs Montzen E
@@ -2699,7 +2953,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH13/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270122T193000
 DTEND;TZID=Europe/Brussels:20270123T003000
 SUMMARY:[5E] Angleur C vs D
@@ -2707,12 +2961,14 @@ LOCATION:Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 SCLESSIN
 DESCRIPTION:[5E] Angleur C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 13\nSpiel-ID
  : LgH13/311\nSpiellokal: Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 
- SCLESSIN\nTelefon: 0489252342
+ SCLESSIN\nTelefon: 0489252342\nFahrzeit ab ING Eupen: ca. 35 Min.\nWaze Na
+ vigation: https://waze.com/ul?ll=50.609343\,5.550396&navigate=yes\nGoogle 
+ Maps: https://www.google.com/maps/search/?api=1&query=50.609343\,5.550396
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH13/461@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270123T100000
 DTEND;TZID=Europe/Brussels:20270123T150000
 SUMMARY:[7B] Ozanam E vs E
@@ -2720,12 +2976,15 @@ LOCATION:Pôle multisports de Wegnez\, Rue de la Paix\, 30\, 4860 WEGNEZ
 DESCRIPTION:[7B] Ozanam E vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklas
  se: Division 7B - Prov. Liège - Hommes\nSpielwoche / Runde: 13\nSpiel-ID:
   LgH13/461\nSpiellokal: Pôle multisports de Wegnez\, Rue de la Paix\, 30\
- , 4860 WEGNEZ\nTelefon: 0494147068\nHallen-Info: Douches et vestiaires
+ , 4860 WEGNEZ\nTelefon: 0494147068\nHallen-Info: Douches et vestiaires\nFa
+ hrzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: https://waze.com/ul?ll=
+ 50.581848\,5.813740&navigate=yes\nGoogle Maps: https://www.google.com/maps
+ /search/?api=1&query=50.581848\,5.813740
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH13/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270123T190000
 DTEND;TZID=Europe/Brussels:20270124T000000
 SUMMARY:[2C] Oupeye A vs A
@@ -2734,12 +2993,15 @@ LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
 DESCRIPTION:[2C] Oupeye A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
  se: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 13\nSpiel-ID:
   LgH13/141\nSpiellokal: FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 468
- 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50
+ 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50\nFahrzeit ab ING Eupen: c
+ a. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.714140\,5.680511&na
+ vigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=5
+ 0.714140\,5.680511
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH13/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270123T190000
 DTEND;TZID=Europe/Brussels:20270124T000000
 SUMMARY:[3E] Oupeye D vs B
@@ -2748,12 +3010,15 @@ LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
 DESCRIPTION:[3E] Oupeye D vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklas
  se: Division 3E - Prov. Liège - Hommes\nSpielwoche / Runde: 13\nSpiel-ID:
   LgH13/201\nSpiellokal: FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 468
- 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50
+ 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50\nFahrzeit ab ING Eupen: c
+ a. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.714140\,5.680511&na
+ vigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=5
+ 0.714140\,5.680511
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH13/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270123T190000
 DTEND;TZID=Europe/Brussels:20270124T000000
 SUMMARY:[5G] Oupeye E vs C
@@ -2762,12 +3027,15 @@ LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
 DESCRIPTION:[5G] Oupeye E vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 13\nSpiel-ID:
   LgH13/331\nSpiellokal: FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 468
- 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50
+ 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50\nFahrzeit ab ING Eupen: c
+ a. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.714140\,5.680511&na
+ vigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=5
+ 0.714140\,5.680511
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH14/461@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270130T140000
 DTEND;TZID=Europe/Brussels:20270130T190000
 SUMMARY:[7B] E vs Vise F
@@ -2781,7 +3049,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH14/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270130T190000
 DTEND;TZID=Europe/Brussels:20270131T000000
 SUMMARY:[2C] A vs Aubel A
@@ -2795,7 +3063,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH14/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270130T190000
 DTEND;TZID=Europe/Brussels:20270131T000000
 SUMMARY:[3E] B vs Aubel B
@@ -2809,7 +3077,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH14/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270130T190000
 DTEND;TZID=Europe/Brussels:20270131T000000
 SUMMARY:[5G] C vs Wolves Xhendelesse B
@@ -2824,7 +3092,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH14/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270130T190000
 DTEND;TZID=Europe/Brussels:20270131T000000
 SUMMARY:[5E] D vs St Hubert D
@@ -2839,7 +3107,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH15/461@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270213T140000
 DTEND;TZID=Europe/Brussels:20270213T190000
 SUMMARY:[7B] Oupeye I vs E
@@ -2848,12 +3116,15 @@ LOCATION:FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 4681 HERMALLE-SOUS-
 DESCRIPTION:[7B] Oupeye I vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklas
  se: Division 7B - Prov. Liège - Hommes\nSpielwoche / Runde: 15\nSpiel-ID:
   LgH15/461\nSpiellokal: FOYER CULTUREL ET SPORTIF\, Rue Vallée\, 15\, 468
- 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50
+ 1 HERMALLE-SOUS-ARGENTEAU\nTelefon: 04/379.58.50\nFahrzeit ab ING Eupen: c
+ a. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.714140\,5.680511&na
+ vigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=5
+ 0.714140\,5.680511
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH15/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270213T190000
 DTEND;TZID=Europe/Brussels:20270214T000000
 SUMMARY:[2C] St Hubert A vs A
@@ -2861,12 +3132,15 @@ LOCATION:Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4\, 4020 LIEGE
 DESCRIPTION:[2C] St Hubert A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielk
  lasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 15\nSpiel-
  ID: LgH15/141\nSpiellokal: Ecole de Fétinne\, Rue des Croix-de-Guerre\, 4
- \, 4020 LIEGE\nTelefon: 32476538045
+ \, 4020 LIEGE\nTelefon: 32476538045\nFahrzeit ab ING Eupen: ca. 30 Min.\nW
+ aze Navigation: https://waze.com/ul?ll=50.626957\,5.583257&navigate=yes\nG
+ oogle Maps: https://www.google.com/maps/search/?api=1&query=50.626957\,5.5
+ 83257
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH15/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270213T190000
 DTEND;TZID=Europe/Brussels:20270214T000000
 SUMMARY:[3E] Herve A vs B
@@ -2876,12 +3150,14 @@ DESCRIPTION:[3E] Herve A vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielklass
  e: Division 3E - Prov. Liège - Hommes\nSpielwoche / Runde: 15\nSpiel-ID: 
  LgH15/201\nSpiellokal: Hall Omnisports de Herve\, Complexe André Smets - 
  Rue du Stade\, 6B\, 4650 HERVE\nTelefon: 0497/90.94.82\nHallen-Info: Douch
- es
+ es\nFahrzeit ab ING Eupen: ca. 20 Min.\nWaze Navigation: https://waze.com/
+ ul?ll=50.639451\,5.790977&navigate=yes\nGoogle Maps: https://www.google.co
+ m/maps/search/?api=1&query=50.639451\,5.790977
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH15/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270213T190000
 DTEND;TZID=Europe/Brussels:20270214T000000
 SUMMARY:[5G] Francorchamps D vs C
@@ -2890,12 +3166,15 @@ LOCATION:Ecole Communale de Francorchamps (salle:derrière)\, Rue Emile Goe
 DESCRIPTION:[5G] Francorchamps D vs TTC Eupen C (Auswärtsspiel ✈️)\nSp
  ielklasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 15\nSp
  iel-ID: LgH15/331\nSpiellokal: Ecole Communale de Francorchamps (salle:der
- rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps
+ rière)\, Rue Emile Goedert\, 2\, 4970 Francorchamps\nFahrzeit ab ING Eupe
+ n: ca. 30 Min.\nWaze Navigation: https://waze.com/ul?ll=50.454326\,5.95187
+ 8&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&que
+ ry=50.454326\,5.951878
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH15/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270213T190000
 DTEND;TZID=Europe/Brussels:20270214T000000
 SUMMARY:[5E] Kttc Recht-St.vith B vs D
@@ -2903,12 +3182,15 @@ LOCATION:SPORTHALLE RECHT\, Zum Kuhnenbrunnen 17\, 4780 RECHT
 DESCRIPTION:[5E] Kttc Recht-St.vith B vs TTC Eupen D (Auswärtsspiel ✈️
  )\nSpielklasse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 1
  5\nSpiel-ID: LgH15/311\nSpiellokal: SPORTHALLE RECHT\, Zum Kuhnenbrunnen 1
- 7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches
+ 7\, 4780 RECHT\nTelefon: 0472/577061\nHallen-Info: Douches\nFahrzeit ab IN
+ G Eupen: ca. 40 Min.\nWaze Navigation: https://waze.com/ul?ll=50.335154\,6
+ .045442&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api
+ =1&query=50.335154\,6.045442
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH16/461@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270220T140000
 DTEND;TZID=Europe/Brussels:20270220T190000
 SUMMARY:[7B] E vs Oupeye J
@@ -2922,7 +3204,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH16/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270220T190000
 DTEND;TZID=Europe/Brussels:20270221T000000
 SUMMARY:[2C] A vs Ans F
@@ -2936,7 +3218,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH16/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270220T190000
 DTEND;TZID=Europe/Brussels:20270221T000000
 SUMMARY:[3E] B vs Ans G
@@ -2950,7 +3232,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH16/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270220T190000
 DTEND;TZID=Europe/Brussels:20270221T000000
 SUMMARY:[5G] C vs Theux C
@@ -2964,7 +3246,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH16/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270220T190000
 DTEND;TZID=Europe/Brussels:20270221T000000
 SUMMARY:[5E] D vs Renaissance C
@@ -2979,7 +3261,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH17/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270305T193000
 DTEND;TZID=Europe/Brussels:20270306T003000
 SUMMARY:[5E] Vervia D vs D
@@ -2987,12 +3269,15 @@ LOCATION:CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS
 DESCRIPTION:[5E] Vervia D vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 17\nSpiel-ID:
   LgH17/311\nSpiellokal: CERCLE VERVIA\, Rue Renier\, 41\, 4800 VERVIERS\nT
- elefon: 087/33.68.14\nHallen-Info: Douches
+ elefon: 087/33.68.14\nHallen-Info: Douches\nFahrzeit ab ING Eupen: ca. 20 
+ Min.\nWaze Navigation: https://waze.com/ul?ll=50.596631\,5.866490&navigate
+ =yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.5966
+ 31\,5.866490
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH17/461@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270306T100000
 DTEND;TZID=Europe/Brussels:20270306T150000
 SUMMARY:[7B] Astrid R vs E
@@ -3001,12 +3286,15 @@ LOCATION:RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\, 114\, 4040 HER
 DESCRIPTION:[7B] Astrid R vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielklas
  se: Division 7B - Prov. Liège - Hommes\nSpielwoche / Runde: 17\nSpiel-ID:
   LgH17/461\nSpiellokal: RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\
- , 114\, 4040 HERSTAL\nTelefon: 04/240.17.32\nHallen-Info: Douches
+ , 114\, 4040 HERSTAL\nTelefon: 04/240.17.32\nHallen-Info: Douches\nFahrzei
+ t ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.68
+ 1601\,5.631028&navigate=yes\nGoogle Maps: https://www.google.com/maps/sear
+ ch/?api=1&query=50.681601\,5.631028
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH17/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270306T190000
 DTEND;TZID=Europe/Brussels:20270307T000000
 SUMMARY:[2C] Astrid E vs A
@@ -3015,12 +3303,15 @@ LOCATION:RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\, 114\, 4040 HER
 DESCRIPTION:[2C] Astrid E vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
  se: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 17\nSpiel-ID:
   LgH17/141\nSpiellokal: RCTT ASTRID (Salle André Malpas)\, Rue du Doyard\
- , 114\, 4040 HERSTAL\nTelefon: 04/240.17.32\nHallen-Info: Douches
+ , 114\, 4040 HERSTAL\nTelefon: 04/240.17.32\nHallen-Info: Douches\nFahrzei
+ t ab ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.68
+ 1601\,5.631028&navigate=yes\nGoogle Maps: https://www.google.com/maps/sear
+ ch/?api=1&query=50.681601\,5.631028
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH17/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270306T190000
 DTEND;TZID=Europe/Brussels:20270307T000000
 SUMMARY:[3E] Astoria B vs B
@@ -3028,12 +3319,15 @@ LOCATION:ECOLE COMMUNALE\, Rue Altenberg 15\, 4728 HERGENRATH
 DESCRIPTION:[3E] Astoria B vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 3E - Prov. Liège - Hommes\nSpielwoche / Runde: 17\nSpiel-ID
  : LgH17/201\nSpiellokal: ECOLE COMMUNALE\, Rue Altenberg 15\, 4728 HERGENR
- ATH\nHallen-Info: Douches disponibles
+ ATH\nHallen-Info: Douches disponibles\nFahrzeit ab ING Eupen: ca. 15 Min.\
+ nWaze Navigation: https://waze.com/ul?ll=50.710784\,6.045276&navigate=yes\
+ nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.710784\,6
+ .045276
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH17/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270306T190000
 DTEND;TZID=Europe/Brussels:20270307T000000
 SUMMARY:[5G] D. Membach C vs C
@@ -3041,12 +3335,15 @@ LOCATION:SALLE SAINT-JEAN\, Rue Léonard Moray\, 15\, 4837 MEMBACH
 DESCRIPTION:[5G] D. Membach C vs TTC Eupen C (Auswärtsspiel ✈️)\nSpiel
  klasse: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 17\nSpiel
  -ID: LgH17/331\nSpiellokal: SALLE SAINT-JEAN\, Rue Léonard Moray\, 15\, 4
- 837 MEMBACH\nTelefon: 087/74.20.02
+ 837 MEMBACH\nTelefon: 087/74.20.02\nFahrzeit ab ING Eupen: ca. 5 Min.\nWaz
+ e Navigation: https://waze.com/ul?ll=50.619934\,5.995305&navigate=yes\nGoo
+ gle Maps: https://www.google.com/maps/search/?api=1&query=50.619934\,5.995
+ 305
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH18/461@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270313T140000
 DTEND;TZID=Europe/Brussels:20270313T190000
 SUMMARY:[7B] E vs Theux G
@@ -3060,7 +3357,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH18/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270313T190000
 DTEND;TZID=Europe/Brussels:20270314T000000
 SUMMARY:[2C] A vs Minerois C (0-0 (fg))
@@ -3075,7 +3372,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH18/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270313T190000
 DTEND;TZID=Europe/Brussels:20270314T000000
 SUMMARY:[3E] B vs Borlez A
@@ -3089,7 +3386,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH18/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270313T190000
 DTEND;TZID=Europe/Brussels:20270314T000000
 SUMMARY:[5G] C vs Dolembreux D
@@ -3104,7 +3401,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH18/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270313T190000
 DTEND;TZID=Europe/Brussels:20270314T000000
 SUMMARY:[5E] D vs Minerois H
@@ -3118,7 +3415,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH19/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270326T193000
 DTEND;TZID=Europe/Brussels:20270327T003000
 SUMMARY:[5G] Tiege L vs C
@@ -3127,12 +3424,15 @@ DESCRIPTION:[5G] Tiege L vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielklass
  e: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-ID: 
  LgH19/331\nSpiellokal: CTT TIEGE\, RUE DE L'ECOLE\, 12\, 4845 SART-JALHAY\
  nTelefon: 32493151567\nHallen-Info: Local unique :ATTENTION pour GPS si ru
- e de l'école ne donne pas de résultats taper Arzelier\, 1D
+ e de l'école ne donne pas de résultats taper Arzelier\, 1D\nFahrzeit ab 
+ ING Eupen: ca. 25 Min.\nWaze Navigation: https://waze.com/ul?ll=50.513490\
+ ,5.935620&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?a
+ pi=1&query=50.513490\,5.935620
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH19/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270326T200000
 DTEND;TZID=Europe/Brussels:20270327T010000
 SUMMARY:[5E] Angleur B vs D
@@ -3140,12 +3440,14 @@ LOCATION:Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 SCLESSIN
 DESCRIPTION:[5E] Angleur B vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielkla
  sse: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpiel-ID
  : LgH19/311\nSpiellokal: Salle du TT Angleur\, Rue de BERLOZ  n°4\, 4000 
- SCLESSIN\nTelefon: 0489252342
+ SCLESSIN\nTelefon: 0489252342\nFahrzeit ab ING Eupen: ca. 35 Min.\nWaze Na
+ vigation: https://waze.com/ul?ll=50.609343\,5.550396&navigate=yes\nGoogle 
+ Maps: https://www.google.com/maps/search/?api=1&query=50.609343\,5.550396
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH19/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270327T190000
 DTEND;TZID=Europe/Brussels:20270328T000000
 SUMMARY:[2C] R. Montegnee B vs A
@@ -3154,12 +3456,15 @@ LOCATION:GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botresses 2\, 4420 MONTEGNE
 DESCRIPTION:[2C] R. Montegnee B vs TTC Eupen A (Auswärtsspiel ✈️)\nSpi
  elklasse: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpi
  el-ID: LgH19/141\nSpiellokal: GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botre
- sses 2\, 4420 MONTEGNEE\nHallen-Info: Douches
+ sses 2\, 4420 MONTEGNEE\nHallen-Info: Douches\nFahrzeit ab ING Eupen: ca. 
+ 35 Min.\nWaze Navigation: https://waze.com/ul?ll=50.641358\,5.519892&navig
+ ate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.6
+ 41358\,5.519892
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH19/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270327T190000
 DTEND;TZID=Europe/Brussels:20270328T000000
 SUMMARY:[3E] R. Montegnee C vs B
@@ -3168,12 +3473,15 @@ LOCATION:GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botresses 2\, 4420 MONTEGNE
 DESCRIPTION:[3E] R. Montegnee C vs TTC Eupen B (Auswärtsspiel ✈️)\nSpi
  elklasse: Division 3E - Prov. Liège - Hommes\nSpielwoche / Runde: 19\nSpi
  el-ID: LgH19/201\nSpiellokal: GYMNASE DE L'ECOLE COMMUNALE\, Rue des Botre
- sses 2\, 4420 MONTEGNEE\nHallen-Info: Douches
+ sses 2\, 4420 MONTEGNEE\nHallen-Info: Douches\nFahrzeit ab ING Eupen: ca. 
+ 35 Min.\nWaze Navigation: https://waze.com/ul?ll=50.641358\,5.519892&navig
+ ate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50.6
+ 41358\,5.519892
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH20/461@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270410T140000
 DTEND;TZID=Europe/Brussels:20270410T190000
 SUMMARY:[7B] E vs Beyne H
@@ -3187,7 +3495,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH20/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270410T190000
 DTEND;TZID=Europe/Brussels:20270411T000000
 SUMMARY:[2C] A vs Ts Retinne A
@@ -3202,7 +3510,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH20/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270410T190000
 DTEND;TZID=Europe/Brussels:20270411T000000
 SUMMARY:[3E] B vs Beyne B
@@ -3216,7 +3524,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH20/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270410T190000
 DTEND;TZID=Europe/Brussels:20270411T000000
 SUMMARY:[5G] C vs Ts Retinne D
@@ -3231,7 +3539,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH20/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270410T190000
 DTEND;TZID=Europe/Brussels:20270411T000000
 SUMMARY:[5E] D vs Ts Retinne C
@@ -3246,7 +3554,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH21/141@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270417T190000
 DTEND;TZID=Europe/Brussels:20270418T000000
 SUMMARY:[2C] A vs Malmedy A
@@ -3260,7 +3568,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH21/201@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270417T190000
 DTEND;TZID=Europe/Brussels:20270418T000000
 SUMMARY:[3E] B vs Robertville C
@@ -3275,7 +3583,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH21/331@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270417T190000
 DTEND;TZID=Europe/Brussels:20270418T000000
 SUMMARY:[5G] C vs Blegny F
@@ -3289,7 +3597,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH21/311@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270417T190000
 DTEND;TZID=Europe/Brussels:20270418T000000
 SUMMARY:[5E] D vs Jalhay B
@@ -3303,7 +3611,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH22/203@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270423T200000
 DTEND;TZID=Europe/Brussels:20270424T010000
 SUMMARY:[3E] Minerois E vs B
@@ -3311,12 +3619,15 @@ LOCATION:CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 FROIDTHIER
 DESCRIPTION:[3E] Minerois E vs TTC Eupen B (Auswärtsspiel ✈️)\nSpielkl
  asse: Division 3E - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-I
  D: LgH22/203\nSpiellokal: CTT MINEROIS\, Chapelle des Anges\, 68A\, 4890 F
- ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches
+ ROIDTHIER\nTelefon: 0474659739\nHallen-Info: Douches\nFahrzeit ab ING Eupe
+ n: ca. 15 Min.\nWaze Navigation: https://waze.com/ul?ll=50.678347\,5.85952
+ 2&navigate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&que
+ ry=50.678347\,5.859522
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH22/463@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270424T140000
 DTEND;TZID=Europe/Brussels:20270424T190000
 SUMMARY:[7B] Templiers F vs E
@@ -3325,12 +3636,15 @@ LOCATION:ESPACE DES TEMPLIERS\, RUE J. PIERCO 4\, 4550 VILLERS-LE-TEMPLE (N
 DESCRIPTION:[7B] Templiers F vs TTC Eupen E (Auswärtsspiel ✈️)\nSpielk
  lasse: Division 7B - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-
  ID: LgH22/463\nSpiellokal: ESPACE DES TEMPLIERS\, RUE J. PIERCO 4\, 4550 V
- ILLERS-LE-TEMPLE (NANDRIN)\nTelefon: 0479795457
+ ILLERS-LE-TEMPLE (NANDRIN)\nTelefon: 0479795457\nFahrzeit ab ING Eupen: ca
+ . 50 Min.\nWaze Navigation: https://waze.com/ul?ll=50.509421\,5.370851&nav
+ igate=yes\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=50
+ .509421\,5.370851
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH22/143@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270424T190000
 DTEND;TZID=Europe/Brussels:20270425T000000
 SUMMARY:[2C] Prayon A vs A
@@ -3338,12 +3652,14 @@ LOCATION:ECOLE DU CENTRE\, Grand'Rue\, 186\, 4870 TROOZ
 DESCRIPTION:[2C] Prayon A vs TTC Eupen A (Auswärtsspiel ✈️)\nSpielklas
  se: Division 2C - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-ID:
   LgH22/143\nSpiellokal: ECOLE DU CENTRE\, Grand'Rue\, 186\, 4870 TROOZ\nHa
- llen-Info: douches
+ llen-Info: douches\nFahrzeit ab ING Eupen: ca. 35 Min.\nWaze Navigation: h
+ ttps://waze.com/ul?ll=50.576003\,5.683991&navigate=yes\nGoogle Maps: https
+ ://www.google.com/maps/search/?api=1&query=50.576003\,5.683991
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH22/333@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270424T190000
 DTEND;TZID=Europe/Brussels:20270425T000000
 SUMMARY:[5G] Raeren B vs C
@@ -3351,12 +3667,14 @@ LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
 DESCRIPTION:[5G] Raeren B vs TTC Eupen C (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5G - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-ID:
   LgH22/333\nSpiellokal: HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Rae
- ren\nHallen-Info: Douches
+ ren\nHallen-Info: Douches\nFahrzeit ab ING Eupen: ca. 15 Min.\nWaze Naviga
+ tion: https://waze.com/ul?ll=50.673418\,6.115682&navigate=yes\nGoogle Maps
+ : https://www.google.com/maps/search/?api=1&query=50.673418\,6.115682
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-LgH22/313@tabt.frenoy.net
-DTSTAMP:20261220T141751Z
+DTSTAMP:20261220T145413Z
 DTSTART;TZID=Europe/Brussels:20270424T190000
 DTEND;TZID=Europe/Brussels:20270425T000000
 SUMMARY:[5E] Raeren C vs D
@@ -3364,7 +3682,9 @@ LOCATION:HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Raeren
 DESCRIPTION:[5E] Raeren C vs TTC Eupen D (Auswärtsspiel ✈️)\nSpielklas
  se: Division 5E - Prov. Liège - Hommes\nSpielwoche / Runde: 22\nSpiel-ID:
   LgH22/313\nSpiellokal: HALL OMNISPORT DE RAEREN\, Bergscheid 5\, 4730 Rae
- ren\nHallen-Info: Douches
+ ren\nHallen-Info: Douches\nFahrzeit ab ING Eupen: ca. 15 Min.\nWaze Naviga
+ tion: https://waze.com/ul?ll=50.673418\,6.115682&navigate=yes\nGoogle Maps
+ : https://www.google.com/maps/search/?api=1&query=50.673418\,6.115682
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

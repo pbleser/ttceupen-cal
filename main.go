@@ -10,6 +10,7 @@ import (
 	"time"
 
 	"ttcal/ical"
+	"ttcal/routing"
 	"ttcal/tabt"
 )
 
@@ -22,6 +23,7 @@ func main() {
 	vdirFlag := flag.String("vdir", "", "Optional directory to output 1-event-per-file format for vdir/khal")
 	endpointFlag := flag.String("endpoint", "https://api.aftt.be/0.7/", "TabT SOAP API endpoint")
 	insecureFlag := flag.Bool("insecure", false, "Skip TLS certificate verification")
+	tomtomKeyFlag := flag.String("tomtom-key", os.Getenv("TOMTOM_API_KEY"), "TomTom API Key for traffic and routing")
 
 	flag.Parse()
 
@@ -129,8 +131,11 @@ func main() {
 		currentTeams = allTeams
 	}
 
+	// Initialize router with TomTom key (or fallback) and venue cache
+	router := routing.NewRouter(*tomtomKeyFlag, filepath.Join("assets", "venues_cache.json"))
+
 	// Create generator
-	gen, err := ical.NewGenerator(*clubFlag, clubName, seasonName, prevSeasonName, currentTeams, allTeams, duration)
+	gen, err := ical.NewGenerator(*clubFlag, clubName, seasonName, prevSeasonName, currentTeams, allTeams, duration, router)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error creating ical generator: %v\n", err)
 		os.Exit(1)
